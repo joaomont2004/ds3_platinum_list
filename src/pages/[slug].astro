@@ -38,7 +38,7 @@ const reportUrl = (item: string) =>
     {game.achievements.map(a => (
       <section data-ach={a.id}>
         <div class="head">
-          <div><h2><button class="toggle" type="button" aria-expanded="true">{a.name}</button></h2><small>{a.desc}</small></div>
+          <div><h2><button class="toggle" type="button" aria-expanded="true">{a.name}</button></h2><small>{a.desc}{a.flag && <span class="tag warn flag" title="Lista com conferência incompleta: se algo não bater, use o botão ! para reportar">{a.flag}</span>}</small></div>
           <span class="count">0 / {a.items.length}</span>
           <span class="mini"><i></i></span>
         </div>
@@ -227,6 +227,7 @@ li input:checked::after{content:"✓";color:#fff3dc;font-size:13px}
 li input:checked+span{color:var(--muted);text-decoration:line-through}
 .tag{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:0 5px}
 .tag.warn{color:var(--warn);border-color:#5a2e1c}
+.tag.flag{margin-left:8px;white-space:nowrap}
 .ico{font-size:13px;text-decoration:none;opacity:.45;padding:0 3px;font-family:Cinzel,serif}
 .ico:hover{opacity:1}
 .report{opacity:0}

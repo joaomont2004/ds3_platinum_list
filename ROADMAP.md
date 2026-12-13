@@ -149,3 +149,14 @@ RPM de site de games com público BR: ~US$ 1 a 4 a cada 1.000 visualizações.
 - [x] Validação dos dados no build + CI no GitHub
 - [ ] Criar conta no Cloudflare Pages e conectar o repositório
 - [ ] Escolher e comprar o domínio
+
+**Fase 1 (soulslike) — concluída em 13/12/2026**
+- [x] Dark Souls Remastered: 152 itens. Knight's Honor marcada "fontes divergem" (3 armas disputadas, todas incluídas)
+- [x] Dark Souls II: Scholar of the First Sin: 158 itens
+- [x] Demon's Souls (PS5): 97 itens
+- [x] Bloodborne: 66 itens (sem DLC)
+- [x] Sekiro: 161 itens. Height of Technique marcada "1 fonte"
+- [x] Elden Ring: 67 itens (sem DLC)
+- [x] Lies of P: 128 itens (sem DLC Overture). Special Weapon Collector "fontes divergem" e End of Riddles "1 fonte"
+- [x] Campo `flag` para avisar listas com conferência incompleta
+- [ ] Páginas de guia por jogo (texto próprio sobre perdíveis e rota): pendente

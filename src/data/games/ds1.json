@@ -1,0 +1,749 @@
+{
+  "id": "ds1",
+  "slug": "dark-souls-remastered",
+  "name": "Dark Souls Remastered",
+  "short": "DS1",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++"
+  ],
+  "wikiBase": "https://darksouls.wiki.fextralife.com/",
+  "sources": [
+    "https://darksouls.fandom.com/wiki/Achievements/Trophies_(Dark_Souls)",
+    "https://darksouls.fandom.com/wiki/Knight%27s_Honor",
+    "https://darksouls.wikidot.com/rare-weapons",
+    "https://github.com/smcnabb/dark-souls-cheat-sheet"
+  ],
+  "notes": "Itens da DLC Artorias of the Abyss não contam. As armas de alma de chefe pedem mais de um ciclo (ou almas doadas por outro jogador).",
+  "achievements": [
+    {
+      "id": "weapons",
+      "name": "Knight's Honor",
+      "desc": "As armas raras",
+      "expected": 50,
+      "flag": "fontes divergem",
+      "note": "As três fontes concordam em 47 armas e divergem em 3 (Gargoyle Tail Axe, Izalith Catalyst e Demon's Spear). Pegando as 50, a conquista sai com certeza. A divisão por ciclo das armas de alma é uma sugestão.",
+      "items": [
+        {
+          "id": "crystal-ring-shield",
+          "name": "Crystal Ring Shield",
+          "cycle": 0
+        },
+        {
+          "id": "moonlight-butterfly-horn",
+          "name": "Moonlight Butterfly Horn",
+          "cycle": 1,
+          "note": "Mesma alma: 2º ciclo"
+        },
+        {
+          "id": "chaos-blade",
+          "name": "Chaos Blade",
+          "cycle": 0
+        },
+        {
+          "id": "quelaags-furysword",
+          "name": "Quelaag's Furysword",
+          "cycle": 1,
+          "note": "Mesma alma: 2º ciclo"
+        },
+        {
+          "id": "greatsword-of-artorias",
+          "name": "Greatsword of Artorias",
+          "cycle": 0
+        },
+        {
+          "id": "greatsword-of-artorias-cursed",
+          "name": "Greatsword of Artorias (Cursed)",
+          "cycle": 1,
+          "note": "Soul of Sif: 2º ciclo"
+        },
+        {
+          "id": "greatshield-of-artorias",
+          "name": "Greatshield of Artorias",
+          "cycle": 2,
+          "note": "Soul of Sif: 3º ciclo"
+        },
+        {
+          "id": "golem-axe",
+          "name": "Golem Axe",
+          "cycle": 0
+        },
+        {
+          "id": "dragon-bone-fist",
+          "name": "Dragon Bone Fist",
+          "cycle": 1,
+          "note": "Mesma alma: 2º ciclo"
+        },
+        {
+          "id": "lifehunt-scythe",
+          "name": "Lifehunt Scythe",
+          "cycle": 0
+        },
+        {
+          "id": "dragonslayer-spear",
+          "name": "Dragonslayer Spear",
+          "cycle": 0,
+          "note": "Soul of Ornstein"
+        },
+        {
+          "id": "smoughs-hammer",
+          "name": "Smough's Hammer",
+          "cycle": 1,
+          "note": "Soul of Smough: mate na ordem inversa"
+        },
+        {
+          "id": "darkmoon-bow",
+          "name": "Darkmoon Bow",
+          "cycle": 0
+        },
+        {
+          "id": "tin-darkmoon-catalyst",
+          "name": "Tin Darkmoon Catalyst",
+          "cycle": 1,
+          "note": "Mesma alma: 2º ciclo"
+        },
+        {
+          "id": "great-lord-greatsword",
+          "name": "Great Lord Greatsword",
+          "cycle": 0
+        },
+        {
+          "id": "drake-sword",
+          "name": "Drake Sword",
+          "note": "Cortar a cauda",
+          "missable": true
+        },
+        {
+          "id": "dragon-king-greataxe",
+          "name": "Dragon King Greataxe",
+          "note": "Cortar a cauda",
+          "missable": true
+        },
+        {
+          "id": "priscillas-dagger",
+          "name": "Priscilla's Dagger",
+          "note": "Cortar a cauda",
+          "missable": true
+        },
+        {
+          "id": "moonlight-greatsword",
+          "name": "Moonlight Greatsword",
+          "note": "Cortar a cauda",
+          "missable": true
+        },
+        {
+          "id": "dragon-greatsword",
+          "name": "Dragon Greatsword",
+          "note": "Cortar a cauda",
+          "missable": true
+        },
+        {
+          "id": "gravelord-sword",
+          "name": "Gravelord Sword"
+        },
+        {
+          "id": "dark-hand",
+          "name": "Dark Hand"
+        },
+        {
+          "id": "black-knight-sword",
+          "name": "Black Knight Sword"
+        },
+        {
+          "id": "black-knight-greatsword",
+          "name": "Black Knight Greatsword"
+        },
+        {
+          "id": "black-knight-greataxe",
+          "name": "Black Knight Greataxe"
+        },
+        {
+          "id": "black-knight-halberd",
+          "name": "Black Knight Halberd"
+        },
+        {
+          "id": "black-knight-shield",
+          "name": "Black Knight Shield"
+        },
+        {
+          "id": "channelers-trident",
+          "name": "Channeler's Trident"
+        },
+        {
+          "id": "crescent-axe",
+          "name": "Crescent Axe"
+        },
+        {
+          "id": "crest-shield",
+          "name": "Crest Shield"
+        },
+        {
+          "id": "giants-halberd",
+          "name": "Giant's Halberd"
+        },
+        {
+          "id": "silver-knight-straight-sword",
+          "name": "Silver Knight Straight Sword"
+        },
+        {
+          "id": "silver-knight-spear",
+          "name": "Silver Knight Spear"
+        },
+        {
+          "id": "silver-knight-shield",
+          "name": "Silver Knight Shield"
+        },
+        {
+          "id": "stone-greatsword",
+          "name": "Stone Greatsword"
+        },
+        {
+          "id": "stone-greatshield",
+          "name": "Stone Greatshield"
+        },
+        {
+          "id": "grant",
+          "name": "Grant"
+        },
+        {
+          "id": "sanctus",
+          "name": "Sanctus"
+        },
+        {
+          "id": "dragon-crest-shield",
+          "name": "Dragon Crest Shield"
+        },
+        {
+          "id": "havels-greatshield",
+          "name": "Havel's Greatshield"
+        },
+        {
+          "id": "dragon-tooth",
+          "name": "Dragon Tooth"
+        },
+        {
+          "id": "dragonslayer-greatbow",
+          "name": "Dragonslayer Greatbow"
+        },
+        {
+          "id": "velkas-rapier",
+          "name": "Velka's Rapier"
+        },
+        {
+          "id": "astoras-straight-sword",
+          "name": "Astora's Straight Sword"
+        },
+        {
+          "id": "bloodshield",
+          "name": "Bloodshield"
+        },
+        {
+          "id": "black-iron-greatshield",
+          "name": "Black Iron Greatshield"
+        },
+        {
+          "id": "effigy-shield",
+          "name": "Effigy Shield"
+        },
+        {
+          "id": "gargoyle-tail-axe",
+          "name": "Gargoyle Tail Axe",
+          "note": "Fontes divergem: pegue por garantia"
+        },
+        {
+          "id": "izalith-catalyst",
+          "name": "Izalith Catalyst",
+          "note": "Fontes divergem: pegue por garantia"
+        },
+        {
+          "id": "demons-spear",
+          "name": "Demon's Spear",
+          "note": "Fontes divergem: pegue por garantia"
+        }
+      ]
+    },
+    {
+      "id": "sorceries",
+      "name": "Wisdom of a Sage",
+      "desc": "As 24 feitiçarias",
+      "expected": 24,
+      "note": "Vários vêm do Big Hat Logan e do Griggs: salve o Griggs na Lower Undead Burg.",
+      "items": [
+        {
+          "id": "soul-arrow",
+          "name": "Soul Arrow"
+        },
+        {
+          "id": "great-soul-arrow",
+          "name": "Great Soul Arrow"
+        },
+        {
+          "id": "heavy-soul-arrow",
+          "name": "Heavy Soul Arrow"
+        },
+        {
+          "id": "great-heavy-soul-arrow",
+          "name": "Great Heavy Soul Arrow"
+        },
+        {
+          "id": "homing-soulmass",
+          "name": "Homing Soulmass"
+        },
+        {
+          "id": "soul-spear",
+          "name": "Soul Spear"
+        },
+        {
+          "id": "homing-crystal-soulmass",
+          "name": "Homing Crystal Soulmass"
+        },
+        {
+          "id": "crystal-soul-spear",
+          "name": "Crystal Soul Spear"
+        },
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon"
+        },
+        {
+          "id": "great-magic-weapon",
+          "name": "Great Magic Weapon"
+        },
+        {
+          "id": "crystal-magic-weapon",
+          "name": "Crystal Magic Weapon"
+        },
+        {
+          "id": "magic-shield",
+          "name": "Magic Shield"
+        },
+        {
+          "id": "strong-magic-shield",
+          "name": "Strong Magic Shield"
+        },
+        {
+          "id": "hidden-weapon",
+          "name": "Hidden Weapon"
+        },
+        {
+          "id": "hidden-body",
+          "name": "Hidden Body"
+        },
+        {
+          "id": "cast-light",
+          "name": "Cast Light"
+        },
+        {
+          "id": "hush",
+          "name": "Hush"
+        },
+        {
+          "id": "aural-decoy",
+          "name": "Aural Decoy"
+        },
+        {
+          "id": "repair",
+          "name": "Repair"
+        },
+        {
+          "id": "fall-control",
+          "name": "Fall Control"
+        },
+        {
+          "id": "chameleon",
+          "name": "Chameleon"
+        },
+        {
+          "id": "resist-curse",
+          "name": "Resist Curse"
+        },
+        {
+          "id": "remedy",
+          "name": "Remedy"
+        },
+        {
+          "id": "white-dragon-breath",
+          "name": "White Dragon Breath"
+        }
+      ]
+    },
+    {
+      "id": "pyromancies",
+      "name": "Bond of a Pyromancer",
+      "desc": "As 19 piromancias",
+      "expected": 19,
+      "note": "As de caos vêm da Quelana (precisa salvar o Laurentius e falar com ela).",
+      "items": [
+        {
+          "id": "fireball",
+          "name": "Fireball"
+        },
+        {
+          "id": "fire-orb",
+          "name": "Fire Orb"
+        },
+        {
+          "id": "great-fireball",
+          "name": "Great Fireball"
+        },
+        {
+          "id": "firestorm",
+          "name": "Firestorm"
+        },
+        {
+          "id": "fire-tempest",
+          "name": "Fire Tempest"
+        },
+        {
+          "id": "fire-surge",
+          "name": "Fire Surge"
+        },
+        {
+          "id": "fire-whip",
+          "name": "Fire Whip"
+        },
+        {
+          "id": "combustion",
+          "name": "Combustion"
+        },
+        {
+          "id": "great-combustion",
+          "name": "Great Combustion"
+        },
+        {
+          "id": "poison-mist",
+          "name": "Poison Mist"
+        },
+        {
+          "id": "toxic-mist",
+          "name": "Toxic Mist"
+        },
+        {
+          "id": "acid-surge",
+          "name": "Acid Surge"
+        },
+        {
+          "id": "iron-flesh",
+          "name": "Iron Flesh"
+        },
+        {
+          "id": "flash-sweat",
+          "name": "Flash Sweat"
+        },
+        {
+          "id": "undead-rapport",
+          "name": "Undead Rapport"
+        },
+        {
+          "id": "power-within",
+          "name": "Power Within"
+        },
+        {
+          "id": "great-chaos-fireball",
+          "name": "Great Chaos Fireball"
+        },
+        {
+          "id": "chaos-storm",
+          "name": "Chaos Storm"
+        },
+        {
+          "id": "chaos-fire-whip",
+          "name": "Chaos Fire Whip"
+        }
+      ]
+    },
+    {
+      "id": "miracles",
+      "name": "Prayer of a Maiden",
+      "desc": "Os 23 milagres",
+      "expected": 23,
+      "note": "Vários são recompensas de covenant (Warrior of Sunlight, Darkmoon, Gravelord).",
+      "items": [
+        {
+          "id": "heal",
+          "name": "Heal"
+        },
+        {
+          "id": "great-heal",
+          "name": "Great Heal"
+        },
+        {
+          "id": "great-heal-excerpt",
+          "name": "Great Heal Excerpt"
+        },
+        {
+          "id": "soothing-sunlight",
+          "name": "Soothing Sunlight"
+        },
+        {
+          "id": "replenishment",
+          "name": "Replenishment"
+        },
+        {
+          "id": "bountiful-sunlight",
+          "name": "Bountiful Sunlight"
+        },
+        {
+          "id": "force",
+          "name": "Force"
+        },
+        {
+          "id": "wrath-of-the-gods",
+          "name": "Wrath of the Gods"
+        },
+        {
+          "id": "emit-force",
+          "name": "Emit Force"
+        },
+        {
+          "id": "seek-guidance",
+          "name": "Seek Guidance"
+        },
+        {
+          "id": "lightning-spear",
+          "name": "Lightning Spear"
+        },
+        {
+          "id": "great-lightning-spear",
+          "name": "Great Lightning Spear"
+        },
+        {
+          "id": "sunlight-spear",
+          "name": "Sunlight Spear"
+        },
+        {
+          "id": "magic-barrier",
+          "name": "Magic Barrier"
+        },
+        {
+          "id": "great-magic-barrier",
+          "name": "Great Magic Barrier"
+        },
+        {
+          "id": "karmic-justice",
+          "name": "Karmic Justice"
+        },
+        {
+          "id": "tranquil-walk-of-peace",
+          "name": "Tranquil Walk of Peace"
+        },
+        {
+          "id": "homeward",
+          "name": "Homeward"
+        },
+        {
+          "id": "vow-of-silence",
+          "name": "Vow of Silence"
+        },
+        {
+          "id": "sunlight-blade",
+          "name": "Sunlight Blade"
+        },
+        {
+          "id": "darkmoon-blade",
+          "name": "Darkmoon Blade"
+        },
+        {
+          "id": "gravelord-sword-dance",
+          "name": "Gravelord Sword Dance"
+        },
+        {
+          "id": "gravelord-greatsword-dance",
+          "name": "Gravelord Greatsword Dance"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As duas conquistas de final",
+      "expected": 2,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "to-link-the-fire",
+          "name": "To Link the Fire",
+          "cycle": 0
+        },
+        {
+          "id": "dark-lord",
+          "name": "Dark Lord",
+          "cycle": 1
+        }
+      ]
+    },
+    {
+      "id": "covenants",
+      "name": "Covenants",
+      "desc": "Descobrir cada covenant",
+      "expected": 9,
+      "items": [
+        {
+          "id": "way-of-white",
+          "name": "Way of White"
+        },
+        {
+          "id": "princesss-guard",
+          "name": "Princess's Guard"
+        },
+        {
+          "id": "blade-of-the-darkmoon",
+          "name": "Blade of the Darkmoon"
+        },
+        {
+          "id": "warrior-of-sunlight",
+          "name": "Warrior of Sunlight"
+        },
+        {
+          "id": "forest-hunter",
+          "name": "Forest Hunter"
+        },
+        {
+          "id": "darkwraith",
+          "name": "Darkwraith"
+        },
+        {
+          "id": "path-of-the-dragon",
+          "name": "Path of the Dragon"
+        },
+        {
+          "id": "gravelord-servant",
+          "name": "Gravelord Servant"
+        },
+        {
+          "id": "chaos-servant",
+          "name": "Chaos Servant"
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "name": "Reforços",
+      "desc": "Arma no nível máximo em cada caminho",
+      "expected": 10,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "strongest-weapon",
+          "name": "Strongest Weapon"
+        },
+        {
+          "id": "crystal-weapon",
+          "name": "Crystal Weapon"
+        },
+        {
+          "id": "lightning-weapon",
+          "name": "Lightning Weapon"
+        },
+        {
+          "id": "raw-weapon",
+          "name": "Raw Weapon"
+        },
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon"
+        },
+        {
+          "id": "enchanted-weapon",
+          "name": "Enchanted Weapon"
+        },
+        {
+          "id": "divine-weapon",
+          "name": "Divine Weapon"
+        },
+        {
+          "id": "occult-weapon",
+          "name": "Occult Weapon"
+        },
+        {
+          "id": "fire-weapon",
+          "name": "Fire Weapon"
+        },
+        {
+          "id": "chaos-weapon",
+          "name": "Chaos Weapon"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 6,
+      "items": [
+        {
+          "id": "gravelord-nito",
+          "name": "Gravelord Nito"
+        },
+        {
+          "id": "bed-of-chaos",
+          "name": "Bed of Chaos"
+        },
+        {
+          "id": "four-kings",
+          "name": "Four Kings"
+        },
+        {
+          "id": "seath-the-scaleless",
+          "name": "Seath the Scaleless"
+        },
+        {
+          "id": "dark-sun-gwyndolin",
+          "name": "Dark Sun Gwyndolin"
+        },
+        {
+          "id": "crossbreed-priscilla",
+          "name": "Crossbreed Priscilla"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas de progresso",
+      "expected": 9,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "enkindle",
+          "name": "Enkindle"
+        },
+        {
+          "id": "estus-flask",
+          "name": "Estus Flask"
+        },
+        {
+          "id": "reach-lordran",
+          "name": "Reach Lordran"
+        },
+        {
+          "id": "ring-the-bell-undead-church",
+          "name": "Ring the Bell (Undead Church)"
+        },
+        {
+          "id": "ring-the-bell-quelaags-domain",
+          "name": "Ring the Bell (Quelaag's Domain)"
+        },
+        {
+          "id": "rite-of-kindling",
+          "name": "Rite of Kindling"
+        },
+        {
+          "id": "art-of-abysswalking",
+          "name": "Art of Abysswalking"
+        },
+        {
+          "id": "reach-anor-londo",
+          "name": "Reach Anor Londo"
+        },
+        {
+          "id": "lordvessel",
+          "name": "Lordvessel"
+        }
+      ]
+    }
+  ]
+}

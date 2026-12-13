@@ -1,0 +1,379 @@
+{
+  "id": "bb",
+  "slug": "bloodborne",
+  "name": "Bloodborne",
+  "short": "BB",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++"
+  ],
+  "wikiBase": "https://bloodborne.wiki.fextralife.com/",
+  "sources": [
+    "https://bloodborne.fandom.com/wiki/Trophies",
+    "https://bloodborne.fandom.com/wiki/Hunter_Tools",
+    "https://github.com/ZKjellberg/bloodborne-cheat-sheet"
+  ],
+  "notes": "Armas e ferramentas da DLC The Old Hunters não contam para a platina.",
+  "achievements": [
+    {
+      "id": "weapons",
+      "name": "Hunter's Essence",
+      "desc": "As 26 armas do jogo base",
+      "expected": 26,
+      "note": "Muitas são vendidas pelos Messengers depois de pegar a insígnia (badge) correspondente.",
+      "items": [
+        {
+          "id": "saw-cleaver",
+          "name": "Saw Cleaver",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "saw-spear",
+          "name": "Saw Spear",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "hunter-axe",
+          "name": "Hunter Axe",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "threaded-cane",
+          "name": "Threaded Cane",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "blade-of-mercy",
+          "name": "Blade of Mercy",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "kirkhammer",
+          "name": "Kirkhammer",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "ludwigs-holy-blade",
+          "name": "Ludwig's Holy Blade",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "reiterpallasch",
+          "name": "Reiterpallasch",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "chikage",
+          "name": "Chikage",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "rifle-spear",
+          "name": "Rifle Spear",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "stake-driver",
+          "name": "Stake Driver",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "tonitrus",
+          "name": "Tonitrus",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "logarius-wheel",
+          "name": "Logarius' Wheel",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "burial-blade",
+          "name": "Burial Blade",
+          "note": "Arma de truque"
+        },
+        {
+          "id": "beast-claw",
+          "name": "Beast Claw",
+          "note": "Chalice Dungeon (Ailing Loran)"
+        },
+        {
+          "id": "hunter-pistol",
+          "name": "Hunter Pistol",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "hunter-blunderbuss",
+          "name": "Hunter Blunderbuss",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "repeating-pistol",
+          "name": "Repeating Pistol",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "ludwigs-rifle",
+          "name": "Ludwig's Rifle",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "evelyn",
+          "name": "Evelyn",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "flamesprayer",
+          "name": "Flamesprayer",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "cannon",
+          "name": "Cannon",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "rosmarinus",
+          "name": "Rosmarinus",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "torch",
+          "name": "Torch",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "hunters-torch",
+          "name": "Hunter's Torch",
+          "note": "Mão esquerda"
+        },
+        {
+          "id": "wooden-shield",
+          "name": "Wooden Shield",
+          "note": "Mão esquerda"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Hunter's Craft",
+      "desc": "As 9 ferramentas de caçador especiais",
+      "expected": 9,
+      "items": [
+        {
+          "id": "old-hunter-bone",
+          "name": "Old Hunter Bone"
+        },
+        {
+          "id": "beast-roar",
+          "name": "Beast Roar"
+        },
+        {
+          "id": "messengers-gift",
+          "name": "Messenger's Gift"
+        },
+        {
+          "id": "executioners-gloves",
+          "name": "Executioner's Gloves"
+        },
+        {
+          "id": "empty-phantasm-shell",
+          "name": "Empty Phantasm Shell"
+        },
+        {
+          "id": "tiny-tonitrus",
+          "name": "Tiny Tonitrus"
+        },
+        {
+          "id": "choir-bell",
+          "name": "Choir Bell"
+        },
+        {
+          "id": "augur-of-ebrietas",
+          "name": "Augur of Ebrietas"
+        },
+        {
+          "id": "a-call-beyond",
+          "name": "A Call Beyond"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As três conquistas de final",
+      "expected": 3,
+      "wikiLinks": false,
+      "note": "A ordem por ciclo é só sugestão. Com backup do save antes do Gehrman dá pra economizar um ciclo.",
+      "items": [
+        {
+          "id": "yharnam-sunrise",
+          "name": "Yharnam Sunrise",
+          "cycle": 0
+        },
+        {
+          "id": "honoring-wishes",
+          "name": "Honoring Wishes",
+          "cycle": 1
+        },
+        {
+          "id": "childhoods-beginning",
+          "name": "Childhood's Beginning",
+          "cycle": 2,
+          "note": "Consuma 3 One Third of Umbilical Cord"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 16,
+      "items": [
+        {
+          "id": "father-gascoigne",
+          "name": "Father Gascoigne"
+        },
+        {
+          "id": "vicar-amelia",
+          "name": "Vicar Amelia"
+        },
+        {
+          "id": "shadow-of-yharnam",
+          "name": "Shadow of Yharnam"
+        },
+        {
+          "id": "rom-the-vacuous-spider",
+          "name": "Rom, the Vacuous Spider"
+        },
+        {
+          "id": "the-one-reborn",
+          "name": "The One Reborn"
+        },
+        {
+          "id": "micolash-host-of-the-nightmare",
+          "name": "Micolash, Host of the Nightmare"
+        },
+        {
+          "id": "mergos-wet-nurse",
+          "name": "Mergo's Wet Nurse"
+        },
+        {
+          "id": "cleric-beast",
+          "name": "Cleric Beast"
+        },
+        {
+          "id": "blood-starved-beast",
+          "name": "Blood-starved Beast"
+        },
+        {
+          "id": "witch-of-hemwick",
+          "name": "Witch of Hemwick"
+        },
+        {
+          "id": "darkbeast-paarl",
+          "name": "Darkbeast Paarl"
+        },
+        {
+          "id": "amygdala",
+          "name": "Amygdala"
+        },
+        {
+          "id": "martyr-logarius",
+          "name": "Martyr Logarius"
+        },
+        {
+          "id": "celestial-emissary",
+          "name": "Celestial Emissary"
+        },
+        {
+          "id": "ebrietas-daughter-of-the-cosmos",
+          "name": "Ebrietas, Daughter of the Cosmos"
+        },
+        {
+          "id": "yharnam-pthumerian-queen",
+          "name": "Yharnam, Pthumerian Queen",
+          "note": "Fim das Chalice Dungeons de Pthumeru"
+        }
+      ]
+    },
+    {
+      "id": "chalices",
+      "name": "Chalice Dungeons",
+      "desc": "Conquistas dos cálices",
+      "expected": 3,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "chalice-of-pthumeru",
+          "name": "Chalice of Pthumeru"
+        },
+        {
+          "id": "chalice-of-ailing-loran",
+          "name": "Chalice of Ailing Loran"
+        },
+        {
+          "id": "chalice-of-isz",
+          "name": "Chalice of Isz"
+        }
+      ]
+    },
+    {
+      "id": "areas",
+      "name": "Áreas",
+      "desc": "Conquistas de chegar em áreas",
+      "expected": 4,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "cainhurst",
+          "name": "Cainhurst"
+        },
+        {
+          "id": "the-choir",
+          "name": "The Choir"
+        },
+        {
+          "id": "the-source-of-the-dream",
+          "name": "The Source of the Dream"
+        },
+        {
+          "id": "nightmare-lecture-building",
+          "name": "Nightmare Lecture Building"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 5,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "weapon-master",
+          "name": "Weapon Master"
+        },
+        {
+          "id": "blood-gem-contact",
+          "name": "Blood Gem Contact"
+        },
+        {
+          "id": "blood-gem-master",
+          "name": "Blood Gem Master"
+        },
+        {
+          "id": "rune-contact",
+          "name": "Rune Contact"
+        },
+        {
+          "id": "rune-master",
+          "name": "Rune Master"
+        }
+      ]
+    }
+  ]
+}

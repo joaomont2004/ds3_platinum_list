@@ -1,0 +1,370 @@
+{
+  "id": "er",
+  "slug": "elden-ring",
+  "name": "Elden Ring",
+  "short": "ER",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++"
+  ],
+  "wikiBase": "https://eldenring.wiki.fextralife.com/",
+  "sources": [
+    "https://eldenring.wiki.fextralife.com/Trophy+&+Achievement+Guide",
+    "https://github.com/ZKjellberg/Elden-Ring-Cheat-Sheet"
+  ],
+  "notes": "Itens da DLC Shadow of the Erdtree não contam para a platina. Faça backup do save antes das escolhas de final.",
+  "achievements": [
+    {
+      "id": "armaments",
+      "name": "Legendary Armaments",
+      "desc": "As 9 armas lendárias",
+      "expected": 9,
+      "note": "Perdeu alguma? Todas reaparecem no NG+.",
+      "items": [
+        {
+          "id": "devourers-scepter",
+          "name": "Devourer's Scepter",
+          "missable": true,
+          "note": "Quest do Bernahl"
+        },
+        {
+          "id": "grafted-blade-greatsword",
+          "name": "Grafted Blade Greatsword"
+        },
+        {
+          "id": "sword-of-night-and-flame",
+          "name": "Sword of Night and Flame"
+        },
+        {
+          "id": "ruins-greatsword",
+          "name": "Ruins Greatsword"
+        },
+        {
+          "id": "dark-moon-greatsword",
+          "name": "Dark Moon Greatsword",
+          "note": "Quest da Ranni"
+        },
+        {
+          "id": "marais-executioners-sword",
+          "name": "Marais Executioner's Sword"
+        },
+        {
+          "id": "eclipse-shotel",
+          "name": "Eclipse Shotel"
+        },
+        {
+          "id": "golden-order-greatsword",
+          "name": "Golden Order Greatsword"
+        },
+        {
+          "id": "bolt-of-gransax",
+          "name": "Bolt of Gransax",
+          "missable": true,
+          "note": "Pegue antes de terminar Farum Azula"
+        }
+      ]
+    },
+    {
+      "id": "ashes",
+      "name": "Legendary Ashen Remains",
+      "desc": "As 6 cinzas lendárias",
+      "expected": 6,
+      "items": [
+        {
+          "id": "lhutel-the-headless",
+          "name": "Lhutel the Headless"
+        },
+        {
+          "id": "redmane-knight-ogha",
+          "name": "Redmane Knight Ogha"
+        },
+        {
+          "id": "mimic-tear",
+          "name": "Mimic Tear"
+        },
+        {
+          "id": "black-knife-tiche",
+          "name": "Black Knife Tiche",
+          "note": "Depois da quest da Ranni"
+        },
+        {
+          "id": "ancient-dragon-knight-kristoff",
+          "name": "Ancient Dragon Knight Kristoff"
+        },
+        {
+          "id": "cleanrot-knight-finlay",
+          "name": "Cleanrot Knight Finlay"
+        }
+      ]
+    },
+    {
+      "id": "spells",
+      "name": "Legendary Sorceries and Incantations",
+      "desc": "Os 7 feitiços e encantamentos lendários",
+      "expected": 7,
+      "items": [
+        {
+          "id": "rannis-dark-moon",
+          "name": "Ranni's Dark Moon",
+          "note": "Depois da quest da Ranni"
+        },
+        {
+          "id": "comet-azur",
+          "name": "Comet Azur"
+        },
+        {
+          "id": "stars-of-ruin",
+          "name": "Stars of Ruin",
+          "note": "Quest da Sellen"
+        },
+        {
+          "id": "founding-rain-of-stars",
+          "name": "Founding Rain of Stars"
+        },
+        {
+          "id": "flame-of-the-fell-god",
+          "name": "Flame of the Fell God"
+        },
+        {
+          "id": "greyolls-roar",
+          "name": "Greyoll's Roar"
+        },
+        {
+          "id": "elden-stars",
+          "name": "Elden Stars"
+        }
+      ]
+    },
+    {
+      "id": "talismans",
+      "name": "Legendary Talismans",
+      "desc": "Os 8 talismãs lendários",
+      "expected": 8,
+      "items": [
+        {
+          "id": "radagon-icon",
+          "name": "Radagon Icon"
+        },
+        {
+          "id": "radagons-soreseal",
+          "name": "Radagon's Soreseal"
+        },
+        {
+          "id": "moon-of-nokstella",
+          "name": "Moon of Nokstella",
+          "note": "Quest da Ranni"
+        },
+        {
+          "id": "godfrey-icon",
+          "name": "Godfrey Icon"
+        },
+        {
+          "id": "dragoncrest-greatshield-talisman",
+          "name": "Dragoncrest Greatshield Talisman"
+        },
+        {
+          "id": "marikas-soreseal",
+          "name": "Marika's Soreseal"
+        },
+        {
+          "id": "old-lords-talisman",
+          "name": "Old Lord's Talisman"
+        },
+        {
+          "id": "erdtrees-favor-plus2",
+          "name": "Erdtree's Favor +2"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As três conquistas de final",
+      "expected": 3,
+      "wikiLinks": false,
+      "note": "Com backup do save antes do último chefe dá pra pegar mais de um final no mesmo ciclo. A ordem por ciclo é só sugestão.",
+      "items": [
+        {
+          "id": "elden-lord",
+          "name": "Elden Lord",
+          "cycle": 0
+        },
+        {
+          "id": "age-of-the-stars",
+          "name": "Age of the Stars",
+          "cycle": 1,
+          "note": "Quest da Ranni"
+        },
+        {
+          "id": "lord-of-frenzied-flame",
+          "name": "Lord of Frenzied Flame",
+          "cycle": 2
+        }
+      ]
+    },
+    {
+      "id": "shardbearers",
+      "name": "Shardbearers",
+      "desc": "Os 6 portadores de Grandes Runas",
+      "expected": 6,
+      "items": [
+        {
+          "id": "godrick-the-grafted",
+          "name": "Godrick the Grafted"
+        },
+        {
+          "id": "starscourge-radahn",
+          "name": "Starscourge Radahn"
+        },
+        {
+          "id": "morgott-the-omen-king",
+          "name": "Morgott, the Omen King"
+        },
+        {
+          "id": "rykard-lord-of-blasphemy",
+          "name": "Rykard, Lord of Blasphemy"
+        },
+        {
+          "id": "mohg-lord-of-blood",
+          "name": "Mohg, Lord of Blood"
+        },
+        {
+          "id": "malenia-blade-of-miquella",
+          "name": "Malenia, Blade of Miquella"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 24,
+      "items": [
+        {
+          "id": "margit-the-fell-omen",
+          "name": "Margit, the Fell Omen"
+        },
+        {
+          "id": "leonine-misbegotten",
+          "name": "Leonine Misbegotten"
+        },
+        {
+          "id": "red-wolf-of-radagon",
+          "name": "Red Wolf of Radagon"
+        },
+        {
+          "id": "rennala-queen-of-the-full-moon",
+          "name": "Rennala, Queen of the Full Moon"
+        },
+        {
+          "id": "royal-knight-loretta",
+          "name": "Royal Knight Loretta"
+        },
+        {
+          "id": "magma-wyrm-makar",
+          "name": "Magma Wyrm Makar"
+        },
+        {
+          "id": "ancestor-spirit",
+          "name": "Ancestor Spirit"
+        },
+        {
+          "id": "mimic-tear",
+          "name": "Mimic Tear"
+        },
+        {
+          "id": "godfrey-first-elden-lord",
+          "name": "Godfrey, First Elden Lord"
+        },
+        {
+          "id": "dragonkin-soldier-of-nokstella",
+          "name": "Dragonkin Soldier of Nokstella"
+        },
+        {
+          "id": "astel-naturalborn-of-the-void",
+          "name": "Astel, Naturalborn of the Void"
+        },
+        {
+          "id": "regal-ancestor-spirit",
+          "name": "Regal Ancestor Spirit"
+        },
+        {
+          "id": "valiant-gargoyles",
+          "name": "Valiant Gargoyles"
+        },
+        {
+          "id": "elemer-of-the-briar",
+          "name": "Elemer of the Briar"
+        },
+        {
+          "id": "godskin-noble",
+          "name": "Godskin Noble"
+        },
+        {
+          "id": "commander-niall",
+          "name": "Commander Niall"
+        },
+        {
+          "id": "fire-giant",
+          "name": "Fire Giant"
+        },
+        {
+          "id": "godskin-duo",
+          "name": "Godskin Duo"
+        },
+        {
+          "id": "loretta-knight-of-the-haligtree",
+          "name": "Loretta, Knight of the Haligtree"
+        },
+        {
+          "id": "maliketh-the-black-blade",
+          "name": "Maliketh, the Black Blade"
+        },
+        {
+          "id": "hoarah-loux-the-warrior",
+          "name": "Hoarah Loux the Warrior"
+        },
+        {
+          "id": "mohg-the-omen",
+          "name": "Mohg, the Omen"
+        },
+        {
+          "id": "dragonlord-placidusax",
+          "name": "Dragonlord Placidusax"
+        },
+        {
+          "id": "lichdragon-fortissax",
+          "name": "Lichdragon Fortissax"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 4,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "roundtable-hold",
+          "name": "Roundtable Hold"
+        },
+        {
+          "id": "great-rune",
+          "name": "Great Rune"
+        },
+        {
+          "id": "erdtree-aflame",
+          "name": "Erdtree Aflame"
+        },
+        {
+          "id": "god-slaying-armament",
+          "name": "God-Slaying Armament"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "id": "ds2",
+  "slug": "dark-souls-2",
+  "name": "Dark Souls II: Scholar of the First Sin",
+  "short": "DS2",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+"
+  ],
+  "wikiBase": "https://darksouls2.wiki.fextralife.com/",
+  "sources": [
+    "https://darksouls.fandom.com/wiki/Achievements/Trophies_(Dark_Souls_II)",
+    "https://darksouls.fandom.com/wiki/Sorcery_(Dark_Souls_II)",
+    "https://darksouls.fandom.com/wiki/Miracle_(Dark_Souls_II)",
+    "https://darksouls.fandom.com/wiki/Pyromancy_(Dark_Souls_II)",
+    "https://darksouls.fandom.com/wiki/Hexes",
+    "https://darksouls.fandom.com/wiki/Gestures_(Dark_Souls_II)",
+    "https://github.com/xenevel/dark-souls-2-sotfs-cheat-sheet"
+  ],
+  "notes": "Lista da versão Scholar of the First Sin. Magias de NPCs que podem morrer ou ir embora são o maior risco: compre tudo antes.",
+  "achievements": [
+    {
+      "id": "sorceries",
+      "name": "Master of Sorcery",
+      "desc": "As 31 feitiçarias",
+      "expected": 31,
+      "items": [
+        {
+          "id": "soul-arrow",
+          "name": "Soul Arrow"
+        },
+        {
+          "id": "great-soul-arrow",
+          "name": "Great Soul Arrow"
+        },
+        {
+          "id": "heavy-soul-arrow",
+          "name": "Heavy Soul Arrow"
+        },
+        {
+          "id": "great-heavy-soul-arrow",
+          "name": "Great Heavy Soul Arrow"
+        },
+        {
+          "id": "homing-soul-arrow",
+          "name": "Homing Soul Arrow"
+        },
+        {
+          "id": "heavy-homing-soul-arrow",
+          "name": "Heavy Homing Soul Arrow"
+        },
+        {
+          "id": "homing-soulmass",
+          "name": "Homing Soulmass"
+        },
+        {
+          "id": "homing-crystal-soulmass",
+          "name": "Homing Crystal Soulmass"
+        },
+        {
+          "id": "soul-spear",
+          "name": "Soul Spear"
+        },
+        {
+          "id": "crystal-soul-spear",
+          "name": "Crystal Soul Spear"
+        },
+        {
+          "id": "shockwave",
+          "name": "Shockwave"
+        },
+        {
+          "id": "soul-spear-barrage",
+          "name": "Soul Spear Barrage"
+        },
+        {
+          "id": "soul-shower",
+          "name": "Soul Shower"
+        },
+        {
+          "id": "soul-greatsword",
+          "name": "Soul Greatsword"
+        },
+        {
+          "id": "soul-vortex",
+          "name": "Soul Vortex"
+        },
+        {
+          "id": "soul-bolt",
+          "name": "Soul Bolt"
+        },
+        {
+          "id": "soul-geyser",
+          "name": "Soul Geyser"
+        },
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon"
+        },
+        {
+          "id": "great-magic-weapon",
+          "name": "Great Magic Weapon"
+        },
+        {
+          "id": "crystal-magic-weapon",
+          "name": "Crystal Magic Weapon"
+        },
+        {
+          "id": "strong-magic-shield",
+          "name": "Strong Magic Shield"
+        },
+        {
+          "id": "yearn",
+          "name": "Yearn"
+        },
+        {
+          "id": "hush",
+          "name": "Hush"
+        },
+        {
+          "id": "fall-control",
+          "name": "Fall Control"
+        },
+        {
+          "id": "hidden-weapon",
+          "name": "Hidden Weapon"
+        },
+        {
+          "id": "repair",
+          "name": "Repair"
+        },
+        {
+          "id": "cast-light",
+          "name": "Cast Light"
+        },
+        {
+          "id": "chameleon",
+          "name": "Chameleon"
+        },
+        {
+          "id": "unleash-magic",
+          "name": "Unleash Magic"
+        },
+        {
+          "id": "focus-souls",
+          "name": "Focus Souls"
+        },
+        {
+          "id": "soul-flash",
+          "name": "Soul Flash"
+        }
+      ]
+    },
+    {
+      "id": "miracles",
+      "name": "Master of Miracles",
+      "desc": "Os 28 milagres",
+      "expected": 28,
+      "items": [
+        {
+          "id": "heal",
+          "name": "Heal"
+        },
+        {
+          "id": "med-heal",
+          "name": "Med Heal"
+        },
+        {
+          "id": "great-heal-excerpt",
+          "name": "Great Heal Excerpt"
+        },
+        {
+          "id": "great-heal",
+          "name": "Great Heal"
+        },
+        {
+          "id": "soothing-sunlight",
+          "name": "Soothing Sunlight"
+        },
+        {
+          "id": "replenishment",
+          "name": "Replenishment"
+        },
+        {
+          "id": "resplendent-life",
+          "name": "Resplendent Life"
+        },
+        {
+          "id": "bountiful-sunlight",
+          "name": "Bountiful Sunlight"
+        },
+        {
+          "id": "caressing-prayer",
+          "name": "Caressing Prayer"
+        },
+        {
+          "id": "force",
+          "name": "Force"
+        },
+        {
+          "id": "wrath-of-the-gods",
+          "name": "Wrath of the Gods"
+        },
+        {
+          "id": "emit-force",
+          "name": "Emit Force"
+        },
+        {
+          "id": "heavenly-thunder",
+          "name": "Heavenly Thunder"
+        },
+        {
+          "id": "lightning-spear",
+          "name": "Lightning Spear"
+        },
+        {
+          "id": "great-lightning-spear",
+          "name": "Great Lightning Spear"
+        },
+        {
+          "id": "sunlight-spear",
+          "name": "Sunlight Spear"
+        },
+        {
+          "id": "soul-appease",
+          "name": "Soul Appease"
+        },
+        {
+          "id": "blinding-bolt",
+          "name": "Blinding Bolt"
+        },
+        {
+          "id": "magic-barrier",
+          "name": "Magic Barrier"
+        },
+        {
+          "id": "great-magic-barrier",
+          "name": "Great Magic Barrier"
+        },
+        {
+          "id": "homeward",
+          "name": "Homeward"
+        },
+        {
+          "id": "guidance",
+          "name": "Guidance"
+        },
+        {
+          "id": "sacred-oath",
+          "name": "Sacred Oath"
+        },
+        {
+          "id": "unveil",
+          "name": "Unveil"
+        },
+        {
+          "id": "perseverance",
+          "name": "Perseverance"
+        },
+        {
+          "id": "sunlight-blade",
+          "name": "Sunlight Blade"
+        },
+        {
+          "id": "denial",
+          "name": "Denial"
+        },
+        {
+          "id": "splintering-lightning-spear",
+          "name": "Splintering Lightning Spear"
+        }
+      ]
+    },
+    {
+      "id": "pyromancies",
+      "name": "Master of Pyromancy",
+      "desc": "As 24 piromancias",
+      "expected": 24,
+      "items": [
+        {
+          "id": "fireball",
+          "name": "Fireball"
+        },
+        {
+          "id": "fire-orb",
+          "name": "Fire Orb"
+        },
+        {
+          "id": "great-fireball",
+          "name": "Great Fireball"
+        },
+        {
+          "id": "great-chaos-fireball",
+          "name": "Great Chaos Fireball"
+        },
+        {
+          "id": "firestorm",
+          "name": "Firestorm"
+        },
+        {
+          "id": "fire-tempest",
+          "name": "Fire Tempest"
+        },
+        {
+          "id": "chaos-storm",
+          "name": "Chaos Storm"
+        },
+        {
+          "id": "combustion",
+          "name": "Combustion"
+        },
+        {
+          "id": "great-combustion",
+          "name": "Great Combustion"
+        },
+        {
+          "id": "fire-whip",
+          "name": "Fire Whip"
+        },
+        {
+          "id": "poison-mist",
+          "name": "Poison Mist"
+        },
+        {
+          "id": "toxic-mist",
+          "name": "Toxic Mist"
+        },
+        {
+          "id": "acid-surge",
+          "name": "Acid Surge"
+        },
+        {
+          "id": "lingering-flame",
+          "name": "Lingering Flame"
+        },
+        {
+          "id": "flame-swathe",
+          "name": "Flame Swathe"
+        },
+        {
+          "id": "forbidden-sun",
+          "name": "Forbidden Sun"
+        },
+        {
+          "id": "flame-weapon",
+          "name": "Flame Weapon"
+        },
+        {
+          "id": "flash-sweat",
+          "name": "Flash Sweat"
+        },
+        {
+          "id": "iron-flesh",
+          "name": "Iron Flesh"
+        },
+        {
+          "id": "warmth",
+          "name": "Warmth"
+        },
+        {
+          "id": "immolation",
+          "name": "Immolation"
+        },
+        {
+          "id": "outcry",
+          "name": "Outcry"
+        },
+        {
+          "id": "dance-of-fire",
+          "name": "Dance of Fire"
+        },
+        {
+          "id": "fire-snake",
+          "name": "Fire Snake"
+        }
+      ]
+    },
+    {
+      "id": "hexes",
+      "name": "Master of Hexes",
+      "desc": "Os 23 hexes",
+      "expected": 23,
+      "items": [
+        {
+          "id": "dark-orb",
+          "name": "Dark Orb"
+        },
+        {
+          "id": "dark-hail",
+          "name": "Dark Hail"
+        },
+        {
+          "id": "dark-fog",
+          "name": "Dark Fog"
+        },
+        {
+          "id": "affinity",
+          "name": "Affinity"
+        },
+        {
+          "id": "dead-again",
+          "name": "Dead Again"
+        },
+        {
+          "id": "dark-weapon",
+          "name": "Dark Weapon"
+        },
+        {
+          "id": "whisper-of-despair",
+          "name": "Whisper of Despair"
+        },
+        {
+          "id": "repel",
+          "name": "Repel"
+        },
+        {
+          "id": "twisted-barricade",
+          "name": "Twisted Barricade"
+        },
+        {
+          "id": "numbness",
+          "name": "Numbness"
+        },
+        {
+          "id": "scraps-of-life",
+          "name": "Scraps of Life"
+        },
+        {
+          "id": "darkstorm",
+          "name": "Darkstorm"
+        },
+        {
+          "id": "resonant-soul",
+          "name": "Resonant Soul"
+        },
+        {
+          "id": "great-resonant-soul",
+          "name": "Great Resonant Soul"
+        },
+        {
+          "id": "climax",
+          "name": "Climax"
+        },
+        {
+          "id": "resonant-flesh",
+          "name": "Resonant Flesh"
+        },
+        {
+          "id": "resonant-weapon",
+          "name": "Resonant Weapon"
+        },
+        {
+          "id": "lifedrain-patch",
+          "name": "Lifedrain Patch"
+        },
+        {
+          "id": "profound-still",
+          "name": "Profound Still"
+        },
+        {
+          "id": "promised-walk-of-peace",
+          "name": "Promised Walk of Peace"
+        },
+        {
+          "id": "dark-greatsword",
+          "name": "Dark Greatsword"
+        },
+        {
+          "id": "recollection",
+          "name": "Recollection"
+        },
+        {
+          "id": "dark-dance",
+          "name": "Dark Dance"
+        }
+      ]
+    },
+    {
+      "id": "gestures",
+      "name": "Gesture Maestro",
+      "desc": "Os 20 gestos",
+      "expected": 20,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "point",
+          "name": "Point",
+          "note": "Automático"
+        },
+        {
+          "id": "i-wont-bite",
+          "name": "I Won't Bite",
+          "note": "Automático"
+        },
+        {
+          "id": "bow",
+          "name": "Bow",
+          "note": "Automático"
+        },
+        {
+          "id": "wave",
+          "name": "Wave",
+          "note": "Automático"
+        },
+        {
+          "id": "pumped-up",
+          "name": "Pumped Up",
+          "note": "Automático"
+        },
+        {
+          "id": "warcry",
+          "name": "Warcry",
+          "note": "Automático"
+        },
+        {
+          "id": "righty-ho",
+          "name": "Righty-ho!",
+          "note": "Automático"
+        },
+        {
+          "id": "no-way",
+          "name": "No Way",
+          "note": "Automático"
+        },
+        {
+          "id": "welcome",
+          "name": "Welcome",
+          "note": "Saulden"
+        },
+        {
+          "id": "duel-bow",
+          "name": "Duel Bow",
+          "note": "Blue Sentinel Targray"
+        },
+        {
+          "id": "fist-pump",
+          "name": "Fist Pump",
+          "note": "Creighton"
+        },
+        {
+          "id": "praise-the-sun",
+          "name": "Praise the Sun",
+          "note": "Heirs of the Sun"
+        },
+        {
+          "id": "mock",
+          "name": "Mock",
+          "note": "Straid"
+        },
+        {
+          "id": "prostration",
+          "name": "Prostration",
+          "note": "Gilligan"
+        },
+        {
+          "id": "joy",
+          "name": "Joy",
+          "note": "Benhart"
+        },
+        {
+          "id": "decapitate",
+          "name": "Decapitate",
+          "note": "Cabeça do Vengarl"
+        },
+        {
+          "id": "warmup",
+          "name": "Warmup",
+          "note": "Tark"
+        },
+        {
+          "id": "this-ones-me",
+          "name": "This One's Me",
+          "note": "Wellager"
+        },
+        {
+          "id": "have-mercy",
+          "name": "Have Mercy!",
+          "note": "Agdayne"
+        },
+        {
+          "id": "hurrah",
+          "name": "Hurrah!",
+          "note": "Drummond"
+        }
+      ]
+    },
+    {
+      "id": "covenants",
+      "name": "Covenants",
+      "desc": "Descobrir cada covenant",
+      "expected": 9,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "brilliant-covenant",
+          "name": "Brilliant Covenant",
+          "note": "Heirs of the Sun"
+        },
+        {
+          "id": "protector-covenant",
+          "name": "Protector Covenant",
+          "note": "Blue Sentinels"
+        },
+        {
+          "id": "sanguinary-covenant",
+          "name": "Sanguinary Covenant",
+          "note": "Brotherhood of Blood"
+        },
+        {
+          "id": "covenant-of-the-meek",
+          "name": "Covenant of the Meek",
+          "note": "Way of Blue"
+        },
+        {
+          "id": "gnawing-covenant",
+          "name": "Gnawing Covenant",
+          "note": "Rat King"
+        },
+        {
+          "id": "clangorous-covenant",
+          "name": "Clangorous Covenant",
+          "note": "Bell Keepers"
+        },
+        {
+          "id": "covenant-of-ancients",
+          "name": "Covenant of Ancients",
+          "note": "Dragon Remnants"
+        },
+        {
+          "id": "covenant-of-the-fittest",
+          "name": "Covenant of the Fittest",
+          "note": "Company of Champions"
+        },
+        {
+          "id": "abysmal-covenant",
+          "name": "Abysmal Covenant",
+          "note": "Pilgrims of Dark"
+        }
+      ]
+    },
+    {
+      "id": "npcs",
+      "name": "NPCs",
+      "desc": "Herdar o equipamento dos NPCs",
+      "expected": 6,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "moonlight-greatsword",
+          "name": "Moonlight Greatsword",
+          "note": "Benhart of Jugo"
+        },
+        {
+          "id": "holder-of-the-fort",
+          "name": "Holder of the Fort",
+          "note": "Captain Drummond"
+        },
+        {
+          "id": "lucatiel",
+          "name": "Lucatiel",
+          "note": "Lucatiel of Mirrah"
+        },
+        {
+          "id": "smith-for-life",
+          "name": "Smith for Life",
+          "note": "Steady Hand McDuff"
+        },
+        {
+          "id": "garrulous-miser",
+          "name": "Garrulous Miser",
+          "note": "Laddersmith Gilligan"
+        },
+        {
+          "id": "reflections-on-disembodiment",
+          "name": "Reflections on Disembodiment",
+          "note": "Cabeça do Vengarl"
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "name": "Progresso",
+      "desc": "Chefes, fogueiras e história",
+      "expected": 11,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "self-recollection",
+          "name": "Self Recollection"
+        },
+        {
+          "id": "last-giant",
+          "name": "Last Giant"
+        },
+        {
+          "id": "sinners-bonfire",
+          "name": "Sinner's Bonfire"
+        },
+        {
+          "id": "iron-keep-bonfire",
+          "name": "Iron Keep Bonfire"
+        },
+        {
+          "id": "gulch-bonfire",
+          "name": "Gulch Bonfire"
+        },
+        {
+          "id": "brightstone-bonfire",
+          "name": "Brightstone Bonfire"
+        },
+        {
+          "id": "looking-glass-knight",
+          "name": "Looking Glass Knight"
+        },
+        {
+          "id": "kings-ring",
+          "name": "King's Ring"
+        },
+        {
+          "id": "vendrick",
+          "name": "Vendrick"
+        },
+        {
+          "id": "ancient-dragon",
+          "name": "Ancient Dragon"
+        },
+        {
+          "id": "the-heir",
+          "name": "The Heir"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 6,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "this-is-dark-souls",
+          "name": "This is Dark Souls"
+        },
+        {
+          "id": "supreme-weapon",
+          "name": "Supreme Weapon"
+        },
+        {
+          "id": "selfless-giver",
+          "name": "Selfless Giver"
+        },
+        {
+          "id": "curious-map",
+          "name": "Curious Map"
+        },
+        {
+          "id": "change-of-clothes",
+          "name": "Change of Clothes"
+        },
+        {
+          "id": "gathering-of-exiles",
+          "name": "Gathering of Exiles"
+        }
+      ]
+    }
+  ]
+}

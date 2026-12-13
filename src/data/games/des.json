@@ -1,0 +1,494 @@
+{
+  "id": "des",
+  "slug": "demons-souls",
+  "name": "Demon's Souls (PS5)",
+  "short": "DeS",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+"
+  ],
+  "wikiBase": "https://demonssouls.wiki.fextralife.com/",
+  "sources": [
+    "https://www.powerpyx.com/demons-souls-ps5-remake-trophy-guide-roadmap/",
+    "https://demonssouls.wiki.fextralife.com/Trophy_Guide",
+    "https://demonssouls.wiki.fextralife.com/Rings",
+    "https://www.powerpyx.com/demons-souls-ps5-remake-all-rings-locations/",
+    "https://github.com/iforgottosave/demons-souls-cheat-sheet"
+  ],
+  "notes": "Lista do remake de PS5. Não gaste almas de demônio à toa: várias magias e anéis dependem delas, e algumas exigem tendência de mundo/personagem.",
+  "achievements": [
+    {
+      "id": "spells",
+      "name": "Sage's Trophy",
+      "desc": "As 22 magias",
+      "expected": 22,
+      "note": "Resgate o Sage Freke e a Yuria: muitas magias dependem deles.",
+      "items": [
+        {
+          "id": "soul-arrow",
+          "name": "Soul Arrow"
+        },
+        {
+          "id": "flame-toss",
+          "name": "Flame Toss"
+        },
+        {
+          "id": "fireball",
+          "name": "Fireball"
+        },
+        {
+          "id": "firestorm",
+          "name": "Firestorm"
+        },
+        {
+          "id": "fire-spray",
+          "name": "Fire Spray"
+        },
+        {
+          "id": "ignite",
+          "name": "Ignite"
+        },
+        {
+          "id": "homing-soul-arrow",
+          "name": "Homing Soul Arrow"
+        },
+        {
+          "id": "soul-ray",
+          "name": "Soul Ray"
+        },
+        {
+          "id": "soulsucker",
+          "name": "Soulsucker"
+        },
+        {
+          "id": "soul-thirst",
+          "name": "Soul Thirst"
+        },
+        {
+          "id": "enchant-weapon",
+          "name": "Enchant Weapon"
+        },
+        {
+          "id": "light-weapon",
+          "name": "Light Weapon"
+        },
+        {
+          "id": "curse-weapon",
+          "name": "Curse Weapon"
+        },
+        {
+          "id": "protection",
+          "name": "Protection"
+        },
+        {
+          "id": "warding",
+          "name": "Warding"
+        },
+        {
+          "id": "water-veil",
+          "name": "Water Veil"
+        },
+        {
+          "id": "cloak",
+          "name": "Cloak"
+        },
+        {
+          "id": "relief",
+          "name": "Relief"
+        },
+        {
+          "id": "acid-cloud",
+          "name": "Acid Cloud"
+        },
+        {
+          "id": "poison-cloud",
+          "name": "Poison Cloud"
+        },
+        {
+          "id": "death-cloud",
+          "name": "Death Cloud"
+        },
+        {
+          "id": "familiars-prank",
+          "name": "Familiar's Prank"
+        }
+      ]
+    },
+    {
+      "id": "miracles",
+      "name": "Saint's Trophy",
+      "desc": "Os 12 milagres",
+      "expected": 12,
+      "note": "Resgate o Saint Urbain: vários milagres vêm dele.",
+      "items": [
+        {
+          "id": "heal",
+          "name": "Heal"
+        },
+        {
+          "id": "recovery",
+          "name": "Recovery"
+        },
+        {
+          "id": "regeneration",
+          "name": "Regeneration"
+        },
+        {
+          "id": "cure",
+          "name": "Cure"
+        },
+        {
+          "id": "antidote",
+          "name": "Antidote"
+        },
+        {
+          "id": "evacuate",
+          "name": "Evacuate"
+        },
+        {
+          "id": "banish",
+          "name": "Banish"
+        },
+        {
+          "id": "gods-wrath",
+          "name": "God's Wrath"
+        },
+        {
+          "id": "anti-magic-field",
+          "name": "Anti-Magic Field"
+        },
+        {
+          "id": "hidden-soul",
+          "name": "Hidden Soul"
+        },
+        {
+          "id": "second-chance",
+          "name": "Second Chance"
+        },
+        {
+          "id": "resurrection",
+          "name": "Resurrection"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "name": "King of Rings",
+      "desc": "Os 30 anéis",
+      "expected": 30,
+      "note": "Alguns pedem tendência Pure White ou Pure Black.",
+      "items": [
+        {
+          "id": "cling-ring",
+          "name": "Cling Ring"
+        },
+        {
+          "id": "ring-of-great-strength",
+          "name": "Ring of Great Strength"
+        },
+        {
+          "id": "thief-ring",
+          "name": "Thief Ring"
+        },
+        {
+          "id": "ring-of-magical-nature",
+          "name": "Ring of Magical Nature"
+        },
+        {
+          "id": "ring-of-the-accursed",
+          "name": "Ring of the Accursed"
+        },
+        {
+          "id": "ring-of-poison-resistance",
+          "name": "Ring of Poison Resistance"
+        },
+        {
+          "id": "plague-resistance-ring",
+          "name": "Plague Resistance Ring"
+        },
+        {
+          "id": "masters-ring",
+          "name": "Master's Ring"
+        },
+        {
+          "id": "clever-rats-ring",
+          "name": "Clever Rat's Ring"
+        },
+        {
+          "id": "ring-of-magical-sharpness",
+          "name": "Ring of Magical Sharpness"
+        },
+        {
+          "id": "fragrant-ring",
+          "name": "Fragrant Ring"
+        },
+        {
+          "id": "regenerators-ring",
+          "name": "Regenerator's Ring"
+        },
+        {
+          "id": "graverobbers-ring",
+          "name": "Graverobber's Ring"
+        },
+        {
+          "id": "gash-resistance-ring",
+          "name": "Gash Resistance Ring"
+        },
+        {
+          "id": "ronins-ring",
+          "name": "Ronin's Ring"
+        },
+        {
+          "id": "ring-of-magical-dullness",
+          "name": "Ring of Magical Dullness"
+        },
+        {
+          "id": "cat-ring",
+          "name": "Cat Ring"
+        },
+        {
+          "id": "ring-of-sincere-prayer",
+          "name": "Ring of Sincere Prayer"
+        },
+        {
+          "id": "allys-ring",
+          "name": "Ally's Ring"
+        },
+        {
+          "id": "dull-rats-ring",
+          "name": "Dull Rat's Ring"
+        },
+        {
+          "id": "eternal-warriors-ring",
+          "name": "Eternal Warrior's Ring"
+        },
+        {
+          "id": "foes-ring",
+          "name": "Foe's Ring"
+        },
+        {
+          "id": "ring-of-avarice",
+          "name": "Ring of Avarice"
+        },
+        {
+          "id": "ring-of-devout-prayer",
+          "name": "Ring of Devout Prayer"
+        },
+        {
+          "id": "flame-resistance-ring",
+          "name": "Flame Resistance Ring"
+        },
+        {
+          "id": "ring-of-herculean-strength",
+          "name": "Ring of Herculean Strength"
+        },
+        {
+          "id": "providential-ring",
+          "name": "Providential Ring",
+          "note": "Novo no PS5"
+        },
+        {
+          "id": "ring-of-longevity",
+          "name": "Ring of Longevity",
+          "note": "Novo no PS5"
+        },
+        {
+          "id": "sodden-ring",
+          "name": "Sodden Ring",
+          "note": "Novo no PS5"
+        },
+        {
+          "id": "ring-of-uneven-scales",
+          "name": "Ring of Uneven Scales",
+          "note": "Novo no PS5"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 16,
+      "items": [
+        {
+          "id": "phalanx",
+          "name": "Phalanx"
+        },
+        {
+          "id": "tower-knight",
+          "name": "Tower Knight"
+        },
+        {
+          "id": "penetrator",
+          "name": "Penetrator"
+        },
+        {
+          "id": "false-king",
+          "name": "False King"
+        },
+        {
+          "id": "armor-spider",
+          "name": "Armor Spider"
+        },
+        {
+          "id": "flamelurker",
+          "name": "Flamelurker"
+        },
+        {
+          "id": "dragon-god",
+          "name": "Dragon God"
+        },
+        {
+          "id": "fools-idol",
+          "name": "Fool's Idol"
+        },
+        {
+          "id": "maneater",
+          "name": "Maneater"
+        },
+        {
+          "id": "old-monk",
+          "name": "Old Monk"
+        },
+        {
+          "id": "adjudicator",
+          "name": "Adjudicator"
+        },
+        {
+          "id": "old-hero",
+          "name": "Old Hero"
+        },
+        {
+          "id": "storm-king",
+          "name": "Storm King"
+        },
+        {
+          "id": "leechmonger",
+          "name": "Leechmonger"
+        },
+        {
+          "id": "dirty-colossus",
+          "name": "Dirty Colossus"
+        },
+        {
+          "id": "maiden-astraea",
+          "name": "Maiden Astraea"
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "name": "Desafios",
+      "desc": "Troféus de desafio em chefes e fases",
+      "expected": 9,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "one-shall-fall",
+          "name": "One Shall Fall",
+          "note": "Tower Knight sem matar os arqueiros"
+        },
+        {
+          "id": "brother-in-arms",
+          "name": "Brother-in-Arms",
+          "note": "Penetrator com o Biorr"
+        },
+        {
+          "id": "fists-of-legend",
+          "name": "Fists of Legend",
+          "note": "Dragon God com Hands of God"
+        },
+        {
+          "id": "time-for-rolling",
+          "name": "Time for Rolling",
+          "note": "Passarela das flechas na Tower of Latria"
+        },
+        {
+          "id": "not-fooled",
+          "name": "Not Fooled",
+          "note": "Fool's Idol sem bater nos clones"
+        },
+        {
+          "id": "one-shall-stand",
+          "name": "One Shall Stand",
+          "note": "Adjudicator sem ele cair"
+        },
+        {
+          "id": "may-you-be-unharmed",
+          "name": "May you be unharmed",
+          "note": "Maiden Astraea sem matar o Garl Vinland"
+        },
+        {
+          "id": "return-to-form",
+          "name": "Return to Form",
+          "note": "Online: ajudar alguém num chefe"
+        },
+        {
+          "id": "unwelcome-guest",
+          "name": "Unwelcome Guest",
+          "note": "Online: vencer como invasor"
+        }
+      ]
+    },
+    {
+      "id": "npcs",
+      "name": "NPCs e itens",
+      "desc": "Troféus de NPCs e itens especiais",
+      "expected": 7,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "a-dash-of-sage",
+          "name": "A Dash of Sage",
+          "note": "Resgatar Sage Freke"
+        },
+        {
+          "id": "umbasa",
+          "name": "Umbasa",
+          "note": "Resgatar Saint Urbain"
+        },
+        {
+          "id": "witch-in-the-tower",
+          "name": "Witch in the Tower",
+          "note": "Resgatar Yuria"
+        },
+        {
+          "id": "worthy-of-the-sword",
+          "name": "Worthy of the Sword",
+          "note": "Makoto para Satsuki (Pure White)"
+        },
+        {
+          "id": "road-to-possibilities",
+          "name": "Road to Possibilities",
+          "note": "Searing Demon Soul para o Ed"
+        },
+        {
+          "id": "one-of-the-few",
+          "name": "One of the few",
+          "note": "Istarelle (Pure White)"
+        },
+        {
+          "id": "legacy-of-the-kings",
+          "name": "Legacy of the Kings",
+          "cycle": 1,
+          "note": "Northern Regalia: precisa do NG+"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "Final",
+      "desc": "Conquista do final",
+      "expected": 1,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "seekest-soul-power",
+          "name": "Seekest soul power"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "id": "lop",
+  "slug": "lies-of-p",
+  "name": "Lies of P",
+  "short": "LoP",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++"
+  ],
+  "wikiBase": "https://liesofp.wiki.fextralife.com/",
+  "sources": [
+    "https://liesofp.wiki.fextralife.com/Trophy_and_Achievement_Guide",
+    "https://liesofp.wiki.fextralife.com/Weapons",
+    "https://liesofp.wiki.fextralife.com/Special_Weapons_(Boss_Weapons)",
+    "https://github.com/Lepehn/lies-of-p-checklist"
+  ],
+  "notes": "Itens e troféus da DLC Overture não contam para a platina do jogo base.",
+  "achievements": [
+    {
+      "id": "normal",
+      "name": "Normal Weapon Collector",
+      "desc": "As 29 armas normais",
+      "expected": 29,
+      "items": [
+        {
+          "id": "puppets-saber",
+          "name": "Puppet's Saber"
+        },
+        {
+          "id": "wintry-rapier",
+          "name": "Wintry Rapier"
+        },
+        {
+          "id": "greatsword-of-fate",
+          "name": "Greatsword of Fate"
+        },
+        {
+          "id": "electric-coil-stick",
+          "name": "Electric Coil Stick"
+        },
+        {
+          "id": "krat-police-baton",
+          "name": "Krat Police Baton"
+        },
+        {
+          "id": "salamander-dagger",
+          "name": "Salamander Dagger"
+        },
+        {
+          "id": "booster-glaive",
+          "name": "Booster Glaive"
+        },
+        {
+          "id": "fire-axe",
+          "name": "Fire Axe"
+        },
+        {
+          "id": "big-pipe-wrench",
+          "name": "Big Pipe Wrench"
+        },
+        {
+          "id": "blind-mans-double-sided-spear",
+          "name": "Blind Man's Double-Sided Spear"
+        },
+        {
+          "id": "acidic-crystal-spear",
+          "name": "Acidic Crystal Spear"
+        },
+        {
+          "id": "bone-cutting-saw",
+          "name": "Bone-Cutting Saw"
+        },
+        {
+          "id": "bramble-curved-sword",
+          "name": "Bramble Curved Sword"
+        },
+        {
+          "id": "dancers-curved-sword",
+          "name": "Dancer's Curved Sword"
+        },
+        {
+          "id": "exploding-pickaxe",
+          "name": "Exploding Pickaxe"
+        },
+        {
+          "id": "tyrant-murderers-dagger",
+          "name": "Tyrant Murderer's Dagger"
+        },
+        {
+          "id": "clock-sword",
+          "name": "Clock Sword"
+        },
+        {
+          "id": "circular-electric-chainsaw",
+          "name": "Circular Electric Chainsaw"
+        },
+        {
+          "id": "spear-of-honor",
+          "name": "Spear of Honor"
+        },
+        {
+          "id": "live-puppets-axe",
+          "name": "Live Puppet's Axe"
+        },
+        {
+          "id": "city-longspear",
+          "name": "City Longspear"
+        },
+        {
+          "id": "pistol-rock-drill",
+          "name": "Pistol Rock Drill"
+        },
+        {
+          "id": "master-chefs-knife",
+          "name": "Master Chef's Knife"
+        },
+        {
+          "id": "coil-mjolnir",
+          "name": "Coil Mjolnir"
+        },
+        {
+          "id": "military-shovel",
+          "name": "Military Shovel"
+        },
+        {
+          "id": "black-steel-cutter",
+          "name": "Black Steel Cutter"
+        },
+        {
+          "id": "cursed-knights-halberd",
+          "name": "Cursed Knight's Halberd"
+        },
+        {
+          "id": "acidic-great-curved-sword",
+          "name": "Acidic Great Curved Sword"
+        },
+        {
+          "id": "carcass-crystal-axe",
+          "name": "Carcass Crystal Axe"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "name": "Special Weapon Collector",
+      "desc": "As armas especiais (de chefe)",
+      "expected": 12,
+      "flag": "fontes divergem",
+      "note": "Armas especiais saem trocando Ergo de chefe com o Alidoro: escolha uma por ciclo ou junte Ergo de outro ciclo.",
+      "items": [
+        {
+          "id": "seven-coil-spring-sword",
+          "name": "Seven-Coil Spring Sword"
+        },
+        {
+          "id": "etiquette",
+          "name": "Etiquette"
+        },
+        {
+          "id": "holy-sword-of-the-ark",
+          "name": "Holy Sword of the Ark"
+        },
+        {
+          "id": "trident-of-the-covenant",
+          "name": "Trident of the Covenant"
+        },
+        {
+          "id": "puppet-ripper",
+          "name": "Puppet Ripper"
+        },
+        {
+          "id": "frozen-feast",
+          "name": "Frozen Feast"
+        },
+        {
+          "id": "two-dragons-sword",
+          "name": "Two Dragons Sword"
+        },
+        {
+          "id": "uroboross-eye",
+          "name": "Uroboros's Eye"
+        },
+        {
+          "id": "noblesse-oblige",
+          "name": "Noblesse Oblige"
+        },
+        {
+          "id": "proof-of-humanity",
+          "name": "Proof of Humanity"
+        },
+        {
+          "id": "golden-lie",
+          "name": "Golden Lie"
+        },
+        {
+          "id": "azure-dragon-crescent-glaive",
+          "name": "Azure Dragon Crescent Glaive",
+          "note": "Adicionada em atualização: só uma fonte lista"
+        }
+      ]
+    },
+    {
+      "id": "legion",
+      "name": "Legion Arm Collector",
+      "desc": "Os 8 Legion Arms",
+      "expected": 8,
+      "items": [
+        {
+          "id": "left-arm-of-steel",
+          "name": "Left Arm of Steel"
+        },
+        {
+          "id": "puppet-string",
+          "name": "Puppet String"
+        },
+        {
+          "id": "fulminis",
+          "name": "Fulminis"
+        },
+        {
+          "id": "flamberge",
+          "name": "Flamberge"
+        },
+        {
+          "id": "deus-ex-machina",
+          "name": "Deus Ex Machina"
+        },
+        {
+          "id": "pandemonium",
+          "name": "Pandemonium"
+        },
+        {
+          "id": "aegis",
+          "name": "Aegis"
+        },
+        {
+          "id": "falcon-eyes",
+          "name": "Falcon Eyes"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "name": "Golden Melody",
+      "desc": "Os 16 discos",
+      "expected": 16,
+      "wikiLinks": false,
+      "note": "Toque cada disco na Hotel Krat depois de pegar.",
+      "items": [
+        {
+          "id": "feel",
+          "name": "Feel"
+        },
+        {
+          "id": "divine-service",
+          "name": "Divine Service"
+        },
+        {
+          "id": "someday",
+          "name": "Someday"
+        },
+        {
+          "id": "fascination",
+          "name": "Fascination"
+        },
+        {
+          "id": "quixotic",
+          "name": "Quixotic"
+        },
+        {
+          "id": "why",
+          "name": "Why"
+        },
+        {
+          "id": "misty-era",
+          "name": "Misty E'rA"
+        },
+        {
+          "id": "far-east-princess",
+          "name": "Far East Princess"
+        },
+        {
+          "id": "memory-of-beach",
+          "name": "Memory of Beach"
+        },
+        {
+          "id": "shadow-flower",
+          "name": "Shadow Flower"
+        },
+        {
+          "id": "proposal-flower-wolf-part-1",
+          "name": "Proposal, Flower, Wolf Part 1",
+          "cycle": 1
+        },
+        {
+          "id": "quixotic-golden",
+          "name": "Quixotic (Golden)",
+          "cycle": 1
+        },
+        {
+          "id": "shadow-flower-golden",
+          "name": "Shadow Flower (Golden)",
+          "cycle": 1
+        },
+        {
+          "id": "memory-of-beach-golden",
+          "name": "Memory of Beach (Golden)",
+          "cycle": 1
+        },
+        {
+          "id": "proposal-flower-wolf-part-1-golden",
+          "name": "Proposal, Flower, Wolf Part 1 (Golden)",
+          "cycle": 1
+        },
+        {
+          "id": "fascination-golden",
+          "name": "Fascination (Golden)",
+          "cycle": 1
+        }
+      ]
+    },
+    {
+      "id": "gestures",
+      "name": "Learning about Emotions",
+      "desc": "Os 17 gestos",
+      "expected": 17,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "sit",
+          "name": "Sit"
+        },
+        {
+          "id": "check-ground",
+          "name": "Check Ground"
+        },
+        {
+          "id": "show-off-clothes",
+          "name": "Show Off Clothes"
+        },
+        {
+          "id": "remembrance",
+          "name": "Remembrance"
+        },
+        {
+          "id": "stalkers-promise",
+          "name": "Stalker's Promise"
+        },
+        {
+          "id": "fear",
+          "name": "Fear"
+        },
+        {
+          "id": "swagger",
+          "name": "Swagger"
+        },
+        {
+          "id": "pray",
+          "name": "Pray"
+        },
+        {
+          "id": "taunt",
+          "name": "Taunt"
+        },
+        {
+          "id": "clap",
+          "name": "Clap"
+        },
+        {
+          "id": "sad",
+          "name": "Sad"
+        },
+        {
+          "id": "respect",
+          "name": "Respect"
+        },
+        {
+          "id": "beg",
+          "name": "Beg"
+        },
+        {
+          "id": "greet",
+          "name": "Greet"
+        },
+        {
+          "id": "anger",
+          "name": "Anger"
+        },
+        {
+          "id": "happy",
+          "name": "Happy"
+        },
+        {
+          "id": "entreat",
+          "name": "Entreat"
+        }
+      ]
+    },
+    {
+      "id": "vessels",
+      "name": "Veteran Explorer",
+      "desc": "Os 6 Cryptic Vessels",
+      "expected": 6,
+      "note": "Leve ao Venigni para decifrar e pegue a recompensa.",
+      "items": [
+        {
+          "id": "old-cryptic-vessel",
+          "name": "Old Cryptic Vessel"
+        },
+        {
+          "id": "rusty-cryptic-vessel",
+          "name": "Rusty Cryptic Vessel"
+        },
+        {
+          "id": "jeweled-cryptic-vessel",
+          "name": "Jeweled Cryptic Vessel"
+        },
+        {
+          "id": "crafted-cryptic-vessel",
+          "name": "Crafted Cryptic Vessel"
+        },
+        {
+          "id": "mechanical-cryptic-vessel",
+          "name": "Mechanical Cryptic Vessel"
+        },
+        {
+          "id": "alidoros-cryptic-vessel",
+          "name": "Alidoro's Cryptic Vessel"
+        }
+      ]
+    },
+    {
+      "id": "sanctums",
+      "name": "End of Riddles",
+      "desc": "Os 5 Trinity Sanctums",
+      "expected": 5,
+      "wikiLinks": false,
+      "flag": "1 fonte",
+      "note": "As chaves (Trinity Keys) vêm das charadas do Arlecchino.",
+      "items": [
+        {
+          "id": "workshop-union-culvert",
+          "name": "Workshop Union Culvert"
+        },
+        {
+          "id": "st-frangelicos-cathedral-chapel",
+          "name": "St. Frangelico's Cathedral Chapel"
+        },
+        {
+          "id": "estella-opera-house",
+          "name": "Estella Opera House"
+        },
+        {
+          "id": "krat-central-station-lobby",
+          "name": "Krat Central Station Lobby"
+        },
+        {
+          "id": "arche-abbey-outer-wall",
+          "name": "Arche Abbey Outer Wall"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As três conquistas de final",
+      "expected": 3,
+      "wikiLinks": false,
+      "note": "Depois de cada final, recuse o NG+ e volte à Hotel Krat: alguns troféus (Pianist of Krat e as histórias) só saem assim.",
+      "items": [
+        {
+          "id": "free-from-the-puppet-string",
+          "name": "Free from the Puppet String",
+          "cycle": 0
+        },
+        {
+          "id": "real-boy-they-all-lived-happily-ever-after",
+          "name": "Real Boy: They All Lived Happily Ever After",
+          "cycle": 1
+        },
+        {
+          "id": "rise-of-p",
+          "name": "Rise of P",
+          "cycle": 2
+        }
+      ]
+    },
+    {
+      "id": "stories",
+      "name": "Histórias",
+      "desc": "Os finais das histórias dos NPCs",
+      "expected": 6,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "the-story-of-the-prince",
+          "name": "The Story of the Prince",
+          "note": "Venigni"
+        },
+        {
+          "id": "the-story-of-the-refined-old-lady",
+          "name": "The Story of the Refined Old Lady",
+          "note": "Antonia: escolha usar a cura"
+        },
+        {
+          "id": "the-story-of-the-one-who-dreamed",
+          "name": "The Story of the One Who Dreamed",
+          "note": "Simon Manus"
+        },
+        {
+          "id": "the-story-of-one-father",
+          "name": "The Story of One Father",
+          "note": "Geppetto: depois do final Real Boy",
+          "missable": true
+        },
+        {
+          "id": "the-story-of-a-stranger-girl",
+          "name": "The Story of a Stranger Girl",
+          "note": "Eugenie: decifre o Alidoro's Cryptic Vessel antes"
+        },
+        {
+          "id": "the-story-of-the-blue-butterfly",
+          "name": "The Story of the Blue Butterfly",
+          "note": "Sophia: depois do final Rise of P",
+          "missable": true
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 14,
+      "items": [
+        {
+          "id": "parade-master",
+          "name": "Parade Master"
+        },
+        {
+          "id": "scrapped-watchman",
+          "name": "Scrapped Watchman"
+        },
+        {
+          "id": "kings-flame",
+          "name": "King's Flame",
+          "note": "Fuoco",
+          "wiki": "King's Flame, Fuoco"
+        },
+        {
+          "id": "fallen-archbishop",
+          "name": "Fallen Archbishop",
+          "note": "Andreus",
+          "wiki": "Fallen Archbishop Andreus"
+        },
+        {
+          "id": "the-delayed-match",
+          "name": "The Delayed Match",
+          "note": "Eldest of the Black Rabbit Brotherhood",
+          "wiki": "Eldest of the Black Rabbit Brotherhood"
+        },
+        {
+          "id": "king-of-puppets",
+          "name": "King of Puppets",
+          "note": "Romeo",
+          "wiki": "Romeo, King of Puppets"
+        },
+        {
+          "id": "the-champion-of-evolution",
+          "name": "The Champion of Evolution",
+          "note": "Champion Victor",
+          "wiki": "Champion Victor"
+        },
+        {
+          "id": "puppet-devouring-green-monster",
+          "name": "Puppet-Devouring Green Monster"
+        },
+        {
+          "id": "corrupted-parade-master",
+          "name": "Corrupted Parade Master"
+        },
+        {
+          "id": "revenge-of-black",
+          "name": "Revenge of Black",
+          "note": "Black Rabbit Brotherhood",
+          "wiki": "Black Rabbit Brotherhood"
+        },
+        {
+          "id": "the-complete-one",
+          "name": "The Complete One",
+          "note": "Laxasia",
+          "wiki": "Laxasia the Complete"
+        },
+        {
+          "id": "the-awakened-god",
+          "name": "The Awakened God",
+          "note": "Simon Manus",
+          "wiki": "Simon Manus, Awakened God"
+        },
+        {
+          "id": "the-first-puppet",
+          "name": "The First Puppet",
+          "note": "Nameless Puppet",
+          "wiki": "Nameless Puppet"
+        },
+        {
+          "id": "the-bastards-and-the-sweepers",
+          "name": "The Bastards and the Sweepers",
+          "note": "Matar um Stalker",
+          "wiki": "Stalker"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 12,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "first-lie",
+          "name": "First Lie"
+        },
+        {
+          "id": "stargazers-guide",
+          "name": "Stargazer's Guide"
+        },
+        {
+          "id": "exploring-possibilities",
+          "name": "Exploring Possibilities"
+        },
+        {
+          "id": "the-ultimate-defense-technique",
+          "name": "The Ultimate Defense Technique"
+        },
+        {
+          "id": "fatal-blow",
+          "name": "Fatal Blow"
+        },
+        {
+          "id": "bear-gold-coin-fruit",
+          "name": "Bear Gold Coin Fruit"
+        },
+        {
+          "id": "from-across-the-rift",
+          "name": "From Across the Rift"
+        },
+        {
+          "id": "pianist-of-krat",
+          "name": "Pianist of Krat"
+        },
+        {
+          "id": "strongest-normal-weapon",
+          "name": "Strongest Normal Weapon"
+        },
+        {
+          "id": "strongest-special-weapon",
+          "name": "Strongest Special Weapon"
+        },
+        {
+          "id": "strongest-legion-arm",
+          "name": "Strongest Legion Arm"
+        },
+        {
+          "id": "extreme-potential",
+          "name": "Extreme Potential"
+        }
+      ]
+    }
+  ]
+}

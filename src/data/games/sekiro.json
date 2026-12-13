@@ -1,0 +1,802 @@
+{
+  "id": "sekiro",
+  "slug": "sekiro",
+  "name": "Sekiro: Shadows Die Twice",
+  "short": "Sekiro",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++",
+    "NG+3"
+  ],
+  "wikiBase": "https://sekiroshadowsdietwice.wiki.fextralife.com/",
+  "sources": [
+    "https://sekiroshadowsdietwice.wiki.fextralife.com/Trophy_and_Achievement_Guide",
+    "https://github.com/ZKjellberg/sekiro-cheat-sheet",
+    "https://sekiro-shadows-die-twice.fandom.com/wiki/Prayer_Bead",
+    "https://sekiro-shadows-die-twice.fandom.com/wiki/Gourd_Seed"
+  ],
+  "notes": "São 4 finais: precisa de pelo menos 3 ciclos completos mais o Shura (ou backup do save). Prayer Beads e Gourd Seeds pegos não reaparecem no NG+.",
+  "achievements": [
+    {
+      "id": "tools",
+      "name": "All Prosthetic Tools",
+      "desc": "As 10 ferramentas da prótese",
+      "expected": 10,
+      "items": [
+        {
+          "id": "loaded-shuriken",
+          "name": "Loaded Shuriken"
+        },
+        {
+          "id": "shinobi-firecracker",
+          "name": "Shinobi Firecracker"
+        },
+        {
+          "id": "flame-vent",
+          "name": "Flame Vent"
+        },
+        {
+          "id": "loaded-axe",
+          "name": "Loaded Axe"
+        },
+        {
+          "id": "mist-raven",
+          "name": "Mist Raven"
+        },
+        {
+          "id": "loaded-spear",
+          "name": "Loaded Spear"
+        },
+        {
+          "id": "sabimaru",
+          "name": "Sabimaru"
+        },
+        {
+          "id": "loaded-umbrella",
+          "name": "Loaded Umbrella"
+        },
+        {
+          "id": "divine-abduction",
+          "name": "Divine Abduction"
+        },
+        {
+          "id": "finger-whistle",
+          "name": "Finger Whistle"
+        }
+      ]
+    },
+    {
+      "id": "upgrades",
+      "name": "Master of the Prosthetic",
+      "desc": "Todos os 30 upgrades das ferramentas",
+      "expected": 30,
+      "note": "Os upgrades de Lapis Lazuli também desbloqueiam a Lazuline Upgrade.",
+      "items": [
+        {
+          "id": "spinning-shuriken",
+          "name": "Spinning Shuriken"
+        },
+        {
+          "id": "gouging-top",
+          "name": "Gouging Top"
+        },
+        {
+          "id": "phantom-kunai",
+          "name": "Phantom Kunai"
+        },
+        {
+          "id": "sen-throw",
+          "name": "Sen Throw"
+        },
+        {
+          "id": "lazulite-shuriken",
+          "name": "Lazulite Shuriken"
+        },
+        {
+          "id": "spring-load-firecracker",
+          "name": "Spring-load Firecracker"
+        },
+        {
+          "id": "long-spark",
+          "name": "Long Spark"
+        },
+        {
+          "id": "purple-fume-spark",
+          "name": "Purple Fume Spark"
+        },
+        {
+          "id": "spring-load-flame-vent",
+          "name": "Spring-load Flame Vent"
+        },
+        {
+          "id": "okinagas-flame-vent",
+          "name": "Okinaga's Flame Vent"
+        },
+        {
+          "id": "lazulite-sacred-flame",
+          "name": "Lazulite Sacred Flame"
+        },
+        {
+          "id": "spring-load-axe",
+          "name": "Spring-load Axe"
+        },
+        {
+          "id": "sparking-axe",
+          "name": "Sparking Axe"
+        },
+        {
+          "id": "lazulite-axe",
+          "name": "Lazulite Axe"
+        },
+        {
+          "id": "aged-feather-mist-raven",
+          "name": "Aged Feather Mist Raven"
+        },
+        {
+          "id": "great-feather-mist-raven",
+          "name": "Great Feather Mist Raven"
+        },
+        {
+          "id": "loaded-spear-thrust-type",
+          "name": "Loaded Spear Thrust Type"
+        },
+        {
+          "id": "loaded-spear-cleave-type",
+          "name": "Loaded Spear Cleave Type"
+        },
+        {
+          "id": "spiral-spear",
+          "name": "Spiral Spear"
+        },
+        {
+          "id": "leaping-flame",
+          "name": "Leaping Flame"
+        },
+        {
+          "id": "improved-sabimaru",
+          "name": "Improved Sabimaru"
+        },
+        {
+          "id": "piercing-sabimaru",
+          "name": "Piercing Sabimaru"
+        },
+        {
+          "id": "lazulite-sabimaru",
+          "name": "Lazulite Sabimaru"
+        },
+        {
+          "id": "golden-vortex",
+          "name": "Golden Vortex"
+        },
+        {
+          "id": "double-divine-abduction",
+          "name": "Double Divine Abduction"
+        },
+        {
+          "id": "loaded-umbrella-magnet",
+          "name": "Loaded Umbrella - Magnet"
+        },
+        {
+          "id": "phoenixs-lilac-umbrella",
+          "name": "Phoenix's Lilac Umbrella"
+        },
+        {
+          "id": "suzakus-lotus-umbrella",
+          "name": "Suzaku's Lotus Umbrella"
+        },
+        {
+          "id": "mountain-echo",
+          "name": "Mountain Echo"
+        },
+        {
+          "id": "malcontent",
+          "name": "Malcontent"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "Height of Technique",
+      "desc": "As 42 habilidades das 5 árvores",
+      "expected": 42,
+      "flag": "1 fonte",
+      "note": "Só as habilidades das árvores contam (as ganhas de chefes, como Dragon Flash e One Mind, não). Lista conferida em uma fonte só: se algo não bater, reporte.",
+      "items": [
+        {
+          "id": "whirlwind-slash",
+          "name": "Whirlwind Slash",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "mikiri-counter",
+          "name": "Mikiri Counter",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "mid-air-deflection",
+          "name": "Mid-air Deflection",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "run-and-slide",
+          "name": "Run and Slide",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "suppress-presence",
+          "name": "Suppress Presence",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "vault-over",
+          "name": "Vault Over",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "suppress-sound",
+          "name": "Suppress Sound",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "shinobi-eyes",
+          "name": "Shinobi Eyes",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "a-shinobis-karma-body",
+          "name": "A Shinobi's Karma: Body",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "a-shinobis-karma-mind",
+          "name": "A Shinobi's Karma: Mind",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "mid-air-combat-arts",
+          "name": "Mid-air Combat Arts",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "breath-of-life-light",
+          "name": "Breath of Life: Light",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "shadowrush",
+          "name": "Shadowrush",
+          "note": "Shinobi Arts"
+        },
+        {
+          "id": "chasing-slice",
+          "name": "Chasing Slice",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "grappling-hook-attack",
+          "name": "Grappling Hook Attack",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "fang-and-blade",
+          "name": "Fang and Blade",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "mid-air-prosthetic-tool",
+          "name": "Mid-air Prosthetic Tool",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "nightjar-slash",
+          "name": "Nightjar Slash",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "emmas-medicine-potency",
+          "name": "Emma's Medicine: Potency",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "emmas-medicine-aroma",
+          "name": "Emma's Medicine: Aroma",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "nightjar-slash-reversal",
+          "name": "Nightjar Slash Reversal",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "projected-force",
+          "name": "Projected Force",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "living-force",
+          "name": "Living Force",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "sculptors-karma-blood",
+          "name": "Sculptor's Karma: Blood",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "sculptors-karma-scars",
+          "name": "Sculptor's Karma: Scars",
+          "note": "Prosthetic Arts"
+        },
+        {
+          "id": "ichimonji",
+          "name": "Ichimonji",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "ascending-carp",
+          "name": "Ascending Carp",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "descending-carp",
+          "name": "Descending Carp",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "ichimonji-double",
+          "name": "Ichimonji: Double",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "flowing-water",
+          "name": "Flowing Water",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "breath-of-nature-light",
+          "name": "Breath of Nature: Light",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "ashina-cross",
+          "name": "Ashina Cross",
+          "note": "Ashina Arts"
+        },
+        {
+          "id": "praying-strikes",
+          "name": "Praying Strikes",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "virtuous-deed",
+          "name": "Virtuous Deed",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "praying-strikes-exorcism",
+          "name": "Praying Strikes - Exorcism",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "senpou-leaping-kicks",
+          "name": "Senpou Leaping Kicks",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "most-virtuous-deed",
+          "name": "Most Virtuous Deed",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "devotion",
+          "name": "Devotion",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "high-monk",
+          "name": "High Monk",
+          "note": "Temple Arts"
+        },
+        {
+          "id": "empowered-mortal-draw",
+          "name": "Empowered Mortal Draw",
+          "note": "Mushin Arts"
+        },
+        {
+          "id": "shadowfall",
+          "name": "Shadowfall",
+          "note": "Mushin Arts"
+        },
+        {
+          "id": "spiral-cloud-passage",
+          "name": "Spiral Cloud Passage",
+          "note": "Mushin Arts"
+        }
+      ]
+    },
+    {
+      "id": "ninjutsu",
+      "name": "All Ninjutsu Techniques",
+      "desc": "As 3 técnicas ninjutsu",
+      "expected": 3,
+      "items": [
+        {
+          "id": "bloodsmoke-ninjutsu",
+          "name": "Bloodsmoke Ninjutsu"
+        },
+        {
+          "id": "puppeteer-ninjutsu",
+          "name": "Puppeteer Ninjutsu"
+        },
+        {
+          "id": "bestowal-ninjutsu",
+          "name": "Bestowal Ninjutsu"
+        }
+      ]
+    },
+    {
+      "id": "beads",
+      "name": "Peak Physical Strength",
+      "desc": "As 40 Prayer Beads (10 colares)",
+      "expected": 40,
+      "wikiLinks": false,
+      "note": "Chefes que somem com a invasão de Ashina deixam a conta à venda na Offering Box do Hanbei. As 3 contas de Hirata exigem o Young Lord's Bell Charm antes do Divine Dragon.",
+      "items": [
+        {
+          "id": "bead-01",
+          "name": "Ashina Outskirts: General Naomori Kawarada"
+        },
+        {
+          "id": "bead-02",
+          "name": "Ashina Outskirts: Chained Ogre (Outskirts Wall - Stairway)"
+        },
+        {
+          "id": "bead-03",
+          "name": "Ashina Outskirts: General Tenzen Yamauchi"
+        },
+        {
+          "id": "bead-04",
+          "name": "Ashina Outskirts: Baú no alto do templo do Tengu (depois do Gyoubu)"
+        },
+        {
+          "id": "bead-05",
+          "name": "Ashina Outskirts: Blazing Bull"
+        },
+        {
+          "id": "bead-06",
+          "name": "Ashina Outskirts: Shigekichi of the Red Guard (depois da invasão final)"
+        },
+        {
+          "id": "bead-07",
+          "name": "Hirata Estate: Shinobi Hunter Enshin of Misen"
+        },
+        {
+          "id": "bead-08",
+          "name": "Hirata Estate: Juzou the Drunkard"
+        },
+        {
+          "id": "bead-09",
+          "name": "Hirata Estate: Baú atrás da parede shinobi perto da Audience Chamber"
+        },
+        {
+          "id": "bead-10",
+          "name": "Hirata Estate: Lone Shadow Masanaga (2ª visita, Father's Bell Charm)"
+        },
+        {
+          "id": "bead-11",
+          "name": "Hirata Estate: Juzou the Drunkard (2ª visita)"
+        },
+        {
+          "id": "bead-12",
+          "name": "Ashina Castle: General Kuranosuke Matsumoto"
+        },
+        {
+          "id": "bead-13",
+          "name": "Ashina Castle: Lone Shadow Longswordsman"
+        },
+        {
+          "id": "bead-14",
+          "name": "Ashina Castle: Seven Ashina Spears - Shikibu Toshikatsu Yamauchi"
+        },
+        {
+          "id": "bead-15",
+          "name": "Ashina Castle: Baú atrás da parede shinobi no Upper Tower - Antechamber"
+        },
+        {
+          "id": "bead-16",
+          "name": "Ashina Castle: Ashina Elite - Jinsuke Saze"
+        },
+        {
+          "id": "bead-17",
+          "name": "Ashina Castle: Dungeon Memorial Mob (1.400 sen)"
+        },
+        {
+          "id": "bead-18",
+          "name": "Ashina Castle: Lone Shadow Masanaga (Great Serpent Shrine)"
+        },
+        {
+          "id": "bead-19",
+          "name": "Ashina Castle: Lone Shadow Vilehand"
+        },
+        {
+          "id": "bead-20",
+          "name": "Ashina Castle: Chained Ogre (térreo do castelo)"
+        },
+        {
+          "id": "bead-21",
+          "name": "Ashina Castle: Seven Ashina Spears - Shume Masaji Oniwa"
+        },
+        {
+          "id": "bead-22",
+          "name": "Ashina Castle: Ashina Elite - Ujinari Mizuo"
+        },
+        {
+          "id": "bead-23",
+          "name": "Ashina Depths: Snake Eyes Shirahagi"
+        },
+        {
+          "id": "bead-24",
+          "name": "Ashina Depths: Caverna depois do Shirahagi (gancho no teto)"
+        },
+        {
+          "id": "bead-25",
+          "name": "Ashina Depths: Tokujiro the Glutton"
+        },
+        {
+          "id": "bead-26",
+          "name": "Ashina Depths: Headless Ape (1ª conta)"
+        },
+        {
+          "id": "bead-27",
+          "name": "Ashina Depths: Headless Ape (2ª conta)"
+        },
+        {
+          "id": "bead-28",
+          "name": "Ashina Depths: O'Rin of the Water"
+        },
+        {
+          "id": "bead-29",
+          "name": "Ashina Depths: Water Mill: abertura ao lado da escada da casa"
+        },
+        {
+          "id": "bead-30",
+          "name": "Ashina Depths: Baú no fundo do lago de Mibu Village (precisa do Mibu Breathing Technique)"
+        },
+        {
+          "id": "bead-31",
+          "name": "Senpou Temple: Armored Warrior"
+        },
+        {
+          "id": "bead-32",
+          "name": "Senpou Temple: Long-arm Centipede Sen'un"
+        },
+        {
+          "id": "bead-33",
+          "name": "Senpou Temple: Estátua submersa no lago do Temple Grounds"
+        },
+        {
+          "id": "bead-34",
+          "name": "Sunken Valley: Cemitério perto do Under-Shrine Valley"
+        },
+        {
+          "id": "bead-35",
+          "name": "Sunken Valley: Snake Eyes Shirafuji"
+        },
+        {
+          "id": "bead-36",
+          "name": "Sunken Valley: Long-arm Centipede Giraffe"
+        },
+        {
+          "id": "bead-37",
+          "name": "Sunken Valley: Buraco no santuário do Giraffe (caverna abaixo)"
+        },
+        {
+          "id": "bead-38",
+          "name": "Fountainhead Palace: Sakura Bull of the Palace"
+        },
+        {
+          "id": "bead-39",
+          "name": "Fountainhead Palace: Fosso no fundo do lago do Great Colored Carp"
+        },
+        {
+          "id": "bead-40",
+          "name": "Fountainhead Palace: Okami Leader Shizu"
+        }
+      ]
+    },
+    {
+      "id": "gourd",
+      "name": "Ultimate Healing Gourd",
+      "desc": "As 9 Gourd Seeds",
+      "expected": 9,
+      "wikiLinks": false,
+      "note": "Entregue as sementes à Emma. Se você obedecer o Owl (final Shura), não dá mais pra entregar.",
+      "items": [
+        {
+          "id": "seed-1",
+          "name": "Ashina Outskirts: General Naomori Kawarada"
+        },
+        {
+          "id": "seed-2",
+          "name": "Ashina Outskirts: prédio depois do Chained Ogre"
+        },
+        {
+          "id": "seed-3",
+          "name": "Ashina Outskirts: Battlefield Memorial Mob (1.000 sen)"
+        },
+        {
+          "id": "seed-4",
+          "name": "Ashina Castle: baú antes do Upper Tower - Antechamber"
+        },
+        {
+          "id": "seed-5",
+          "name": "Dilapidated Temple: Fujioka the Info Broker (2.000 sen)"
+        },
+        {
+          "id": "seed-6",
+          "name": "Senpou Temple: primeiro prédio com grilos"
+        },
+        {
+          "id": "seed-7",
+          "name": "Sunken Valley: cabana no paredão (depois do Under-Shrine Valley)"
+        },
+        {
+          "id": "seed-8",
+          "name": "Ashina Depths: centro de Mibu Village"
+        },
+        {
+          "id": "seed-9",
+          "name": "Fountainhead Palace: baú na última sala do palácio"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As 4 conquistas de final",
+      "expected": 4,
+      "wikiLinks": false,
+      "note": "O Shura sai de uma escolha no meio do jogo: com backup do save dá pra fazer ele sem um ciclo extra.",
+      "items": [
+        {
+          "id": "immortal-severance",
+          "name": "Immortal Severance",
+          "cycle": 0
+        },
+        {
+          "id": "purification",
+          "name": "Purification",
+          "cycle": 1
+        },
+        {
+          "id": "dragons-homecoming",
+          "name": "Dragon's Homecoming",
+          "cycle": 2,
+          "note": "Final Return"
+        },
+        {
+          "id": "shura",
+          "name": "Shura",
+          "cycle": 3
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "expected": 15,
+      "wikiLinks": false,
+      "note": "Man Without Equal pede todos os chefes no mesmo save, então inclui chefes de finais diferentes.",
+      "items": [
+        {
+          "id": "gyoubu-masataka-oniwa",
+          "name": "Gyoubu Masataka Oniwa"
+        },
+        {
+          "id": "the-phantom-lady-butterfly",
+          "name": "The Phantom Lady Butterfly"
+        },
+        {
+          "id": "genichiro-ashina",
+          "name": "Genichiro Ashina"
+        },
+        {
+          "id": "guardian-ape",
+          "name": "Guardian Ape"
+        },
+        {
+          "id": "guardian-ape-immortality-severed",
+          "name": "Guardian Ape Immortality Severed",
+          "note": "Headless Ape"
+        },
+        {
+          "id": "folding-screen-monkeys",
+          "name": "Folding Screen Monkeys"
+        },
+        {
+          "id": "great-shinobi-owl",
+          "name": "Great Shinobi - Owl"
+        },
+        {
+          "id": "father-surpassed",
+          "name": "Father Surpassed",
+          "note": "Owl (Father), Hirata 2ª visita"
+        },
+        {
+          "id": "corrupted-monk",
+          "name": "Corrupted Monk"
+        },
+        {
+          "id": "gracious-gift-of-tears",
+          "name": "Gracious Gift of Tears"
+        },
+        {
+          "id": "isshin-ashina",
+          "name": "Isshin Ashina",
+          "note": "Só no final Shura"
+        },
+        {
+          "id": "demon-of-hatred",
+          "name": "Demon of Hatred"
+        },
+        {
+          "id": "great-serpent",
+          "name": "Great Serpent"
+        },
+        {
+          "id": "great-colored-carp",
+          "name": "Great Colored Carp"
+        },
+        {
+          "id": "sword-saint-isshin-ashina",
+          "name": "Sword Saint, Isshin Ashina"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 8,
+      "wikiLinks": false,
+      "items": [
+        {
+          "id": "revered-blade",
+          "name": "Revered Blade"
+        },
+        {
+          "id": "shinobi-prosthetic",
+          "name": "Shinobi Prosthetic"
+        },
+        {
+          "id": "resurrection",
+          "name": "Resurrection"
+        },
+        {
+          "id": "memorial-mob",
+          "name": "Memorial Mob"
+        },
+        {
+          "id": "master-of-the-arts",
+          "name": "Master of the Arts"
+        },
+        {
+          "id": "lazuline-upgrade",
+          "name": "Lazuline Upgrade"
+        },
+        {
+          "id": "ashina-traveler",
+          "name": "Ashina Traveler"
+        },
+        {
+          "id": "man-without-equal",
+          "name": "Man Without Equal"
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,8 @@ export interface Achievement {
   desc: string;
   note?: string;
   expected: number;
+  /** Aviso de conferência (ex.: "1 fonte", "fontes divergem"). */
+  flag?: string;
   wikiLinks?: boolean;
   items: Item[];
 }
