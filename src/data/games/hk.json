@@ -1,0 +1,1119 @@
+{
+  "id": "hk",
+  "slug": "hollow-knight",
+  "name": "Hollow Knight",
+  "short": "HK",
+  "verified": false,
+  "cycles": [
+    "1ª jogada",
+    "2ª jogada",
+    "Steel Soul"
+  ],
+  "wikiBase": "https://hollowknight.fandom.com/wiki/",
+  "steamAppId": 367520,
+  "sources": [
+    "https://steamcommunity.com/stats/367520/achievements",
+    "https://hollowknight.fandom.com/wiki/Category:Charms",
+    "https://raw.githubusercontent.com/nebulatron/hollow-knight-checklist/master/gameData.json",
+    "https://hollowknight.fandom.com/wiki/Mask_Shard",
+    "https://hollowknight.fandom.com/wiki/Vessel_Fragment",
+    "https://hollowknight.fandom.com/wiki/Grub",
+    "https://hollowknight.wiki.fextralife.com/Grub",
+    "https://hollowknight.fandom.com/wiki/Stag_Station",
+    "https://hollowknight.wiki.fextralife.com/Stag+Stations",
+    "https://hollowknight.fandom.com/wiki/Map_and_Quill"
+  ],
+  "notes": "Inclui o conteúdo gratuito (Hidden Dreams, Grimm Troupe, Lifeblood e Godmaster), que tem conquistas na Steam. Três pares de conquistas são excludentes no mesmo save (Nailsmith, Grimm e Zote): a 2ª jogada é pra eles. Steel Soul é um save à parte (morte permanente).",
+  "achievements": [
+    {
+      "id": "blessed",
+      "name": "Blessed",
+      "desc": "Adquira todos os Amuletos e receba a bênção de Salubra",
+      "expected": 40,
+      "note": "Depois de pegar os 40, fale com a Salubra em Forgotten Crossroads pra receber a bênção.",
+      "steam": "BLESSED",
+      "items": [
+        {
+          "id": "baldur-shell",
+          "name": "Baldur Shell"
+        },
+        {
+          "id": "dashmaster",
+          "name": "Dashmaster"
+        },
+        {
+          "id": "deep-focus",
+          "name": "Deep Focus"
+        },
+        {
+          "id": "defenders-crest",
+          "name": "Defender's Crest"
+        },
+        {
+          "id": "dream-wielder",
+          "name": "Dream Wielder"
+        },
+        {
+          "id": "dreamshield",
+          "name": "Dreamshield"
+        },
+        {
+          "id": "flukenest",
+          "name": "Flukenest"
+        },
+        {
+          "id": "fragile-greed",
+          "name": "Fragile Greed"
+        },
+        {
+          "id": "fragile-heart",
+          "name": "Fragile Heart"
+        },
+        {
+          "id": "fragile-strength",
+          "name": "Fragile Strength"
+        },
+        {
+          "id": "fury-of-the-fallen",
+          "name": "Fury of the Fallen"
+        },
+        {
+          "id": "gathering-swarm",
+          "name": "Gathering Swarm"
+        },
+        {
+          "id": "glowing-womb",
+          "name": "Glowing Womb"
+        },
+        {
+          "id": "grimmchild-carefree-melody",
+          "name": "Grimmchild / Carefree Melody"
+        },
+        {
+          "id": "grubberflys-elegy",
+          "name": "Grubberfly's Elegy"
+        },
+        {
+          "id": "grubsong",
+          "name": "Grubsong"
+        },
+        {
+          "id": "heavy-blow",
+          "name": "Heavy Blow"
+        },
+        {
+          "id": "hiveblood",
+          "name": "Hiveblood"
+        },
+        {
+          "id": "jonis-blessing",
+          "name": "Joni's Blessing"
+        },
+        {
+          "id": "kingsoul-void-heart",
+          "name": "Kingsoul / Void Heart"
+        },
+        {
+          "id": "lifeblood-core",
+          "name": "Lifeblood Core"
+        },
+        {
+          "id": "lifeblood-heart",
+          "name": "Lifeblood Heart"
+        },
+        {
+          "id": "longnail",
+          "name": "Longnail"
+        },
+        {
+          "id": "mark-of-pride",
+          "name": "Mark of Pride"
+        },
+        {
+          "id": "nailmasters-glory",
+          "name": "Nailmaster's Glory"
+        },
+        {
+          "id": "quick-focus",
+          "name": "Quick Focus"
+        },
+        {
+          "id": "quick-slash",
+          "name": "Quick Slash"
+        },
+        {
+          "id": "shaman-stone",
+          "name": "Shaman Stone"
+        },
+        {
+          "id": "shape-of-unn",
+          "name": "Shape of Unn"
+        },
+        {
+          "id": "sharp-shadow",
+          "name": "Sharp Shadow"
+        },
+        {
+          "id": "soul-catcher",
+          "name": "Soul Catcher"
+        },
+        {
+          "id": "soul-eater",
+          "name": "Soul Eater"
+        },
+        {
+          "id": "spell-twister",
+          "name": "Spell Twister"
+        },
+        {
+          "id": "spore-shroom",
+          "name": "Spore Shroom"
+        },
+        {
+          "id": "sprintmaster",
+          "name": "Sprintmaster"
+        },
+        {
+          "id": "stalwart-shell",
+          "name": "Stalwart Shell"
+        },
+        {
+          "id": "steady-body",
+          "name": "Steady Body"
+        },
+        {
+          "id": "thorns-of-agony",
+          "name": "Thorns of Agony"
+        },
+        {
+          "id": "wayward-compass",
+          "name": "Wayward Compass"
+        },
+        {
+          "id": "weaversong",
+          "name": "Weaversong"
+        }
+      ]
+    },
+    {
+      "id": "masked",
+      "name": "Masked",
+      "desc": "Adquira todos os Fragmentos de Máscara",
+      "expected": 16,
+      "steam": "MASKED",
+      "items": [
+        {
+          "id": "mascara-01",
+          "name": "Sly em Dirtmouth: 150 geo",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-02",
+          "name": "Sly em Dirtmouth: 500 geo",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-03",
+          "name": "Sly em Dirtmouth: 800 geo (precisa da Shopkeeper's Key)",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-04",
+          "name": "Sly em Dirtmouth: 1500 geo (precisa da Shopkeeper's Key)",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-05",
+          "name": "Brooding Mawlek, no extremo oeste de Forgotten Crossroads",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-06",
+          "name": "Grubfather: recompensa por 5 larvas",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-07",
+          "name": "Forgotten Crossroads, ao sul do False Knight (sala dos Goams)",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-08",
+          "name": "Queen's Station, lado leste",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-09",
+          "name": "Casa da Bretta em Dirtmouth (depois de resgatar ela nos Fungal Wastes)",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-10",
+          "name": "Stone Sanctuary, em Greenpath",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-11",
+          "name": "Royal Waterways, noroeste (nadando à esquerda, por baixo do caminho)",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-12",
+          "name": "Deepnest, pela passagem do Fungal Core",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-13",
+          "name": "Enraged Guardian, em Crystal Peak",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-14",
+          "name": "The Hive, atrás de uma parede quebrável",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-15",
+          "name": "Seer: 1500 Essence",
+          "wiki": "Mask Shard"
+        },
+        {
+          "id": "mascara-16",
+          "name": "Grey Mourner, em Resting Grounds (missão da Delicate Flower)",
+          "wiki": "Mask Shard"
+        }
+      ]
+    },
+    {
+      "id": "worldsoul",
+      "name": "Worldsoul",
+      "desc": "Adquira todos os Fragmentos de Receptáculo",
+      "expected": 9,
+      "steam": "WORLDSOUL",
+      "items": [
+        {
+          "id": "receptaculo-01",
+          "name": "Sly em Dirtmouth: 550 geo",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-02",
+          "name": "Sly em Dirtmouth: 900 geo (precisa da Shopkeeper's Key)",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-03",
+          "name": "Greenpath, perto da entrada bloqueada dos Queen's Gardens",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-04",
+          "name": "Forgotten Crossroads, à esquerda do elevador",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-05",
+          "name": "Acima da King's Station, perto do elevador",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-06",
+          "name": "Deepnest, acima do bonde",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-07",
+          "name": "Fim do Stag Nest",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-08",
+          "name": "Seer: 700 Essence",
+          "wiki": "Vessel Fragment"
+        },
+        {
+          "id": "receptaculo-09",
+          "name": "Fonte do Ancient Basin: jogue 3000 geo",
+          "wiki": "Vessel Fragment"
+        }
+      ]
+    },
+    {
+      "id": "metamorphosis",
+      "name": "Metamorphosis",
+      "desc": "Resgate todas as larvas prisioneiras",
+      "expected": 46,
+      "note": "A Grubfather, em Forgotten Crossroads, entrega as recompensas conforme você resgata. Colecionador: matar The Collector solta 3 larvas.",
+      "steam": "METAMORPHOSIS",
+      "items": [
+        {
+          "id": "larva-01",
+          "name": "Forgotten Crossroads #1 (Defeat Husk Guard)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-02",
+          "name": "Forgotten Crossroads #2",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-03",
+          "name": "Forgotten Crossroads #3 (Breakable wall)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-04",
+          "name": "Forgotten Crossroads #4 (Nail-bounce)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-05",
+          "name": "Forgotten Crossroads #5 (Mothwing Cloak (or Nail-bounce))",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-06",
+          "name": "Greenpath #6 (Throw off a moss block)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-07",
+          "name": "Greenpath #7",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-08",
+          "name": "Greenpath #8 (Defeat Moss Knight)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-09",
+          "name": "Greenpath #9",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-10",
+          "name": "Fungal Wastes #10 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-11",
+          "name": "Fungal Wastes #11 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-12",
+          "name": "City of Tears #12",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-13",
+          "name": "City of Tears #13 (Defeat Great Husk Sentry)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-14",
+          "name": "City of Tears #14 (Desolate Dive)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-15",
+          "name": "City of Tears #15",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-16",
+          "name": "City of Tears #16 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-17",
+          "name": "Crystal Peak #17 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-18",
+          "name": "Crystal Peak #18 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-19",
+          "name": "Crystal Peak #19 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-20",
+          "name": "Crystal Peak #20 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-21",
+          "name": "Crystal Peak #21 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-22",
+          "name": "Crystal Peak #22 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-23",
+          "name": "Crystal Peak #23 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-24",
+          "name": "Resting Grounds #24 (Desolate Dive)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-25",
+          "name": "Royal Waterways #25",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-26",
+          "name": "Royal Waterways #26 (Crystal Heart)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-27",
+          "name": "Royal Waterways #27 (Isma's Tear)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-28",
+          "name": "Howling Cliffs #28 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-29",
+          "name": "Kingdom's Edge #29 (Desolate Dive)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-30",
+          "name": "Kingdom's Edge #30 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-31",
+          "name": "Fog Canyon #31 (Crystal Heart)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-32",
+          "name": "Queen's Gardens #32",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-33",
+          "name": "Queen's Gardens #33 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-34",
+          "name": "Queen's Gardens #34 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-35",
+          "name": "Deepnest #35 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-36",
+          "name": "Deepnest #36 (Mantis Claw)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-37",
+          "name": "Deepnest #37 (Breakable Wall)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-38",
+          "name": "Deepnest #38 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-39",
+          "name": "Deepnest #39 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-40",
+          "name": "Ancient Basin #40 (Mothwing Cloak)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-41",
+          "name": "Ancient Basin #41 (Desolate Dive)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-42",
+          "name": "The Hive #42 (Desolate Dive)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-43",
+          "name": "The Hive #43 (Crystal Heart)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-44",
+          "name": "Tower of Love #44 (Love Key)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-45",
+          "name": "Tower of Love #45 (Love Key)",
+          "wiki": "Grub"
+        },
+        {
+          "id": "larva-46",
+          "name": "Tower of Love #46 (Love Key)",
+          "wiki": "Grub"
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "name": "Hope",
+      "desc": "Abra todas as Estações de Besouro de Hallownest e descubra o Ninho dos Besouros",
+      "expected": 11,
+      "note": "O Stag Nest só abre depois de todas as outras estações.",
+      "steam": "STAG_STATION_ALL",
+      "items": [
+        {
+          "id": "city-of-tears-city-storerooms",
+          "name": "City of Tears (City Storerooms)",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "city-of-tears-kings-station",
+          "name": "City of Tears (King's Station)",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "deepnest-distant-village",
+          "name": "Deepnest (Distant Village)",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "dirtmouth",
+          "name": "Dirtmouth",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "forgotten-crossroads",
+          "name": "Forgotten Crossroads",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "fungal-wastes-queens-station",
+          "name": "Fungal Wastes (Queen's Station)",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "greenpath",
+          "name": "Greenpath",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "howling-cliffs-stag-nest",
+          "name": "Howling Cliffs (Stag Nest)",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "queens-gardens",
+          "name": "Queen's Gardens",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "resting-grounds",
+          "name": "Resting Grounds",
+          "wiki": "Stag Station"
+        },
+        {
+          "id": "palace-grounds-hidden-station",
+          "name": "Palace Grounds (Hidden Station)",
+          "wiki": "Stag Station"
+        }
+      ]
+    },
+    {
+      "id": "cartographer",
+      "name": "Cartographer",
+      "desc": "Adquira um mapa de cada área",
+      "expected": 13,
+      "flag": "1 fonte",
+      "note": "Mapas vendidos pelo Cornifer em cada área (ou pela Iselda em Dirtmouth, se perder).",
+      "steam": "MAP",
+      "items": [
+        {
+          "id": "ancient-basin",
+          "name": "Ancient Basin"
+        },
+        {
+          "id": "city-of-tears",
+          "name": "City of Tears"
+        },
+        {
+          "id": "crystal-peak",
+          "name": "Crystal Peak"
+        },
+        {
+          "id": "deepnest",
+          "name": "Deepnest"
+        },
+        {
+          "id": "fog-canyon",
+          "name": "Fog Canyon"
+        },
+        {
+          "id": "forgotten-crossroads",
+          "name": "Forgotten Crossroads"
+        },
+        {
+          "id": "fungal-wastes",
+          "name": "Fungal Wastes"
+        },
+        {
+          "id": "greenpath",
+          "name": "Greenpath"
+        },
+        {
+          "id": "howling-cliffs",
+          "name": "Howling Cliffs"
+        },
+        {
+          "id": "kingdoms-edge",
+          "name": "Kingdom's Edge"
+        },
+        {
+          "id": "resting-grounds",
+          "name": "Resting Grounds"
+        },
+        {
+          "id": "royal-waterways",
+          "name": "Royal Waterways"
+        },
+        {
+          "id": "queens-gardens",
+          "name": "Queen's Gardens"
+        }
+      ]
+    },
+    {
+      "id": "chefes",
+      "name": "Chefes",
+      "desc": "Conquistas de chefes",
+      "items": [
+        {
+          "id": "falsehood",
+          "name": "Falsehood",
+          "note": "Derrote o Falso Cavaleiro",
+          "steam": "FK_DEFEAT"
+        },
+        {
+          "id": "strength",
+          "name": "Strength",
+          "note": "Derrote o Campeão Fracassado",
+          "steam": "DREAM_FK"
+        },
+        {
+          "id": "test-of-resolve",
+          "name": "Test of Resolve",
+          "note": "Derrote Hornet no Caminho Verde",
+          "steam": "HORNET_1"
+        },
+        {
+          "id": "proof-of-resolve",
+          "name": "Proof of Resolve",
+          "note": "Derrote Hornet na Borda do Reino",
+          "steam": "HORNET_2"
+        },
+        {
+          "id": "illumination",
+          "name": "Illumination",
+          "note": "Derrote o Mestre das Almas",
+          "steam": "SOUL_MASTER_DEFEAT"
+        },
+        {
+          "id": "release",
+          "name": "Release",
+          "note": "Derrote o Receptáculo Quebrado",
+          "steam": "BROKEN_VESSEL"
+        },
+        {
+          "id": "peace",
+          "name": "Peace",
+          "note": "Derrote o Parente Perdido",
+          "steam": "DREAM_BROKEN_VESSEL"
+        },
+        {
+          "id": "honour",
+          "name": "Honour",
+          "note": "Derrote o Defensor do Esterco",
+          "steam": "DUNG_DEFENDER"
+        },
+        {
+          "id": "respect",
+          "name": "Respect",
+          "note": "Derrote os Lordes Louva-a-Deus",
+          "steam": "MANTIS_LORDS"
+        },
+        {
+          "id": "obsession",
+          "name": "Obsession",
+          "note": "Derrote o Colecionador",
+          "steam": "COLLECTOR"
+        },
+        {
+          "id": "rivalry",
+          "name": "Rivalry",
+          "note": "Salve o Zote no Greenpath e derrote ele no Colosseum (exclusiva com Neglect)",
+          "missable": true,
+          "steam": "ZOTE"
+        },
+        {
+          "id": "execution",
+          "name": "Execution",
+          "note": "Derrote o Lorde Traidor",
+          "steam": "TRAITOR_LORD"
+        },
+        {
+          "id": "teacher",
+          "name": "Teacher",
+          "note": "Destrua Monomon a Professora",
+          "steam": "TEACHER"
+        },
+        {
+          "id": "watcher",
+          "name": "Watcher",
+          "note": "Destrua Lurien o Observador",
+          "steam": "WATCHER"
+        },
+        {
+          "id": "beast",
+          "name": "Beast",
+          "note": "Destrua Herrah a Besta",
+          "steam": "BEAST"
+        },
+        {
+          "id": "mortality",
+          "name": "Mortality",
+          "note": "Derrote o Tirano das Almas",
+          "steam": "DREAM_SOUL_MASTER_DEFEAT"
+        },
+        {
+          "id": "memory",
+          "name": "Memory",
+          "note": "Derrote o Defensor Branco",
+          "steam": "WHITE_DEFENDER"
+        },
+        {
+          "id": "dark-romance",
+          "name": "Dark Romance",
+          "note": "Precisa ter salvado o Zote",
+          "missable": true,
+          "steam": "GREY_PRINCE"
+        },
+        {
+          "id": "grand-performance",
+          "name": "Grand Performance",
+          "note": "Derrote o Líder da Trupe Grimm",
+          "steam": "GRIMM"
+        },
+        {
+          "id": "ritual",
+          "name": "Ritual",
+          "note": "Complete o ritual da Grimm Troupe (exclusiva com Banishment)",
+          "missable": true,
+          "steam": "NIGHTMARE_GRIMM"
+        }
+      ],
+      "expected": 20,
+      "wikiLinks": false
+    },
+    {
+      "id": "finais",
+      "name": "Finais",
+      "desc": "Conquistas de final",
+      "items": [
+        {
+          "id": "the-hollow-knight",
+          "name": "The Hollow Knight",
+          "note": "Derrote o Cavaleiro Vazio e torne-se o Receptáculo",
+          "steam": "ENDING_A"
+        },
+        {
+          "id": "sealed-siblings",
+          "name": "Sealed Siblings",
+          "note": "Derrote o Cavaleiro Vazio com Hornet ao seu lado",
+          "steam": "ENDING_B"
+        },
+        {
+          "id": "dream-no-more",
+          "name": "Dream No More",
+          "note": "Derrote a Radiância e consuma a luz",
+          "steam": "ENDING_C"
+        },
+        {
+          "id": "embrace-the-void",
+          "name": "Embrace the Void",
+          "note": "Ascenda no Panteão de Hallownest e tome o seu lugar no pico",
+          "steam": "ENDINGD"
+        }
+      ],
+      "expected": 4,
+      "wikiLinks": false
+    },
+    {
+      "id": "progresso",
+      "name": "Progresso",
+      "desc": "Conquistas que saem no caminho das coleções",
+      "items": [
+        {
+          "id": "charmed",
+          "name": "Charmed",
+          "note": "Adquira seu primeiro Amuleto",
+          "steam": "CHARMED"
+        },
+        {
+          "id": "enchanted",
+          "name": "Enchanted",
+          "note": "Adquira metade dos Amuletos de Hallownest",
+          "steam": "ENCHANTED"
+        },
+        {
+          "id": "protected",
+          "name": "Protected",
+          "note": "Adquira 4 Fragmentos de Máscara",
+          "steam": "PROTECTED"
+        },
+        {
+          "id": "soulful",
+          "name": "Soulful",
+          "note": "Adquira 3 Fragmentos de Receptáculo",
+          "steam": "SOULFUL"
+        },
+        {
+          "id": "attunement",
+          "name": "Attunement",
+          "note": "Colete 600 Essências",
+          "steam": "ATTUNEMENT"
+        },
+        {
+          "id": "awakening",
+          "name": "Awakening",
+          "note": "Colete 1800 Essências e desperte o Ferrão dos Sonhos",
+          "steam": "AWAKENING"
+        },
+        {
+          "id": "ascension",
+          "name": "Ascension",
+          "note": "Colete 2400 Essências e ouça as palavras finais da Vidente",
+          "steam": "ASCENSION"
+        },
+        {
+          "id": "grubfriend",
+          "name": "Grubfriend",
+          "note": "Resgate metade das larvas prisioneiras",
+          "steam": "GRUBFRIEND"
+        },
+        {
+          "id": "connection",
+          "name": "Connection",
+          "note": "Abra metade das Estações de Besouro de Hallownest",
+          "steam": "STAG_STATION_HALF"
+        }
+      ],
+      "expected": 9,
+      "wikiLinks": false
+    },
+    {
+      "id": "outras",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "items": [
+        {
+          "id": "neglect",
+          "name": "Neglect",
+          "note": "Não salve o Zote do Vengefly King (exclusiva com Rivalry e Grey Prince Zote)",
+          "cycle": 1,
+          "missable": true,
+          "steam": "NEGLECT"
+        },
+        {
+          "id": "purity",
+          "name": "Purity",
+          "note": "Mate o Nailsmith com o Pure Nail (exclusiva com Happy Couple)",
+          "cycle": 1,
+          "missable": true,
+          "steam": "NAILSMITH_KILL"
+        },
+        {
+          "id": "happy-couple",
+          "name": "Happy Couple",
+          "note": "Poupe o Nailsmith (exclusiva com Purity)",
+          "missable": true,
+          "steam": "NAILSMITH_SPARE"
+        },
+        {
+          "id": "witness",
+          "name": "Witness",
+          "note": "Passe um momento final com Quirrel",
+          "missable": true,
+          "steam": "QUIRREL_EPILOGUE"
+        },
+        {
+          "id": "solace",
+          "name": "Solace",
+          "note": "Traga a paz para a Pranteadora Cinzenta",
+          "steam": "MOURNER"
+        },
+        {
+          "id": "void",
+          "name": "Void",
+          "note": "Relembre o passado e una o Abismo",
+          "steam": "VOID"
+        },
+        {
+          "id": "keen-hunter",
+          "name": "Keen Hunter",
+          "note": "Registre todas as criaturas de Hallownest no Diário do Caçador",
+          "steam": "HUNTER_1"
+        },
+        {
+          "id": "true-hunter",
+          "name": "True Hunter",
+          "note": "Receba a Marca do Caçador",
+          "steam": "HUNTER_2"
+        },
+        {
+          "id": "passing-of-the-age",
+          "name": "Passing of the Age",
+          "note": "Ajude o Arauto a seguir em frente",
+          "steam": "MR_MUSHROOM"
+        },
+        {
+          "id": "banishment",
+          "name": "Banishment",
+          "note": "Expulse a Grimm Troupe com a Brumm (exclusiva com Ritual)",
+          "cycle": 1,
+          "missable": true,
+          "steam": "BANISHMENT"
+        }
+      ],
+      "expected": 10,
+      "wikiLinks": false
+    },
+    {
+      "id": "godhome-e-colosseum",
+      "name": "Godhome e Colosseum",
+      "desc": "",
+      "items": [
+        {
+          "id": "warrior",
+          "name": "Warrior",
+          "note": "Complete a Provação do Guerreiro",
+          "steam": "COLOSSEUM_1"
+        },
+        {
+          "id": "conqueror",
+          "name": "Conqueror",
+          "note": "Complete o Provação do Conquistador",
+          "steam": "COLOSSEUM_2"
+        },
+        {
+          "id": "fool",
+          "name": "Fool",
+          "note": "Complete a Provação do Tolo",
+          "steam": "COLOSSEUM_3"
+        },
+        {
+          "id": "brotherhood",
+          "name": "Brotherhood",
+          "note": "Complete o Panteão do Mestre",
+          "steam": "PANTHEON1"
+        },
+        {
+          "id": "inspiration",
+          "name": "Inspiration",
+          "note": "Complete o Panteão do Pintor",
+          "steam": "PANTHEON2"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "note": "Complete o Panteão do Sábio",
+          "steam": "PANTHEON3"
+        },
+        {
+          "id": "soul-shade",
+          "name": "Soul & Shade",
+          "note": "Complete o Panteão do Cavaleiro",
+          "steam": "PANTHEON4"
+        }
+      ],
+      "expected": 7,
+      "wikiLinks": false
+    },
+    {
+      "id": "desafios",
+      "name": "Desafios",
+      "desc": "",
+      "items": [
+        {
+          "id": "speedrun-1",
+          "name": "Speedrun 1",
+          "note": "Complete o jogo em menos de 10 horas",
+          "steam": "SPEEDRUN_1"
+        },
+        {
+          "id": "speedrun-2",
+          "name": "Speedrun 2",
+          "note": "Complete o Jogo em menos de 5 horas",
+          "steam": "SPEEDRUN_2"
+        },
+        {
+          "id": "completion",
+          "name": "Completion",
+          "note": "Consiga 100% de conclusão e termine o jogo",
+          "steam": "COMPLETION"
+        },
+        {
+          "id": "speed-completion",
+          "name": "Speed Completion",
+          "note": "Consiga 100% de conclusão e termine o jogo em menos de 20 horas",
+          "steam": "SPEED_COMPLETION"
+        },
+        {
+          "id": "steel-soul",
+          "name": "Steel Soul",
+          "note": "Finalize o jogo no modo Alma de Aço",
+          "cycle": 2,
+          "steam": "STEELSOUL"
+        },
+        {
+          "id": "steel-heart",
+          "name": "Steel Heart",
+          "note": "Consiga 100% de conclusão do jogo no modo Alma de Aço",
+          "cycle": 2,
+          "steam": "STEELSOUL_COMPLETION"
+        },
+        {
+          "id": "pure-completion",
+          "name": "Pure Completion",
+          "note": "Conquiste 112% de conclusão e termine o jogo",
+          "steam": "COMPLETIONGG"
+        }
+      ],
+      "expected": 7,
+      "wikiLinks": false
+    }
+  ]
+}

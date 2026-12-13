@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "npm run validate && astro build",
     "preview": "astro preview",
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "rascunho": "node scripts/rascunho.mjs"
   },
   "dependencies": {
     "@astrojs/vercel": "^12.0.1",

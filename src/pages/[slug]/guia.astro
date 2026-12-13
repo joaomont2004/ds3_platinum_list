@@ -1,0 +1,79 @@
+---
+// Guia gerado a partir dos dados conferidos do checklist: jogadas, perdíveis e coleções.
+import Base from "../../layouts/Base.astro";
+import { games, totalItems, type Game } from "../../lib/games";
+
+export function getStaticPaths() {
+  return games.map(game => ({ params: { slug: game.slug }, props: { game } }));
+}
+const { game } = Astro.props as { game: Game };
+
+const steamLinked = game.achievements.reduce((n, a) => n + (a.steam ? 1 : a.items.filter(i => i.steam).length), 0);
+const collections = game.achievements.filter(a => a.steam && a.items.length > 1);
+const missables = game.achievements.flatMap(a => a.items.filter(i => i.missable).map(i => ({ a, i })));
+const byCycle = game.cycles.map((name, c) => ({
+  name,
+  items: game.achievements.flatMap(a => a.items.filter(i => (i.cycle ?? 0) === c && c > 0).map(i => ({ a, i }))),
+}));
+const tips = game.achievements.filter(a => a.note);
+const multi = game.cycles.length > 1;
+---
+<Base title={`Guia da platina de ${game.name}: perdíveis, jogadas e colecionáveis`}
+      description={`Quantas jogadas a platina de ${game.name} pede, o que é perdível e quantos itens tem cada coleção. ${totalItems(game)} itens no checklist.`}>
+  <article class="text guide">
+    <p class="crumb"><a href={`/${game.slug}/`}>← Checklist de {game.name}</a></p>
+    <h1>Guia da platina de {game.name}</h1>
+    <p class="lede">
+      O checklist cobre {steamLinked} conquistas da Steam ({collections.length} de coleção) em {totalItems(game)} itens.
+      {!game.verified && " Lista em beta: algumas coleções ainda estão em conferência."}
+    </p>
+    {game.notes && <p>{game.notes}</p>}
+
+    <h2>Quantas jogadas?</h2>
+    {multi ? (
+      <>
+        <p>O checklist divide a platina em {game.cycles.length} jogadas ({game.cycles.join(", ")}). Fora do primeiro ciclo, ficam só os itens que não dá pra pegar antes:</p>
+        <ul>
+          {byCycle.filter(c => c.items.length).map(c => (
+            <li><b>{c.name}:</b> {c.items.map(({ i }) => i.name).join(", ")}</li>
+          ))}
+        </ul>
+      </>
+    ) : (
+      <p>Dá pra fazer tudo numa jogada só, tomando cuidado com os perdíveis abaixo.</p>
+    )}
+
+    <h2>O que é perdível</h2>
+    {missables.length ? (
+      <ul>
+        {missables.map(({ a, i }) => <li><b>{i.name}</b> ({a.name}){i.note && <>: {i.note}</>}</li>)}
+      </ul>
+    ) : (
+      <p>Nenhum item marcado como perdível. Mesmo assim, confira as dicas de cada coleção abaixo.</p>
+    )}
+
+    <h2>Coleções</h2>
+    <table>
+      <tr><th>Conquista</th><th>O que pede</th><th>Itens</th></tr>
+      {collections.map(a => <tr><td>{a.name}</td><td>{a.desc}</td><td>{a.items.length}{a.flag && " ⚠"}</td></tr>)}
+    </table>
+    {collections.some(a => a.flag) && <p class="small">⚠ = lista com conferência incompleta (uma fonte só, ou fontes que divergem).</p>}
+
+    {tips.length > 0 && (
+      <>
+        <h2>Dicas</h2>
+        <ul>{tips.map(a => <li><b>{a.name}:</b> {a.note}</li>)}</ul>
+      </>
+    )}
+
+    <p class="cta"><a class="btn primary" href={`/${game.slug}/`}>Abrir o checklist de {game.name}</a></p>
+  </article>
+</Base>
+
+<style>
+.crumb{margin:8px 0 0;font-size:16px}
+.crumb a{text-decoration:none}
+.small{font-size:15px;color:var(--muted)}
+.cta{margin-top:28px}
+.cta .btn{font-size:15px;padding:10px 18px;text-decoration:none}
+</style>

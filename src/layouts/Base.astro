@@ -28,6 +28,7 @@ const { title, description, noindex } = Astro.props;
     <footer class="site">
       <p>Fan site não oficial, sem afiliação com os desenvolvedores ou publicadoras dos jogos. Nomes de jogos e itens pertencem aos seus donos.</p>
       <p>O login usa o OpenID oficial da Steam: o site nunca vê sua senha e não guarda nada no servidor. As conquistas vêm da Steam Web API. Não temos afiliação com a Valve.</p>
+      <p><a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos</a></p>
       <p>Achou um erro? <a href={`${REPO_URL}/issues/new`} target="_blank" rel="noopener">Abra uma issue no GitHub</a>.</p>
     </footer>
   </div>
@@ -67,6 +68,14 @@ h1{font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;margin:18px 0 0
 .btn:hover{border-color:var(--ember);color:var(--ember)}
 .bar{flex:1;height:8px;background:var(--line);overflow:hidden}
 .bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--ember-dim),var(--ember));width:0;transition:width .3s}
+/* páginas de texto e guias */
+.text{max-width:720px}
+.text h2{font-family:Cinzel,serif;font-size:18px;color:var(--ember);letter-spacing:.06em;margin:28px 0 8px;font-weight:500}
+.text p,.text li{line-height:1.55}
+.text ul{padding-left:20px}
+.text table{border-collapse:collapse;width:100%;margin:10px 0;font-size:16px}
+.text td,.text th{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.text th{background:var(--panel2);font-weight:500}
 footer.site{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 footer.site p{margin:4px 0}
 </style>

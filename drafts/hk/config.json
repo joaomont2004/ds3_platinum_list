@@ -1,0 +1,290 @@
+{
+  "appid": 367520,
+  "id": "hk",
+  "slug": "hollow-knight",
+  "name": "Hollow Knight",
+  "short": "HK",
+  "cycles": [
+    "1ª jogada",
+    "2ª jogada",
+    "Steel Soul"
+  ],
+  "wikiBase": "https://hollowknight.fandom.com/wiki/",
+  "fandom": "hollowknight",
+  "notes": "Inclui o conteúdo gratuito (Hidden Dreams, Grimm Troupe, Lifeblood e Godmaster), que tem conquistas na Steam. Três pares de conquistas são excludentes no mesmo save (Nailsmith, Grimm e Zote): a 2ª jogada é pra eles. Steel Soul é um save à parte (morte permanente).",
+  "colecoes": {
+    "BLESSED": {
+      "conquista": "Blessed",
+      "descricao": "Acquire all Charms and receive Salubra's blessing",
+      "expected": 40,
+      "fontes": [
+        {
+          "fandom": "hollowknight",
+          "category": "Charms",
+          "exclude": [
+            "^Charm Synergies$",
+            "^Unbreakable",
+            "^Carefree Melody$",
+            "^Void Heart$"
+          ],
+          "rename": {
+            "Grimmchild": "Grimmchild / Carefree Melody",
+            "Kingsoul": "Kingsoul / Void Heart"
+          }
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nebulatron/hollow-knight-checklist/master/gameData.json",
+          "json": "charms.*.name"
+        }
+      ],
+      "sugestoes": [
+        "Salubra",
+        "Salubra's Blessing",
+        "Category:Charms",
+        "Joni's Blessing",
+        "Category:Items (Hollow Knight)",
+        "Quick Focus"
+      ],
+      "nota": "Depois de pegar os 40, fale com a Salubra em Forgotten Crossroads pra receber a bênção."
+    },
+    "MASKED": {
+      "conquista": "Masked",
+      "descricao": "Acquire all Mask Shards",
+      "expected": 16,
+      "fontes": [
+        {
+          "file": "fontes/mascaras.txt"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nebulatron/hollow-knight-checklist/master/gameData.json",
+          "json": "mask_shards.*.description"
+        },
+        {
+          "fandom": "hollowknight",
+          "page": "Mask Shard",
+          "regex": "^\\|\\s*\\d+\\.\\s*(.+)$"
+        }
+      ],
+      "sugestoes": [
+        "Mask Shard",
+        "Mask Maker",
+        "Completion (Hollow Knight)",
+        "Category:Points of Interest (Hollow Knight)",
+        "Category:Items (Hollow Knight)",
+        "Enraged Guardian"
+      ],
+      "comparar": "contagem",
+      "wiki": "Mask Shard",
+      "prefixo": "mascara"
+    },
+    "WORLDSOUL": {
+      "conquista": "Worldsoul",
+      "descricao": "Acquire all Vessel Fragments",
+      "expected": 9,
+      "fontes": [
+        {
+          "file": "fontes/receptaculos.txt"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nebulatron/hollow-knight-checklist/master/gameData.json",
+          "json": "vessel_fragments.*.description"
+        },
+        {
+          "fandom": "hollowknight",
+          "page": "Vessel Fragment",
+          "regex": "^\\|[^\\n|]*\\|\\s*\\d+\\.\\s*(.+)$"
+        }
+      ],
+      "sugestoes": [
+        "Vessel Fragment",
+        "Soul",
+        "Broken Vessel",
+        "Completion (Hollow Knight)",
+        "Category:Points of Interest (Hollow Knight)",
+        "Category:Items (Hollow Knight)"
+      ],
+      "comparar": "contagem",
+      "wiki": "Vessel Fragment",
+      "prefixo": "receptaculo"
+    },
+    "METAMORPHOSIS": {
+      "conquista": "Metamorphosis",
+      "descricao": "Rescue all of the imprisoned grubs",
+      "expected": 46,
+      "fontes": [
+        {
+          "fandom": "hollowknight",
+          "page": "Grub",
+          "regex": "^\\|(\\d+)\\n\\|([^\\n]+)\\n\\|[^\\n]*\\n\\|([^\\n]*)",
+          "formato": "$2 #$1 ($3)"
+        },
+        {
+          "file": "fontes/larvas-fextralife.txt",
+          "origem": "https://hollowknight.wiki.fextralife.com/Grub"
+        }
+      ],
+      "sugestoes": [
+        "Grub",
+        "Grubfather",
+        "Collector's Map",
+        "Category:Items (Hollow Knight)",
+        "Collector",
+        "Grubberfly's Elegy"
+      ],
+      "comparar": "contagem",
+      "wiki": "Grub",
+      "prefixo": "larva",
+      "nota": "A Grubfather, em Forgotten Crossroads, entrega as recompensas conforme você resgata. Colecionador: matar The Collector solta 3 larvas."
+    },
+    "STAG_STATION_ALL": {
+      "conquista": "Hope",
+      "descricao": "Open all of Hallownest's Stag Stations and discover the Stag Nest",
+      "expected": 11,
+      "fontes": [
+        {
+          "fandom": "hollowknight",
+          "page": "Stag Station",
+          "regex": "^!\\s*(?:\\{\\{[^}]*\\}\\}\\s*)?(\\[\\[[^\\n]*)$"
+        },
+        {
+          "file": "fontes/estacoes-fextralife.txt",
+          "origem": "https://hollowknight.wiki.fextralife.com/Stag+Stations"
+        }
+      ],
+      "sugestoes": [
+        "Last Stag",
+        "Fast Travel (Hollow Knight)",
+        "Howling Cliffs",
+        "Dirtmouth",
+        "Ancient Basin",
+        "Tiso"
+      ],
+      "wiki": "Stag Station",
+      "nota": "O Stag Nest só abre depois de todas as outras estações."
+    },
+    "MAP": {
+      "conquista": "Cartographer",
+      "descricao": "Acquire a map of each area",
+      "expected": 13,
+      "fontes": [
+        {
+          "fandom": "hollowknight",
+          "page": "Map and Quill",
+          "regex": "^\\|\\s*<b>\\[\\[([^\\]]+)\\]\\]</b>"
+        }
+      ],
+      "sugestoes": [
+        "Map and Quill",
+        "Collector's Map",
+        "Category:Areas (Hollow Knight)",
+        "Cornifer",
+        "Iselda",
+        "Wayward Compass"
+      ],
+      "nota": "Mapas vendidos pelo Cornifer em cada área (ou pela Iselda em Dirtmouth, se perder)."
+    },
+    "HUNTER_1": {
+      "conquista": "Keen Hunter",
+      "descricao": "Record all of Hallownest's creatures in the Hunter's Journal",
+      "expected": null,
+      "fontes": [],
+      "sugestoes": [
+        "Hunter's Journal (Silksong)",
+        "Hunter's Journal",
+        "Hunter",
+        "Hunter's Mark",
+        "Category:Enemies (Hollow Knight)",
+        "Aspid Hunter"
+      ],
+      "semLista": true
+    }
+  },
+  "avulsas": {
+    "SPEEDRUN_1": {
+      "grupo": "Desafios"
+    },
+    "SPEEDRUN_2": {
+      "grupo": "Desafios"
+    },
+    "COMPLETION": {
+      "grupo": "Desafios"
+    },
+    "SPEED_COMPLETION": {
+      "grupo": "Desafios"
+    },
+    "STEELSOUL": {
+      "grupo": "Desafios",
+      "ciclo": 2
+    },
+    "STEELSOUL_COMPLETION": {
+      "grupo": "Desafios",
+      "ciclo": 2
+    },
+    "COMPLETIONGG": {
+      "grupo": "Desafios"
+    },
+    "PANTHEON1": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "PANTHEON2": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "PANTHEON3": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "PANTHEON4": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "ENDINGD": {
+      "grupo": "finais"
+    },
+    "COLOSSEUM_1": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "COLOSSEUM_2": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "COLOSSEUM_3": {
+      "grupo": "Godhome e Colosseum"
+    },
+    "NEGLECT": {
+      "perdivel": true,
+      "ciclo": 1,
+      "nota": "Não salve o Zote do Vengefly King (exclusiva com Rivalry e Grey Prince Zote)"
+    },
+    "NAILSMITH_KILL": {
+      "grupo": "outras",
+      "perdivel": true,
+      "ciclo": 1,
+      "nota": "Mate o Nailsmith com o Pure Nail (exclusiva com Happy Couple)"
+    },
+    "NAILSMITH_SPARE": {
+      "perdivel": true,
+      "nota": "Poupe o Nailsmith (exclusiva com Purity)"
+    },
+    "BANISHMENT": {
+      "perdivel": true,
+      "ciclo": 1,
+      "nota": "Expulse a Grimm Troupe com a Brumm (exclusiva com Ritual)"
+    },
+    "QUIRREL_EPILOGUE": {
+      "grupo": "outras",
+      "perdivel": true
+    },
+    "MR_MUSHROOM": {
+      "grupo": "outras"
+    },
+    "NIGHTMARE_GRIMM": {
+      "perdivel": true,
+      "nota": "Complete o ritual da Grimm Troupe (exclusiva com Banishment)"
+    },
+    "ZOTE": {
+      "perdivel": true,
+      "nota": "Salve o Zote no Greenpath e derrote ele no Colosseum (exclusiva com Neglect)"
+    },
+    "GREY_PRINCE": {
+      "perdivel": true,
+      "nota": "Precisa ter salvado o Zote"
+    }
+  }
+}

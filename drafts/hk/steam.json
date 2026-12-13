@@ -1,0 +1,509 @@
+{
+  "name": "Hollow Knight",
+  "list": [
+    {
+      "api": "CHARMED",
+      "name": "Charmed",
+      "desc": "Acquire your first Charm",
+      "hidden": false,
+      "descPt": "Adquira seu primeiro Amuleto",
+      "percent": 76.7
+    },
+    {
+      "api": "ENCHANTED",
+      "name": "Enchanted",
+      "desc": "Acquire half of Hallownest's Charms",
+      "hidden": false,
+      "descPt": "Adquira metade dos Amuletos de Hallownest",
+      "percent": 39.7
+    },
+    {
+      "api": "BLESSED",
+      "name": "Blessed",
+      "desc": "Acquire all Charms and receive Salubra's blessing",
+      "hidden": false,
+      "descPt": "Adquira todos os Amuletos e receba a bênção de Salubra",
+      "percent": 20.2
+    },
+    {
+      "api": "PROTECTED",
+      "name": "Protected",
+      "desc": "Acquire 4 Mask Shards",
+      "hidden": false,
+      "descPt": "Adquira 4 Fragmentos de Máscara",
+      "percent": 47.6
+    },
+    {
+      "api": "MASKED",
+      "name": "Masked",
+      "desc": "Acquire all Mask Shards",
+      "hidden": false,
+      "descPt": "Adquira todos os Fragmentos de Máscara",
+      "percent": 20.3
+    },
+    {
+      "api": "SOULFUL",
+      "name": "Soulful",
+      "desc": "Acquire 3 Vessel Fragments",
+      "hidden": false,
+      "descPt": "Adquira 3 Fragmentos de Receptáculo",
+      "percent": 43.6
+    },
+    {
+      "api": "WORLDSOUL",
+      "name": "Worldsoul",
+      "desc": "Acquire all Vessel Fragments",
+      "hidden": false,
+      "descPt": "Adquira todos os Fragmentos de Receptáculo",
+      "percent": 25.3
+    },
+    {
+      "api": "FK_DEFEAT",
+      "name": "Falsehood",
+      "desc": "Defeat the False Knight",
+      "hidden": false,
+      "descPt": "Derrote o Falso Cavaleiro",
+      "percent": 71.2
+    },
+    {
+      "api": "DREAM_FK",
+      "name": "Strength",
+      "desc": "Defeat the Failed Champion",
+      "hidden": true,
+      "descPt": "Derrote o Campeão Fracassado",
+      "percent": 26.5
+    },
+    {
+      "api": "HORNET_1",
+      "name": "Test of Resolve",
+      "desc": "Defeat Hornet in Greenpath",
+      "hidden": false,
+      "descPt": "Derrote Hornet no Caminho Verde",
+      "percent": 62.6
+    },
+    {
+      "api": "HORNET_2",
+      "name": "Proof of Resolve",
+      "desc": "Defeat Hornet in Kingdom's Edge",
+      "hidden": true,
+      "descPt": "Derrote Hornet na Borda do Reino",
+      "percent": 38.5
+    },
+    {
+      "api": "SOUL_MASTER_DEFEAT",
+      "name": "Illumination",
+      "desc": "Defeat the Soul Master",
+      "hidden": false,
+      "descPt": "Derrote o Mestre das Almas",
+      "percent": 46.8
+    },
+    {
+      "api": "BROKEN_VESSEL",
+      "name": "Release",
+      "desc": "Defeat the Broken Vessel",
+      "hidden": false,
+      "descPt": "Derrote o Receptáculo Quebrado",
+      "percent": 41.7
+    },
+    {
+      "api": "DREAM_BROKEN_VESSEL",
+      "name": "Peace",
+      "desc": "Defeat the Lost Kin",
+      "hidden": true,
+      "descPt": "Derrote o Parente Perdido",
+      "percent": 30.5
+    },
+    {
+      "api": "DUNG_DEFENDER",
+      "name": "Honour",
+      "desc": "Defeat the Dung Defender",
+      "hidden": false,
+      "descPt": "Derrote o Defensor do Esterco",
+      "percent": 42.5
+    },
+    {
+      "api": "MANTIS_LORDS",
+      "name": "Respect",
+      "desc": "Defeat the Mantis Lords",
+      "hidden": false,
+      "descPt": "Derrote os Lordes Louva-a-Deus",
+      "percent": 46.4
+    },
+    {
+      "api": "COLLECTOR",
+      "name": "Obsession",
+      "desc": "Defeat the Collector",
+      "hidden": true,
+      "descPt": "Derrote o Colecionador",
+      "percent": 31
+    },
+    {
+      "api": "ZOTE",
+      "name": "Rivalry",
+      "desc": "Defeat Zote in the Colosseum of Fools",
+      "hidden": true,
+      "descPt": "Derrote Zote no Coliseu dos Tolos",
+      "percent": 28.6
+    },
+    {
+      "api": "ATTUNEMENT",
+      "name": "Attunement",
+      "desc": "Collect 600 Essence",
+      "hidden": false,
+      "descPt": "Colete 600 Essências",
+      "percent": 37.9
+    },
+    {
+      "api": "AWAKENING",
+      "name": "Awakening",
+      "desc": "Collect 1800 Essence and awaken the Dream Nail",
+      "hidden": false,
+      "descPt": "Colete 1800 Essências e desperte o Ferrão dos Sonhos",
+      "percent": 30.2
+    },
+    {
+      "api": "ASCENSION",
+      "name": "Ascension",
+      "desc": "Collect 2400 Essence and hear the Seer's final words",
+      "hidden": false,
+      "descPt": "Colete 2400 Essências e ouça as palavras finais da Vidente",
+      "percent": 20.2
+    },
+    {
+      "api": "GRUBFRIEND",
+      "name": "Grubfriend",
+      "desc": "Rescue half of the imprisoned grubs",
+      "hidden": false,
+      "descPt": "Resgate metade das larvas prisioneiras",
+      "percent": 38.2
+    },
+    {
+      "api": "METAMORPHOSIS",
+      "name": "Metamorphosis",
+      "desc": "Rescue all of the imprisoned grubs",
+      "hidden": false,
+      "descPt": "Resgate todas as larvas prisioneiras",
+      "percent": 25.9
+    },
+    {
+      "api": "NEGLECT",
+      "name": "Neglect",
+      "desc": "Leave Zote to die",
+      "hidden": false,
+      "descPt": "Deixe Zote morrer",
+      "percent": 7.8
+    },
+    {
+      "api": "NAILSMITH_KILL",
+      "name": "Purity",
+      "desc": "Slay the Nailsmith with the Pure Nail",
+      "hidden": true,
+      "descPt": "Mate o Forjador de Ferrões com o Ferrão Puro",
+      "percent": 18.5
+    },
+    {
+      "api": "NAILSMITH_SPARE",
+      "name": "Happy Couple",
+      "desc": "Allow the Nailsmith to find a new calling",
+      "hidden": true,
+      "descPt": "Permita que o Forjador de Ferrões encontre uma nova vocação",
+      "percent": 10.2
+    },
+    {
+      "api": "QUIRREL_EPILOGUE",
+      "name": "Witness",
+      "desc": "Spend a final moment with Quirrel",
+      "hidden": true,
+      "descPt": "Passe um momento final com Quirrel",
+      "percent": 24.9
+    },
+    {
+      "api": "MOURNER",
+      "name": "Solace",
+      "desc": "Bring peace to the Grey Mourner",
+      "hidden": false,
+      "descPt": "Traga a paz para a Pranteadora Cinzenta",
+      "percent": 21.1
+    },
+    {
+      "api": "TRAITOR_LORD",
+      "name": "Execution",
+      "desc": "Defeat the Traitor Lord",
+      "hidden": false,
+      "descPt": "Derrote o Lorde Traidor",
+      "percent": 33.2
+    },
+    {
+      "api": "STAG_STATION_HALF",
+      "name": "Connection",
+      "desc": "Open half of Hallownest's Stag Stations",
+      "hidden": false,
+      "descPt": "Abra metade das Estações de Besouro de Hallownest",
+      "percent": 48.9
+    },
+    {
+      "api": "STAG_STATION_ALL",
+      "name": "Hope",
+      "desc": "Open all of Hallownest's Stag Stations and discover the Stag Nest",
+      "hidden": false,
+      "descPt": "Abra todas as Estações de Besouro de Hallownest e descubra o Ninho dos Besouros",
+      "percent": 32.9
+    },
+    {
+      "api": "TEACHER",
+      "name": "Teacher",
+      "desc": "Destroy Monomon the Teacher",
+      "hidden": false,
+      "descPt": "Destrua Monomon a Professora",
+      "percent": 37.6
+    },
+    {
+      "api": "WATCHER",
+      "name": "Watcher",
+      "desc": "Destroy Lurien the Watcher",
+      "hidden": false,
+      "descPt": "Destrua Lurien o Observador",
+      "percent": 37.4
+    },
+    {
+      "api": "BEAST",
+      "name": "Beast",
+      "desc": "Destroy Herrah the Beast",
+      "hidden": false,
+      "descPt": "Destrua Herrah a Besta",
+      "percent": 38.6
+    },
+    {
+      "api": "MAP",
+      "name": "Cartographer",
+      "desc": "Acquire a map of each area",
+      "hidden": false,
+      "descPt": "Adquira um mapa de cada área",
+      "percent": 36.3
+    },
+    {
+      "api": "COLOSSEUM_1",
+      "name": "Warrior",
+      "desc": "Complete the Trial of the Warrior",
+      "hidden": false,
+      "descPt": "Complete a Provação do Guerreiro",
+      "percent": 37.4
+    },
+    {
+      "api": "COLOSSEUM_2",
+      "name": "Conqueror",
+      "desc": "Complete the Trial of the Conqueror",
+      "hidden": false,
+      "descPt": "Complete o Provação do Conquistador",
+      "percent": 34.3
+    },
+    {
+      "api": "COLOSSEUM_3",
+      "name": "Fool",
+      "desc": "Complete the Trial of the Fool",
+      "hidden": false,
+      "descPt": "Complete a Provação do Tolo",
+      "percent": 20.5
+    },
+    {
+      "api": "ENDING_A",
+      "name": "The Hollow Knight",
+      "desc": "Defeat the Hollow Knight and become the Vessel",
+      "hidden": true,
+      "descPt": "Derrote o Cavaleiro Vazio e torne-se o Receptáculo",
+      "percent": 24.4
+    },
+    {
+      "api": "ENDING_B",
+      "name": "Sealed Siblings",
+      "desc": "Defeat the Hollow Knight with Hornet by your side",
+      "hidden": true,
+      "descPt": "Derrote o Cavaleiro Vazio com Hornet ao seu lado",
+      "percent": 18.9
+    },
+    {
+      "api": "ENDING_C",
+      "name": "Dream No More",
+      "desc": "Defeat the Radiance and consume the light",
+      "hidden": true,
+      "descPt": "Derrote a Radiância e consuma a luz",
+      "percent": 20.4
+    },
+    {
+      "api": "VOID",
+      "name": "Void",
+      "desc": "Remember the past and unite the Abyss",
+      "hidden": true,
+      "descPt": "Relembre o passado e una o Abismo",
+      "percent": 25.9
+    },
+    {
+      "api": "SPEEDRUN_1",
+      "name": "Speedrun 1",
+      "desc": "Complete the game in under 10 hours",
+      "hidden": false,
+      "descPt": "Complete o jogo em menos de 10 horas",
+      "percent": 6.6
+    },
+    {
+      "api": "SPEEDRUN_2",
+      "name": "Speedrun 2",
+      "desc": "Complete the game in under 5 hours",
+      "hidden": false,
+      "descPt": "Complete o Jogo em menos de 5 horas",
+      "percent": 5.5
+    },
+    {
+      "api": "COMPLETION",
+      "name": "Completion",
+      "desc": "Achieve 100% game completion and finish the game",
+      "hidden": false,
+      "descPt": "Consiga 100% de conclusão e termine o jogo",
+      "percent": 19.1
+    },
+    {
+      "api": "SPEED_COMPLETION",
+      "name": "Speed Completion",
+      "desc": "Achieve 100% game completion and finish the game in under 20 hours",
+      "hidden": false,
+      "descPt": "Consiga 100% de conclusão e termine o jogo em menos de 20 horas",
+      "percent": 5.7
+    },
+    {
+      "api": "STEELSOUL",
+      "name": "Steel Soul",
+      "desc": "Finish the game in Steel Soul mode",
+      "hidden": false,
+      "descPt": "Finalize o jogo no modo Alma de Aço",
+      "percent": 4.7
+    },
+    {
+      "api": "STEELSOUL_COMPLETION",
+      "name": "Steel Heart",
+      "desc": "Achieve 100% game completion and finish the game in Steel Soul mode",
+      "hidden": false,
+      "descPt": "Consiga 100% de conclusão do jogo no modo Alma de Aço",
+      "percent": 4
+    },
+    {
+      "api": "HUNTER_1",
+      "name": "Keen Hunter",
+      "desc": "Record all of Hallownest's creatures in the Hunter's Journal",
+      "hidden": false,
+      "descPt": "Registre todas as criaturas de Hallownest no Diário do Caçador",
+      "percent": 7.8
+    },
+    {
+      "api": "HUNTER_2",
+      "name": "True Hunter",
+      "desc": "Receive the Hunter's Mark",
+      "hidden": false,
+      "descPt": "Receba a Marca do Caçador",
+      "percent": 7.2
+    },
+    {
+      "api": "MR_MUSHROOM",
+      "name": "Passing of the Age",
+      "desc": "Aid the Herald in moving on",
+      "hidden": true,
+      "descPt": "Ajude o Arauto a seguir em frente",
+      "percent": 7
+    },
+    {
+      "api": "DREAM_SOUL_MASTER_DEFEAT",
+      "name": "Mortality",
+      "desc": "Defeat the Soul Tyrant",
+      "hidden": true,
+      "descPt": "Derrote o Tirano das Almas",
+      "percent": 24
+    },
+    {
+      "api": "WHITE_DEFENDER",
+      "name": "Memory",
+      "desc": "Defeat White Defender",
+      "hidden": true,
+      "descPt": "Derrote o Defensor Branco",
+      "percent": 18.8
+    },
+    {
+      "api": "GREY_PRINCE",
+      "name": "Dark Romance",
+      "desc": "Defeat Grey Prince Zote",
+      "hidden": true,
+      "descPt": "Derrote o Príncipe Cinza Zote",
+      "percent": 21.5
+    },
+    {
+      "api": "GRIMM",
+      "name": "Grand Performance",
+      "desc": "Defeat Troupe Leader Grimm",
+      "hidden": true,
+      "descPt": "Derrote o Líder da Trupe Grimm",
+      "percent": 26.7
+    },
+    {
+      "api": "NIGHTMARE_GRIMM",
+      "name": "Ritual",
+      "desc": "Defeat the Nightmare King and complete the Ritual",
+      "hidden": true,
+      "descPt": "Derrote o Rei do Pesadelo e complete o Ritual",
+      "percent": 16.2
+    },
+    {
+      "api": "BANISHMENT",
+      "name": "Banishment",
+      "desc": "Banish the Grimm Troupe from Hallownest",
+      "hidden": true,
+      "descPt": "Bana a Trupe Grimm de Hallownest",
+      "percent": 8.2
+    },
+    {
+      "api": "PANTHEON1",
+      "name": "Brotherhood",
+      "desc": "Complete the Pantheon of the Master",
+      "hidden": true,
+      "descPt": "Complete o Panteão do Mestre",
+      "percent": 17.4
+    },
+    {
+      "api": "PANTHEON2",
+      "name": "Inspiration",
+      "desc": "Complete the Pantheon of the Painter",
+      "hidden": true,
+      "descPt": "Complete o Panteão do Pintor",
+      "percent": 16.4
+    },
+    {
+      "api": "PANTHEON3",
+      "name": "Focus",
+      "desc": "Complete the Pantheon of the Sage",
+      "hidden": true,
+      "descPt": "Complete o Panteão do Sábio",
+      "percent": 12.4
+    },
+    {
+      "api": "PANTHEON4",
+      "name": "Soul & Shade",
+      "desc": "Complete the Pantheon of the Knight",
+      "hidden": true,
+      "descPt": "Complete o Panteão do Cavaleiro",
+      "percent": 9.9
+    },
+    {
+      "api": "ENDINGD",
+      "name": "Embrace the Void",
+      "desc": "Ascend the Pantheon of Hallownest and take your place at its peak",
+      "hidden": true,
+      "descPt": "Ascenda no Panteão de Hallownest e tome o seu lugar no pico",
+      "percent": 5.4
+    },
+    {
+      "api": "COMPLETIONGG",
+      "name": "Pure Completion",
+      "desc": "Achieve 112% game completion and finish the game.",
+      "hidden": false,
+      "descPt": "Conquiste 112% de conclusão e termine o jogo",
+      "percent": 7
+    }
+  ]
+}

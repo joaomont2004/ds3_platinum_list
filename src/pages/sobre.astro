@@ -1,0 +1,23 @@
+---
+import Text from "../layouts/Text.astro";
+import { REPO_URL, SITE_NAME } from "../lib/site";
+import { games } from "../lib/games";
+---
+<Text title={`Sobre — ${SITE_NAME}`} description="O que é o site, como as listas são feitas e como falar com a gente.">
+  <p>{SITE_NAME} é um site feito por fã pra quem quer fazer 100% das conquistas dos seus jogos da Steam sem precisar ficar abrindo dez abas de wiki.</p>
+
+  <h2>Como funciona</h2>
+  <ul>
+    <li><b>Qualquer jogo da sua biblioteca:</b> entre com a Steam e veja todas as conquistas, o que falta e quão raras elas são.</li>
+    <li><b>Checklists detalhados</b> ({games.length} jogos até agora): a lista de cada item que as conquistas de coleção pedem, separada por jogada (NG, NG+...), com os perdíveis marcados. O que você já desbloqueou na Steam aparece marcado sozinho.</li>
+  </ul>
+
+  <h2>Como as listas são feitas</h2>
+  <p>Cada checklist é montado a partir da lista oficial de conquistas da Steam e conferido em pelo menos duas fontes independentes (wikis e checklists da comunidade). Quando as fontes discordam, o item aparece com um aviso. Jogos ainda em conferência aparecem com o selo <b>beta</b>. As dicas e descrições de local são escritas por nós.</p>
+
+  <h2>Achou um erro? Quer um jogo?</h2>
+  <p>Cada item tem um botão <b>!</b> pra reportar erro, e a página automática de cada jogo tem o botão <b>Pedir checklist</b>. Também dá pra <a href={`${REPO_URL}/issues/new`} target="_blank" rel="noopener">abrir uma issue no GitHub</a> direto. O código do site é aberto.</p>
+
+  <h2>Aviso</h2>
+  <p>Site não oficial, sem afiliação com a Valve ou com os desenvolvedores e publicadoras dos jogos. Nomes de jogos e itens pertencem aos seus donos.</p>
+</Text>

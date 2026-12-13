@@ -46,5 +46,6 @@ export const games: Game[] = Object.values(modules)
 
 export const totalItems = (g: Game) => g.achievements.reduce((n, a) => n + a.items.length, 0);
 
+/** Fextralife usa "+" no lugar de espaço; wikis MediaWiki (Fandom) usam "_". */
 export const wikiUrl = (g: Game, it: Item) =>
-  g.wikiBase + encodeURIComponent(it.wiki ?? it.name).replace(/%20/g, "+");
+  g.wikiBase + encodeURIComponent(it.wiki ?? it.name).replace(/%20/g, g.wikiBase?.includes("fandom.com") ? "_" : "+");

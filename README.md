@@ -2,7 +2,7 @@
 
 Checklists para platinar jogos: anéis, magias, gestos, colecionáveis e finais, separados por ciclo (NG, NG+, NG++). O progresso fica salvo no navegador.
 
-Jogos disponíveis (conferidos em 13/12/2026): Dark Souls Remastered, Dark Souls II: Scholar of the First Sin, Dark Souls III, Sekiro, Elden Ring e Lies of P. Só jogos da Steam.
+Jogos disponíveis: Dark Souls Remastered, Dark Souls II: Scholar of the First Sin, Dark Souls III, Sekiro, Elden Ring e Lies of P (conferidos em 13/12/2026), e Hollow Knight (beta). Só jogos da Steam; qualquer outro jogo da biblioteca ganha a lista automática de conquistas.
 
 Veja o [ROADMAP.md](ROADMAP.md) para os próximos jogos e o plano de hospedagem.
 
@@ -22,6 +22,9 @@ npm run dev
 `npm run build` valida os dados (`scripts/validate.mjs`) e gera o site estático em `dist/`.
 
 ## Adicionando um jogo
+
+Siga o [PROCEDIMENTO.md](PROCEDIMENTO.md): a ferramenta `npm run rascunho` monta o esqueleto a partir da Steam, compara as fontes e publica. As regras abaixo continuam valendo para quem editar os dados à mão.
+
 
 1. Crie `src/data/games/<id>.json` seguindo o formato de `ds3.json`.
 2. Cada conquista precisa de `expected` (o total oficial de itens). A validação falha se a lista não bater.

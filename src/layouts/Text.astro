@@ -1,0 +1,13 @@
+---
+// Layout de páginas de texto (privacidade, sobre, termos).
+import Base from "./Base.astro";
+interface Props { title: string; description: string; updated?: string }
+const { title, description, updated } = Astro.props;
+---
+<Base title={title} description={description}>
+  <article class="text">
+    <h1>{title.split(" — ")[0]}</h1>
+    {updated && <p class="lede">Atualizado em {updated}</p>}
+    <slot />
+  </article>
+</Base>

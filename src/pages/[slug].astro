@@ -12,7 +12,7 @@ const multiCycle = (a: Game["achievements"][number]) => a.items.some(it => (it.c
 const reportUrl = (item: string) =>
   `${REPO_URL}/issues/new?title=${encodeURIComponent(`[${game.short}] Erro: ${item}`)}`;
 ---
-<Base title={`${game.name} — checklist da platina (${game.cycles.join(", ")})`}
+<Base title={`${game.name} — checklist da platina${game.cycles.length > 1 ? ` (${game.cycles.join(", ")})` : ""}`}
       description={`Checklist completa da platina de ${game.name}: ${game.achievements.slice(0, 6).map(a => a.name).join(", ")} e mais. ${totalItems(game)} itens separados por ciclo.`}>
   <h1>{game.name}</h1>
   <p class="lede">
@@ -22,6 +22,7 @@ const reportUrl = (item: string) =>
       : <span class="badge">beta</span>}
   </p>
   {game.notes && <p class="lede">{game.notes}</p>}
+  <p class="lede"><a href={`/${game.slug}/guia/`}>Guia: quantas jogadas, perdíveis e coleções →</a></p>
 
   <div id="steambox" class="steambox" data-appid={game.steamAppId}>
     <span>Entre com a Steam pra marcar sozinho o que você já desbloqueou.</span>
@@ -31,7 +32,7 @@ const reportUrl = (item: string) =>
   <div class="overall"><div class="bar"><i id="allbar"></i></div><b id="alltxt">0 / {totalItems(game)}</b></div>
 
   <div class="controls">
-    <div class="tabs" id="tabs">
+    <div class="tabs" id="tabs" hidden={game.cycles.length < 2}>
       <button data-c="all" class="on">Todos</button>
       {game.cycles.map((c, i) => <button data-c={i}>{c}</button>)}
     </div>

@@ -177,3 +177,12 @@ RPM de site de games com público BR: ~US$ 1 a 4 a cada 1.000 visualizações.
 - [x] `/jogo/?app=<appid>`: lista automática de conquistas de qualquer jogo (faltando/desbloqueadas, raridade, secretas escondidas, nomes em português quando o jogo tem)
 - [x] Botão "Pedir checklist desse jogo" (abre issue): é assim que a gente escolhe os próximos checklists
 - [ ] Ferramenta de rascunho de checklist (`npm run rascunho -- <appid>`)
+
+**Procedimento, conteúdo e páginas legais — 13/12/2026**
+- [x] [PROCEDIMENTO.md](PROCEDIMENTO.md) + ferramenta `npm run rascunho` (init/build/publicar)
+- [x] Hollow Knight criado com a ferramenta (beta: Cartographer com 1 fonte)
+- [x] Páginas de guia por jogo (`/<jogo>/guia/`), geradas dos dados conferidos
+- [x] Privacidade, Sobre e Termos; sitemap.xml e robots.txt
+- [ ] Google Search Console (você: precisa de conta Google; depois do domínio próprio)
+- [ ] Próxima leva com a ferramenta: Silksong, Black Myth: Wukong, Hogwarts Legacy, RDR2
+- [ ] Hollow Knight: lista do Hunter's Journal (146 entradas) e 2ª fonte dos mapas
