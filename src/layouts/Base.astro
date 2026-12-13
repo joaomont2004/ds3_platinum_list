@@ -1,0 +1,52 @@
+---
+import { SITE_NAME, REPO_URL } from "../lib/site";
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta name="theme-color" content="#0e0d0b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top"><a href="/">{SITE_NAME}</a></nav>
+    <slot />
+    <footer class="site">
+      <p>Fan site não oficial, sem afiliação com os desenvolvedores ou publicadoras dos jogos. Nomes de jogos e itens pertencem aos seus donos.</p>
+      <p>Achou um erro? <a href={`${REPO_URL}/issues/new`} target="_blank" rel="noopener">Abra uma issue no GitHub</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>
+
+<style is:global>
+:root{
+  --bg:#0e0d0b; --panel:#17150f; --panel2:#1e1b14; --line:#2e2a20;
+  --text:#d9d2c0; --muted:#8a8270; --ember:#e08a3c; --ember-dim:#7a4a22; --done:#6f8f5a; --warn:#c9623a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:18px}
+body{background:radial-gradient(ellipse at top,#1d150c 0%,var(--bg) 60%) fixed}
+a{color:var(--ember)}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 60px}
+nav.top a{font-family:Cinzel,serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+nav.top a:hover{color:var(--ember)}
+h1{font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;margin:18px 0 0;font-size:clamp(26px,5vw,40px);color:#efe6cf}
+.lede{margin:6px 0 0;color:var(--muted)}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:6px 12px;font-family:Cinzel,serif;font-size:13px;cursor:pointer}
+.btn:hover{border-color:var(--ember);color:var(--ember)}
+.bar{flex:1;height:8px;background:var(--line);overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--ember-dim),var(--ember));width:0;transition:width .3s}
+footer.site{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer.site p{margin:4px 0}
+</style>

@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import { games, totalItems } from "../lib/games";
+import { SITE_NAME } from "../lib/site";
+---
+<Base title={`${SITE_NAME} — checklists de troféus e conquistas`}
+      description="Checklists para platinar seus jogos: marque anéis, magias, gestos, colecionáveis e finais por ciclo (NG, NG+, NG++). Salva no navegador.">
+  <h1>{SITE_NAME}</h1>
+  <p class="lede">Checklists pra platinar sem perder nada. O progresso fica salvo no seu navegador.</p>
+
+  <ul class="games">
+    {games.map(g => (
+      <li>
+        <a href={`/${g.slug}/`} data-game={g.id} data-total={totalItems(g)}>
+          <span class="name">{g.name}</span>
+          <span class="meta">{g.achievements.length} conquistas · {totalItems(g)} itens{!g.verified && " · beta"}</span>
+          <span class="bar"><i></i></span>
+          <span class="pct">0%</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>
+
+<script>
+  import { loadState } from "../scripts/storage";
+  document.querySelectorAll<HTMLAnchorElement>("a[data-game]").forEach(a => {
+    const done = Object.keys(loadState(a.dataset.game!).done).length;
+    const pct = Math.round(done / Number(a.dataset.total) * 100);
+    a.querySelector<HTMLElement>(".bar > i")!.style.width = pct + "%";
+    a.querySelector(".pct")!.textContent = pct + "%";
+  });
+</script>
+
+<style>
+.games{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.games a{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--text)}
+.games a:hover{border-color:var(--ember-dim)}
+.name{font-family:Cinzel,serif;font-size:19px;color:#efe6cf;grid-column:1/-1}
+.meta{color:var(--muted);font-size:15px;grid-column:1/-1}
+.pct{font-family:Cinzel,serif;font-size:13px;color:var(--muted)}
+</style>

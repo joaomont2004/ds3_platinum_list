@@ -140,6 +140,12 @@ RPM de site de games com público BR: ~US$ 1 a 4 a cada 1.000 visualizações.
 
 ---
 
-## 7. Próximo passo
+## 7. Status
 
-Fase 0: conferir as listas do DS3 com duas fontes e migrar a estrutura.
+**Fase 0 (em andamento)**
+- [x] Listas do DS3 conferidas com duas fontes (wiki Fextralife + Dark Souls 3 Cheat Sheet): 287 itens em 10 conquistas
+- [x] Migração para Astro, com arquivo de dados por jogo e IDs estáveis
+- [x] Progresso da versão antiga convertido automaticamente
+- [x] Validação dos dados no build + CI no GitHub
+- [ ] Criar conta no Cloudflare Pages e conectar o repositório
+- [ ] Escolher e comprar o domínio

@@ -1,0 +1,1429 @@
+{
+  "id": "ds3",
+  "slug": "dark-souls-3",
+  "name": "Dark Souls III",
+  "short": "DS3",
+  "verified": true,
+  "verifiedAt": "2026-12-13",
+  "cycles": [
+    "NG",
+    "NG+",
+    "NG++"
+  ],
+  "wikiBase": "https://darksouls3.wiki.fextralife.com/",
+  "sources": [
+    "https://darksouls3.wiki.fextralife.com/Trophy+and+Achievement+Guide",
+    "https://darksouls3.wiki.fextralife.com/Rings",
+    "https://darksouls3.wiki.fextralife.com/Sorceries",
+    "https://darksouls3.wiki.fextralife.com/Pyromancies",
+    "https://darksouls3.wiki.fextralife.com/Miracles",
+    "https://darksouls3.wiki.fextralife.com/Gestures",
+    "https://darksouls3.wiki.fextralife.com/Infusion",
+    "https://github.com/ZKjellberg/dark-souls-3-cheat-sheet"
+  ],
+  "notes": "Itens de DLC (Ashes of Ariandel e The Ringed City) não contam para nenhuma conquista.",
+  "achievements": [
+    {
+      "id": "rings",
+      "name": "Master of Rings",
+      "desc": "Todos os anéis do jogo base, incluindo +1, +2 e o Life Ring+3",
+      "expected": 107,
+      "note": "Versões +1 aparecem a partir do NG+, +2 a partir do NG++ (exceto o Life Ring+2, que já está no NG+). Anéis perdidos continuam no mesmo lugar nos ciclos seguintes. Não venda nenhum anel. Se a conquista não disparar com tudo pego, solte e pegue de volta o Life Ring, o Young Dragon Ring ou o Great Swamp Ring.",
+      "items": [
+        {
+          "id": "life-ring",
+          "name": "Life Ring",
+          "cycle": 0
+        },
+        {
+          "id": "sun-princess-ring",
+          "name": "Sun Princess Ring",
+          "cycle": 0
+        },
+        {
+          "id": "estus-ring",
+          "name": "Estus Ring",
+          "cycle": 0
+        },
+        {
+          "id": "ashen-estus-ring",
+          "name": "Ashen Estus Ring",
+          "cycle": 0
+        },
+        {
+          "id": "chloranthy-ring",
+          "name": "Chloranthy Ring",
+          "cycle": 0
+        },
+        {
+          "id": "havels-ring",
+          "name": "Havel's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "ring-of-favor",
+          "name": "Ring of Favor",
+          "cycle": 0
+        },
+        {
+          "id": "prisoners-chain",
+          "name": "Prisoner's Chain",
+          "cycle": 0
+        },
+        {
+          "id": "ring-of-steel-protection",
+          "name": "Ring of Steel Protection",
+          "cycle": 0
+        },
+        {
+          "id": "magic-stoneplate-ring",
+          "name": "Magic Stoneplate Ring",
+          "cycle": 0
+        },
+        {
+          "id": "flame-stoneplate-ring",
+          "name": "Flame Stoneplate Ring",
+          "cycle": 0
+        },
+        {
+          "id": "thunder-stoneplate-ring",
+          "name": "Thunder Stoneplate Ring",
+          "cycle": 0
+        },
+        {
+          "id": "dark-stoneplate-ring",
+          "name": "Dark Stoneplate Ring",
+          "cycle": 0
+        },
+        {
+          "id": "speckled-stoneplate-ring",
+          "name": "Speckled Stoneplate Ring",
+          "cycle": 0
+        },
+        {
+          "id": "bloodbite-ring",
+          "name": "Bloodbite Ring",
+          "cycle": 0
+        },
+        {
+          "id": "poisonbite-ring",
+          "name": "Poisonbite Ring",
+          "cycle": 0
+        },
+        {
+          "id": "cursebite-ring",
+          "name": "Cursebite Ring",
+          "cycle": 0
+        },
+        {
+          "id": "fleshbite-ring",
+          "name": "Fleshbite Ring",
+          "cycle": 0
+        },
+        {
+          "id": "knights-ring",
+          "name": "Knight's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "hunters-ring",
+          "name": "Hunter's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "scholar-ring",
+          "name": "Scholar Ring",
+          "cycle": 0
+        },
+        {
+          "id": "priestess-ring",
+          "name": "Priestess Ring",
+          "cycle": 0
+        },
+        {
+          "id": "covetous-gold-serpent-ring",
+          "name": "Covetous Gold Serpent Ring",
+          "cycle": 0
+        },
+        {
+          "id": "covetous-silver-serpent-ring",
+          "name": "Covetous Silver Serpent Ring",
+          "cycle": 0
+        },
+        {
+          "id": "saints-ring",
+          "name": "Saint's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "deep-ring",
+          "name": "Deep Ring",
+          "cycle": 0
+        },
+        {
+          "id": "darkmoon-ring",
+          "name": "Darkmoon Ring",
+          "cycle": 0,
+          "note": "Covenant: Blade of the Darkmoon (rank 1)"
+        },
+        {
+          "id": "young-dragon-ring",
+          "name": "Young Dragon Ring",
+          "cycle": 0
+        },
+        {
+          "id": "bellowing-dragoncrest-ring",
+          "name": "Bellowing Dragoncrest Ring",
+          "cycle": 0
+        },
+        {
+          "id": "great-swamp-ring",
+          "name": "Great Swamp Ring",
+          "cycle": 0
+        },
+        {
+          "id": "witchs-ring",
+          "name": "Witch's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "mornes-ring",
+          "name": "Morne's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "ring-of-the-suns-first-born",
+          "name": "Ring of the Sun's First Born",
+          "cycle": 0
+        },
+        {
+          "id": "lingering-dragoncrest-ring",
+          "name": "Lingering Dragoncrest Ring",
+          "cycle": 0
+        },
+        {
+          "id": "sage-ring",
+          "name": "Sage Ring",
+          "cycle": 0
+        },
+        {
+          "id": "dusk-crown-ring",
+          "name": "Dusk Crown Ring",
+          "cycle": 0
+        },
+        {
+          "id": "leo-ring",
+          "name": "Leo Ring",
+          "cycle": 0
+        },
+        {
+          "id": "wolf-ring",
+          "name": "Wolf Ring",
+          "cycle": 0,
+          "note": "Covenant: Watchdogs of Farron (rank 2)"
+        },
+        {
+          "id": "hawk-ring",
+          "name": "Hawk Ring",
+          "cycle": 0
+        },
+        {
+          "id": "hornet-ring",
+          "name": "Hornet Ring",
+          "cycle": 0
+        },
+        {
+          "id": "knight-slayers-ring",
+          "name": "Knight Slayer's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "ring-of-the-evil-eye",
+          "name": "Ring of the Evil Eye",
+          "cycle": 0
+        },
+        {
+          "id": "farron-ring",
+          "name": "Farron Ring",
+          "cycle": 0
+        },
+        {
+          "id": "dragonscale-ring",
+          "name": "Dragonscale Ring",
+          "cycle": 0
+        },
+        {
+          "id": "horsehoof-ring",
+          "name": "Horsehoof Ring",
+          "cycle": 0
+        },
+        {
+          "id": "wood-grain-ring",
+          "name": "Wood Grain Ring",
+          "cycle": 0
+        },
+        {
+          "id": "flynns-ring",
+          "name": "Flynn's Ring",
+          "cycle": 0
+        },
+        {
+          "id": "magic-clutch-ring",
+          "name": "Magic Clutch Ring",
+          "cycle": 0
+        },
+        {
+          "id": "lightning-clutch-ring",
+          "name": "Lightning Clutch Ring",
+          "cycle": 0
+        },
+        {
+          "id": "fire-clutch-ring",
+          "name": "Fire Clutch Ring",
+          "cycle": 0
+        },
+        {
+          "id": "dark-clutch-ring",
+          "name": "Dark Clutch Ring",
+          "cycle": 0
+        },
+        {
+          "id": "red-tearstone-ring",
+          "name": "Red Tearstone Ring",
+          "cycle": 0
+        },
+        {
+          "id": "blue-tearstone-ring",
+          "name": "Blue Tearstone Ring",
+          "cycle": 0
+        },
+        {
+          "id": "lloyds-sword-ring",
+          "name": "Lloyd's Sword Ring",
+          "cycle": 0
+        },
+        {
+          "id": "lloyds-shield-ring",
+          "name": "Lloyd's Shield Ring",
+          "cycle": 0
+        },
+        {
+          "id": "carthus-milkring",
+          "name": "Carthus Milkring",
+          "cycle": 0
+        },
+        {
+          "id": "carthus-bloodring",
+          "name": "Carthus Bloodring",
+          "cycle": 0
+        },
+        {
+          "id": "pontiffs-right-eye",
+          "name": "Pontiff's Right Eye",
+          "cycle": 0
+        },
+        {
+          "id": "pontiffs-left-eye",
+          "name": "Pontiff's Left Eye",
+          "cycle": 0
+        },
+        {
+          "id": "aldrichs-ruby",
+          "name": "Aldrich's Ruby",
+          "cycle": 0
+        },
+        {
+          "id": "aldrichs-sapphire",
+          "name": "Aldrich's Sapphire",
+          "cycle": 0
+        },
+        {
+          "id": "silvercat-ring",
+          "name": "Silvercat Ring",
+          "cycle": 0
+        },
+        {
+          "id": "slumbering-dragoncrest-ring",
+          "name": "Slumbering Dragoncrest Ring",
+          "cycle": 0
+        },
+        {
+          "id": "obscuring-ring",
+          "name": "Obscuring Ring",
+          "cycle": 0
+        },
+        {
+          "id": "untrue-dark-ring",
+          "name": "Untrue Dark Ring",
+          "cycle": 0
+        },
+        {
+          "id": "untrue-white-ring",
+          "name": "Untrue White Ring",
+          "cycle": 0
+        },
+        {
+          "id": "reversal-ring",
+          "name": "Reversal Ring",
+          "cycle": 0
+        },
+        {
+          "id": "skull-ring",
+          "name": "Skull Ring",
+          "cycle": 0
+        },
+        {
+          "id": "calamity-ring",
+          "name": "Calamity Ring",
+          "cycle": 0
+        },
+        {
+          "id": "ring-of-sacrifice",
+          "name": "Ring of Sacrifice",
+          "cycle": 0
+        },
+        {
+          "id": "life-ring-plus1",
+          "name": "Life Ring+1",
+          "cycle": 1,
+          "wiki": "Life Ring"
+        },
+        {
+          "id": "chloranthy-ring-plus1",
+          "name": "Chloranthy Ring+1",
+          "cycle": 1,
+          "wiki": "Chloranthy Ring"
+        },
+        {
+          "id": "havels-ring-plus1",
+          "name": "Havel's Ring+1",
+          "cycle": 1,
+          "wiki": "Havel's Ring"
+        },
+        {
+          "id": "ring-of-favor-plus1",
+          "name": "Ring of Favor+1",
+          "cycle": 1,
+          "wiki": "Ring of Favor"
+        },
+        {
+          "id": "ring-of-steel-protection-plus1",
+          "name": "Ring of Steel Protection+1",
+          "cycle": 1,
+          "wiki": "Ring of Steel Protection"
+        },
+        {
+          "id": "magic-stoneplate-ring-plus1",
+          "name": "Magic Stoneplate Ring+1",
+          "cycle": 1,
+          "wiki": "Magic Stoneplate Ring"
+        },
+        {
+          "id": "flame-stoneplate-ring-plus1",
+          "name": "Flame Stoneplate Ring+1",
+          "cycle": 1,
+          "wiki": "Flame Stoneplate Ring"
+        },
+        {
+          "id": "thunder-stoneplate-ring-plus1",
+          "name": "Thunder Stoneplate Ring+1",
+          "cycle": 1,
+          "wiki": "Thunder Stoneplate Ring"
+        },
+        {
+          "id": "dark-stoneplate-ring-plus1",
+          "name": "Dark Stoneplate Ring+1",
+          "cycle": 1,
+          "wiki": "Dark Stoneplate Ring"
+        },
+        {
+          "id": "speckled-stoneplate-ring-plus1",
+          "name": "Speckled Stoneplate Ring+1",
+          "cycle": 1,
+          "wiki": "Speckled Stoneplate Ring"
+        },
+        {
+          "id": "bloodbite-ring-plus1",
+          "name": "Bloodbite Ring+1",
+          "cycle": 1,
+          "wiki": "Bloodbite Ring"
+        },
+        {
+          "id": "poisonbite-ring-plus1",
+          "name": "Poisonbite Ring+1",
+          "cycle": 1,
+          "wiki": "Poisonbite Ring"
+        },
+        {
+          "id": "fleshbite-ring-plus1",
+          "name": "Fleshbite Ring+1",
+          "cycle": 1,
+          "wiki": "Fleshbite Ring"
+        },
+        {
+          "id": "covetous-gold-serpent-ring-plus1",
+          "name": "Covetous Gold Serpent Ring+1",
+          "cycle": 1,
+          "wiki": "Covetous Gold Serpent Ring"
+        },
+        {
+          "id": "covetous-silver-serpent-ring-plus1",
+          "name": "Covetous Silver Serpent Ring+1",
+          "cycle": 1,
+          "wiki": "Covetous Silver Serpent Ring"
+        },
+        {
+          "id": "lingering-dragoncrest-ring-plus1",
+          "name": "Lingering Dragoncrest Ring+1",
+          "cycle": 1,
+          "wiki": "Lingering Dragoncrest Ring"
+        },
+        {
+          "id": "sage-ring-plus1",
+          "name": "Sage Ring+1",
+          "cycle": 1,
+          "wiki": "Sage Ring"
+        },
+        {
+          "id": "wolf-ring-plus1",
+          "name": "Wolf Ring+1",
+          "cycle": 1,
+          "wiki": "Wolf Ring"
+        },
+        {
+          "id": "ring-of-the-evil-eye-plus1",
+          "name": "Ring of the Evil Eye+1",
+          "cycle": 1,
+          "wiki": "Ring of the Evil Eye"
+        },
+        {
+          "id": "wood-grain-ring-plus1",
+          "name": "Wood Grain Ring+1",
+          "cycle": 1,
+          "wiki": "Wood Grain Ring"
+        },
+        {
+          "id": "life-ring-plus2",
+          "name": "Life Ring+2",
+          "cycle": 1,
+          "wiki": "Life Ring",
+          "note": "Já aparece no NG+"
+        },
+        {
+          "id": "chloranthy-ring-plus2",
+          "name": "Chloranthy Ring+2",
+          "cycle": 2,
+          "wiki": "Chloranthy Ring"
+        },
+        {
+          "id": "havels-ring-plus2",
+          "name": "Havel's Ring+2",
+          "cycle": 2,
+          "wiki": "Havel's Ring"
+        },
+        {
+          "id": "ring-of-favor-plus2",
+          "name": "Ring of Favor+2",
+          "cycle": 2,
+          "wiki": "Ring of Favor"
+        },
+        {
+          "id": "ring-of-steel-protection-plus2",
+          "name": "Ring of Steel Protection+2",
+          "cycle": 2,
+          "wiki": "Ring of Steel Protection"
+        },
+        {
+          "id": "magic-stoneplate-ring-plus2",
+          "name": "Magic Stoneplate Ring+2",
+          "cycle": 2,
+          "wiki": "Magic Stoneplate Ring"
+        },
+        {
+          "id": "flame-stoneplate-ring-plus2",
+          "name": "Flame Stoneplate Ring+2",
+          "cycle": 2,
+          "wiki": "Flame Stoneplate Ring"
+        },
+        {
+          "id": "thunder-stoneplate-ring-plus2",
+          "name": "Thunder Stoneplate Ring+2",
+          "cycle": 2,
+          "wiki": "Thunder Stoneplate Ring"
+        },
+        {
+          "id": "dark-stoneplate-ring-plus2",
+          "name": "Dark Stoneplate Ring+2",
+          "cycle": 2,
+          "wiki": "Dark Stoneplate Ring"
+        },
+        {
+          "id": "covetous-gold-serpent-ring-plus2",
+          "name": "Covetous Gold Serpent Ring+2",
+          "cycle": 2,
+          "wiki": "Covetous Gold Serpent Ring"
+        },
+        {
+          "id": "covetous-silver-serpent-ring-plus2",
+          "name": "Covetous Silver Serpent Ring+2",
+          "cycle": 2,
+          "wiki": "Covetous Silver Serpent Ring"
+        },
+        {
+          "id": "lingering-dragoncrest-ring-plus2",
+          "name": "Lingering Dragoncrest Ring+2",
+          "cycle": 2,
+          "wiki": "Lingering Dragoncrest Ring"
+        },
+        {
+          "id": "sage-ring-plus2",
+          "name": "Sage Ring+2",
+          "cycle": 2,
+          "wiki": "Sage Ring"
+        },
+        {
+          "id": "wolf-ring-plus2",
+          "name": "Wolf Ring+2",
+          "cycle": 2,
+          "wiki": "Wolf Ring"
+        },
+        {
+          "id": "ring-of-the-evil-eye-plus2",
+          "name": "Ring of the Evil Eye+2",
+          "cycle": 2,
+          "wiki": "Ring of the Evil Eye"
+        },
+        {
+          "id": "wood-grain-ring-plus2",
+          "name": "Wood Grain Ring+2",
+          "cycle": 2,
+          "wiki": "Wood Grain Ring"
+        },
+        {
+          "id": "life-ring-plus3",
+          "name": "Life Ring+3",
+          "cycle": 2,
+          "wiki": "Life Ring"
+        }
+      ]
+    },
+    {
+      "id": "sorceries",
+      "name": "Master of Sorceries",
+      "desc": "Todas as feitiçarias do jogo base",
+      "expected": 34,
+      "note": "Várias exigem entregar pergaminhos (scrolls) ao Orbeck. Se o Orbeck morrer ou sumir, dá pra conseguir com o Yoel/Yuria só parte delas.",
+      "items": [
+        {
+          "id": "soul-arrow",
+          "name": "Soul Arrow"
+        },
+        {
+          "id": "great-soul-arrow",
+          "name": "Great Soul Arrow"
+        },
+        {
+          "id": "heavy-soul-arrow",
+          "name": "Heavy Soul Arrow"
+        },
+        {
+          "id": "great-heavy-soul-arrow",
+          "name": "Great Heavy Soul Arrow"
+        },
+        {
+          "id": "farron-dart",
+          "name": "Farron Dart"
+        },
+        {
+          "id": "great-farron-dart",
+          "name": "Great Farron Dart"
+        },
+        {
+          "id": "farron-hail",
+          "name": "Farron Hail"
+        },
+        {
+          "id": "homing-soulmass",
+          "name": "Homing Soulmass"
+        },
+        {
+          "id": "homing-crystal-soulmass",
+          "name": "Homing Crystal Soulmass"
+        },
+        {
+          "id": "crystal-hail",
+          "name": "Crystal Hail"
+        },
+        {
+          "id": "soul-spear",
+          "name": "Soul Spear"
+        },
+        {
+          "id": "crystal-soul-spear",
+          "name": "Crystal Soul Spear"
+        },
+        {
+          "id": "white-dragon-breath",
+          "name": "White Dragon Breath"
+        },
+        {
+          "id": "soul-stream",
+          "name": "Soul Stream"
+        },
+        {
+          "id": "soul-greatsword",
+          "name": "Soul Greatsword"
+        },
+        {
+          "id": "farron-flashsword",
+          "name": "Farron Flashsword"
+        },
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon"
+        },
+        {
+          "id": "great-magic-weapon",
+          "name": "Great Magic Weapon"
+        },
+        {
+          "id": "crystal-magic-weapon",
+          "name": "Crystal Magic Weapon"
+        },
+        {
+          "id": "magic-shield",
+          "name": "Magic Shield"
+        },
+        {
+          "id": "great-magic-shield",
+          "name": "Great Magic Shield"
+        },
+        {
+          "id": "spook",
+          "name": "Spook"
+        },
+        {
+          "id": "aural-decoy",
+          "name": "Aural Decoy"
+        },
+        {
+          "id": "pestilent-mist",
+          "name": "Pestilent Mist"
+        },
+        {
+          "id": "cast-light",
+          "name": "Cast Light"
+        },
+        {
+          "id": "repair",
+          "name": "Repair"
+        },
+        {
+          "id": "hidden-weapon",
+          "name": "Hidden Weapon"
+        },
+        {
+          "id": "hidden-body",
+          "name": "Hidden Body"
+        },
+        {
+          "id": "chameleon",
+          "name": "Chameleon"
+        },
+        {
+          "id": "twisted-wall-of-light",
+          "name": "Twisted Wall of Light"
+        },
+        {
+          "id": "deep-soul",
+          "name": "Deep Soul"
+        },
+        {
+          "id": "great-deep-soul",
+          "name": "Great Deep Soul"
+        },
+        {
+          "id": "affinity",
+          "name": "Affinity"
+        },
+        {
+          "id": "dark-edge",
+          "name": "Dark Edge"
+        }
+      ]
+    },
+    {
+      "id": "pyromancies",
+      "name": "Master of Pyromancies",
+      "desc": "Todas as piromancias do jogo base",
+      "expected": 27,
+      "note": "Muitas são vendidas pelo Cornyx ou pela Karla mediante tomos. A Karla só vende se for libertada na Irithyll Dungeon.",
+      "items": [
+        {
+          "id": "fireball",
+          "name": "Fireball"
+        },
+        {
+          "id": "fire-orb",
+          "name": "Fire Orb"
+        },
+        {
+          "id": "bursting-fireball",
+          "name": "Bursting Fireball"
+        },
+        {
+          "id": "great-chaos-fire-orb",
+          "name": "Great Chaos Fire Orb"
+        },
+        {
+          "id": "chaos-bed-vestiges",
+          "name": "Chaos Bed Vestiges"
+        },
+        {
+          "id": "fire-surge",
+          "name": "Fire Surge"
+        },
+        {
+          "id": "fire-whip",
+          "name": "Fire Whip"
+        },
+        {
+          "id": "firestorm",
+          "name": "Firestorm"
+        },
+        {
+          "id": "chaos-storm",
+          "name": "Chaos Storm"
+        },
+        {
+          "id": "great-combustion",
+          "name": "Great Combustion"
+        },
+        {
+          "id": "sacred-flame",
+          "name": "Sacred Flame"
+        },
+        {
+          "id": "profaned-flame",
+          "name": "Profaned Flame"
+        },
+        {
+          "id": "poison-mist",
+          "name": "Poison Mist"
+        },
+        {
+          "id": "toxic-mist",
+          "name": "Toxic Mist"
+        },
+        {
+          "id": "acid-surge",
+          "name": "Acid Surge"
+        },
+        {
+          "id": "flash-sweat",
+          "name": "Flash Sweat"
+        },
+        {
+          "id": "profuse-sweat",
+          "name": "Profuse Sweat"
+        },
+        {
+          "id": "iron-flesh",
+          "name": "Iron Flesh"
+        },
+        {
+          "id": "power-within",
+          "name": "Power Within"
+        },
+        {
+          "id": "carthus-beacon",
+          "name": "Carthus Beacon"
+        },
+        {
+          "id": "carthus-flame-arc",
+          "name": "Carthus Flame Arc"
+        },
+        {
+          "id": "warmth",
+          "name": "Warmth",
+          "note": "Covenant: Mound-makers (rank 2)"
+        },
+        {
+          "id": "rapport",
+          "name": "Rapport"
+        },
+        {
+          "id": "boulder-heave",
+          "name": "Boulder Heave"
+        },
+        {
+          "id": "black-flame",
+          "name": "Black Flame"
+        },
+        {
+          "id": "black-fire-orb",
+          "name": "Black Fire Orb"
+        },
+        {
+          "id": "black-serpent",
+          "name": "Black Serpent"
+        }
+      ]
+    },
+    {
+      "id": "miracles",
+      "name": "Master of Miracles",
+      "desc": "Todos os milagres do jogo base",
+      "expected": 35,
+      "note": "Vários são vendidos pela Irina (via tomos). Os tomos de Londor e do Deep também podem ir para a Karla.",
+      "items": [
+        {
+          "id": "heal-aid",
+          "name": "Heal Aid"
+        },
+        {
+          "id": "heal",
+          "name": "Heal"
+        },
+        {
+          "id": "med-heal",
+          "name": "Med Heal"
+        },
+        {
+          "id": "great-heal",
+          "name": "Great Heal"
+        },
+        {
+          "id": "soothing-sunlight",
+          "name": "Soothing Sunlight"
+        },
+        {
+          "id": "replenishment",
+          "name": "Replenishment"
+        },
+        {
+          "id": "bountiful-light",
+          "name": "Bountiful Light"
+        },
+        {
+          "id": "bountiful-sunlight",
+          "name": "Bountiful Sunlight"
+        },
+        {
+          "id": "caressing-tears",
+          "name": "Caressing Tears"
+        },
+        {
+          "id": "tears-of-denial",
+          "name": "Tears of Denial"
+        },
+        {
+          "id": "homeward",
+          "name": "Homeward"
+        },
+        {
+          "id": "seek-guidance",
+          "name": "Seek Guidance"
+        },
+        {
+          "id": "sacred-oath",
+          "name": "Sacred Oath",
+          "note": "Covenant: Warrior of Sunlight (rank 1)"
+        },
+        {
+          "id": "force",
+          "name": "Force"
+        },
+        {
+          "id": "emit-force",
+          "name": "Emit Force"
+        },
+        {
+          "id": "wrath-of-the-gods",
+          "name": "Wrath of the Gods"
+        },
+        {
+          "id": "lightning-spear",
+          "name": "Lightning Spear"
+        },
+        {
+          "id": "great-lightning-spear",
+          "name": "Great Lightning Spear",
+          "note": "Covenant: Warrior of Sunlight (rank 2)"
+        },
+        {
+          "id": "sunlight-spear",
+          "name": "Sunlight Spear"
+        },
+        {
+          "id": "lightning-stake",
+          "name": "Lightning Stake"
+        },
+        {
+          "id": "lightning-storm",
+          "name": "Lightning Storm"
+        },
+        {
+          "id": "divine-pillars-of-light",
+          "name": "Divine Pillars of Light"
+        },
+        {
+          "id": "blessed-weapon",
+          "name": "Blessed Weapon"
+        },
+        {
+          "id": "lightning-blade",
+          "name": "Lightning Blade"
+        },
+        {
+          "id": "darkmoon-blade",
+          "name": "Darkmoon Blade",
+          "note": "Covenant: Blade of the Darkmoon (rank 2)"
+        },
+        {
+          "id": "magic-barrier",
+          "name": "Magic Barrier"
+        },
+        {
+          "id": "great-magic-barrier",
+          "name": "Great Magic Barrier"
+        },
+        {
+          "id": "dark-blade",
+          "name": "Dark Blade"
+        },
+        {
+          "id": "vow-of-silence",
+          "name": "Vow of Silence"
+        },
+        {
+          "id": "dead-again",
+          "name": "Dead Again"
+        },
+        {
+          "id": "atonement",
+          "name": "Atonement"
+        },
+        {
+          "id": "deep-protection",
+          "name": "Deep Protection"
+        },
+        {
+          "id": "gnaw",
+          "name": "Gnaw"
+        },
+        {
+          "id": "dorhys-gnawing",
+          "name": "Dorhys' Gnawing"
+        },
+        {
+          "id": "lifehunt-scythe",
+          "name": "Lifehunt Scythe"
+        }
+      ]
+    },
+    {
+      "id": "infusion",
+      "name": "Master of Infusion",
+      "desc": "Fazer todas as infusões com o Andre",
+      "expected": 15,
+      "note": "Basta infundir uma vez com cada gema. Várias exigem entregar o carvão certo ao Andre: Farron Coal, Sage's Coal, Profaned Coal e Giant's Coal.",
+      "items": [
+        {
+          "id": "refined-gem",
+          "name": "Refined Gem"
+        },
+        {
+          "id": "raw-gem",
+          "name": "Raw Gem"
+        },
+        {
+          "id": "fire-gem",
+          "name": "Fire Gem"
+        },
+        {
+          "id": "heavy-gem",
+          "name": "Heavy Gem"
+        },
+        {
+          "id": "sharp-gem",
+          "name": "Sharp Gem"
+        },
+        {
+          "id": "poison-gem",
+          "name": "Poison Gem"
+        },
+        {
+          "id": "crystal-gem",
+          "name": "Crystal Gem"
+        },
+        {
+          "id": "blessed-gem",
+          "name": "Blessed Gem"
+        },
+        {
+          "id": "deep-gem",
+          "name": "Deep Gem"
+        },
+        {
+          "id": "dark-gem",
+          "name": "Dark Gem"
+        },
+        {
+          "id": "blood-gem",
+          "name": "Blood Gem"
+        },
+        {
+          "id": "hollow-gem",
+          "name": "Hollow Gem"
+        },
+        {
+          "id": "lightning-gem",
+          "name": "Lightning Gem"
+        },
+        {
+          "id": "simple-gem",
+          "name": "Simple Gem"
+        },
+        {
+          "id": "chaos-gem",
+          "name": "Chaos Gem"
+        }
+      ]
+    },
+    {
+      "id": "gestures",
+      "name": "Master of Expression",
+      "desc": "Todos os gestos",
+      "expected": 33,
+      "note": "Sete gestos já vêm desbloqueados. Vários dependem de NPCs: cuidado para não matá-los antes da hora.",
+      "items": [
+        {
+          "id": "point-forward",
+          "name": "Point Forward",
+          "note": "Automático"
+        },
+        {
+          "id": "point-up",
+          "name": "Point Up",
+          "note": "Automático"
+        },
+        {
+          "id": "point-down",
+          "name": "Point Down",
+          "note": "Automático"
+        },
+        {
+          "id": "wave",
+          "name": "Wave",
+          "note": "Automático"
+        },
+        {
+          "id": "jump-for-joy",
+          "name": "Jump for Joy",
+          "note": "Automático"
+        },
+        {
+          "id": "joy",
+          "name": "Joy",
+          "note": "Automático"
+        },
+        {
+          "id": "bow",
+          "name": "Bow",
+          "note": "Automático"
+        },
+        {
+          "id": "beckon",
+          "name": "Beckon"
+        },
+        {
+          "id": "call-over",
+          "name": "Call Over"
+        },
+        {
+          "id": "welcome",
+          "name": "Welcome"
+        },
+        {
+          "id": "applause",
+          "name": "Applause"
+        },
+        {
+          "id": "quiet-resolve",
+          "name": "Quiet Resolve"
+        },
+        {
+          "id": "rejoice",
+          "name": "Rejoice"
+        },
+        {
+          "id": "hurrah",
+          "name": "Hurrah!"
+        },
+        {
+          "id": "praise-the-sun",
+          "name": "Praise the Sun"
+        },
+        {
+          "id": "my-thanks",
+          "name": "My Thanks!"
+        },
+        {
+          "id": "proper-bow",
+          "name": "Proper Bow",
+          "missable": true
+        },
+        {
+          "id": "dignified-bow",
+          "name": "Dignified Bow"
+        },
+        {
+          "id": "duel-bow",
+          "name": "Duel Bow",
+          "missable": true
+        },
+        {
+          "id": "legion-etiquette",
+          "name": "Legion Etiquette"
+        },
+        {
+          "id": "darkmoon-loyalty",
+          "name": "Darkmoon Loyalty"
+        },
+        {
+          "id": "by-my-sword",
+          "name": "By My Sword",
+          "missable": true
+        },
+        {
+          "id": "prayer",
+          "name": "Prayer"
+        },
+        {
+          "id": "silent-ally",
+          "name": "Silent Ally"
+        },
+        {
+          "id": "rest",
+          "name": "Rest"
+        },
+        {
+          "id": "collapse",
+          "name": "Collapse"
+        },
+        {
+          "id": "patches-squat",
+          "name": "Patches Squat"
+        },
+        {
+          "id": "prostration",
+          "name": "Prostration",
+          "missable": true
+        },
+        {
+          "id": "toast",
+          "name": "Toast"
+        },
+        {
+          "id": "sleep",
+          "name": "Sleep"
+        },
+        {
+          "id": "curl-up",
+          "name": "Curl Up"
+        },
+        {
+          "id": "stretch-out",
+          "name": "Stretch Out"
+        },
+        {
+          "id": "path-of-the-dragon",
+          "name": "Path of the Dragon"
+        }
+      ]
+    },
+    {
+      "id": "endings",
+      "name": "Finais",
+      "desc": "As três conquistas de final",
+      "expected": 3,
+      "note": "A ordem por ciclo é só uma sugestão. O Usurpation of Fire exige completar a quest da Yuria/Anri.",
+      "items": [
+        {
+          "id": "to-link-the-first-flame",
+          "name": "To Link the First Flame",
+          "cycle": 0
+        },
+        {
+          "id": "the-end-of-fire",
+          "name": "The End of Fire",
+          "cycle": 1
+        },
+        {
+          "id": "the-usurpation-of-fire",
+          "name": "The Usurpation of Fire",
+          "cycle": 2
+        }
+      ],
+      "wikiLinks": false
+    },
+    {
+      "id": "bosses",
+      "name": "Chefes",
+      "desc": "Conquistas de derrotar chefes",
+      "expected": 18,
+      "items": [
+        {
+          "id": "iudex-gundyr",
+          "name": "Iudex Gundyr"
+        },
+        {
+          "id": "vordt-of-the-boreal-valley",
+          "name": "Vordt of the Boreal Valley"
+        },
+        {
+          "id": "curse-rotted-greatwood",
+          "name": "Curse-rotted Greatwood"
+        },
+        {
+          "id": "crystal-sage",
+          "name": "Crystal Sage"
+        },
+        {
+          "id": "abyss-watchers",
+          "name": "Abyss Watchers"
+        },
+        {
+          "id": "deacons-of-the-deep",
+          "name": "Deacons of the Deep"
+        },
+        {
+          "id": "high-lord-wolnir",
+          "name": "High Lord Wolnir"
+        },
+        {
+          "id": "old-demon-king",
+          "name": "Old Demon King"
+        },
+        {
+          "id": "pontiff-sulyvahn",
+          "name": "Pontiff Sulyvahn"
+        },
+        {
+          "id": "yhorm-the-giant",
+          "name": "Yhorm the Giant"
+        },
+        {
+          "id": "aldrich-devourer-of-gods",
+          "name": "Aldrich, Devourer of Gods"
+        },
+        {
+          "id": "dancer-of-the-boreal-valley",
+          "name": "Dancer of the Boreal Valley"
+        },
+        {
+          "id": "dragonslayer-armour",
+          "name": "Dragonslayer Armour"
+        },
+        {
+          "id": "oceiros-the-consumed-king",
+          "name": "Oceiros, the Consumed King"
+        },
+        {
+          "id": "champion-gundyr",
+          "name": "Champion Gundyr"
+        },
+        {
+          "id": "lothric-younger-prince",
+          "name": "Lothric, Younger Prince"
+        },
+        {
+          "id": "ancient-wyvern",
+          "name": "Ancient Wyvern"
+        },
+        {
+          "id": "nameless-king",
+          "name": "Nameless King"
+        }
+      ]
+    },
+    {
+      "id": "covenants",
+      "name": "Covenants",
+      "desc": "Descobrir cada covenant",
+      "expected": 8,
+      "items": [
+        {
+          "id": "warrior-of-sunlight",
+          "name": "Warrior of Sunlight"
+        },
+        {
+          "id": "way-of-blue",
+          "name": "Way of Blue"
+        },
+        {
+          "id": "blue-sentinels",
+          "name": "Blue Sentinels"
+        },
+        {
+          "id": "blade-of-the-darkmoon",
+          "name": "Blade of the Darkmoon"
+        },
+        {
+          "id": "rosarias-fingers",
+          "name": "Rosaria's Fingers"
+        },
+        {
+          "id": "mound-makers",
+          "name": "Mound-makers"
+        },
+        {
+          "id": "watchdogs-of-farron",
+          "name": "Watchdogs of Farron"
+        },
+        {
+          "id": "aldrich-faithful",
+          "name": "Aldrich Faithful"
+        }
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "Outras",
+      "desc": "Conquistas restantes",
+      "expected": 7,
+      "items": [
+        {
+          "id": "enkindle",
+          "name": "Enkindle"
+        },
+        {
+          "id": "embrace-the-flame",
+          "name": "Embrace the Flame"
+        },
+        {
+          "id": "untended-graves",
+          "name": "Untended Graves"
+        },
+        {
+          "id": "archdragon-peak",
+          "name": "Archdragon Peak"
+        },
+        {
+          "id": "supreme-weapon-reinforcement",
+          "name": "Supreme Weapon Reinforcement"
+        },
+        {
+          "id": "ultimate-estus",
+          "name": "Ultimate Estus"
+        },
+        {
+          "id": "ultimate-bonfire",
+          "name": "Ultimate Bonfire"
+        }
+      ],
+      "wikiLinks": false
+    }
+  ]
+}
