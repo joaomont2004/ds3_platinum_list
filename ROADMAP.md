@@ -1,5 +1,7 @@
 # Roadmap — Trackers de Platina
 
+> O plano de lançamento oficial (segurança, domínio, LGPD, anúncios e recebimento) está em [LANCAMENTO.md](LANCAMENTO.md).
+
 Objetivo: sair de um checklist só do Dark Souls III para um site com **20 jogos**, listas conferidas, em português primeiro, com anúncios que paguem pelo menos o domínio e cresçam com o tráfego.
 
 Expectativa realista: dá **dinheiro de lanche, não renda**. O que move a receita é o tráfego vindo do Google, e isso leva meses pra engrenar.
