@@ -35,6 +35,16 @@ const card = (g: (typeof games)[number]) => ({
     <ul class="games" id="mine-list"></ul>
   </section>
 
+  <section id="library" hidden>
+    <div class="libhead">
+      <h2 class="sec">Sua biblioteca</h2>
+      <input type="search" id="libq" placeholder="Buscar na biblioteca…" aria-label="Buscar na biblioteca">
+    </div>
+    <p class="lede small">Lista de conquistas automática, direto da Steam. Os checklists detalhados chegam aos poucos.</p>
+    <ul class="lib" id="lib"></ul>
+    <button type="button" class="btn" id="libmore" hidden>Mostrar todos</button>
+  </section>
+
   <section id="all">
     <h2 class="sec" id="all-title">Jogos com checklist</h2>
     <ul class="games" id="all-list">
@@ -56,6 +66,7 @@ const card = (g: (typeof games)[number]) => ({
 <script>
   import { loadState } from "../scripts/storage";
   import { getMe, isLoggedIn, loginHref, hours, type Me } from "../scripts/account";
+  import type { LibraryGame } from "../lib/steam";
 
   const cards = [...document.querySelectorAll<HTMLLIElement>("#all-list > li")];
   const $ = (id: string) => document.getElementById(id)!;
@@ -97,11 +108,41 @@ const card = (g: (typeof games)[number]) => ({
     $("mine").hidden = mine === 0;
     $("all-title").textContent = mine ? "Outros jogos com checklist" : "Jogos com checklist";
     $("all").hidden = $("all-list").children.length === 0;
+    libAll = (me.library ?? []).filter(g => !g.checklist);
+    $("library").hidden = libAll.length === 0;
+    renderLibrary();
     if (me.gamesVisible && mine === 0) {
       $("mine").hidden = false;
       $("mine-list").outerHTML = `<p class="lede" id="mine-list">Nenhum dos jogos que a gente cobre está na sua biblioteca ainda.</p>`;
     }
   }
+
+  const LIB_PAGE = 60;
+  let libAll: LibraryGame[] = [], libShowAll = false, libQuery = "";
+  const iconUrl = (g: LibraryGame) =>
+    g.icon ? `https://media.steampowered.com/steamcommunity/public/images/apps/${g.appid}/${g.icon}.jpg` : "";
+
+  function renderLibrary() {
+    const list = libAll.filter(g => !libQuery || g.name.toLowerCase().includes(libQuery));
+    const shown = libShowAll || libQuery ? list : list.slice(0, LIB_PAGE);
+    $("lib").replaceChildren(...shown.map(g => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = `/jogo/?app=${g.appid}`;
+      const src = iconUrl(g);
+      if (src) { const img = document.createElement("img"); img.src = src; img.alt = ""; img.width = 32; img.height = 32; img.loading = "lazy"; a.append(img); }
+      else { const ph = document.createElement("span"); ph.className = "ph"; a.append(ph); }
+      const name = document.createElement("span"); name.className = "n"; name.textContent = g.name;
+      const t = document.createElement("span"); t.className = "t"; t.textContent = g.playtime ? hours(g.playtime) : "nunca jogado";
+      a.append(name, t);
+      li.append(a);
+      return li;
+    }));
+    $("libmore").hidden = libShowAll || !!libQuery || list.length <= LIB_PAGE;
+    $("libmore").textContent = `Mostrar todos (${list.length})`;
+  }
+  $("libmore").addEventListener("click", () => { libShowAll = true; renderLibrary(); });
+  $("libq").addEventListener("input", e => { libQuery = (e.target as HTMLInputElement).value.trim().toLowerCase(); renderLibrary(); });
 
   async function load(force = false) {
     if (!isLoggedIn()) return;
@@ -134,4 +175,17 @@ const card = (g: (typeof games)[number]) => ({
 .meta,.steam-meta{color:var(--muted);font-size:15px;grid-column:1/-1}
 .steam-meta{color:var(--done)}
 .pct{font-family:Cinzel,serif;font-size:13px;color:var(--muted)}
+.libhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.libhead input{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:6px 10px;font:inherit;font-size:16px;min-width:220px}
+.lede.small{font-size:15px;margin-top:6px}
+#libmore{margin-top:10px}
+</style>
+
+<style is:global>
+.lib{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:6px}
+.lib a{display:flex;align-items:center;gap:10px;padding:6px 10px;background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:16px}
+.lib a:hover{border-color:var(--ember-dim)}
+.lib img,.lib .ph{width:32px;height:32px;flex:none;background:var(--bg)}
+.lib .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lib .t{color:var(--muted);font-size:14px;white-space:nowrap}
 </style>

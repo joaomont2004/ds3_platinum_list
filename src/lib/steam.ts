@@ -105,6 +105,15 @@ export interface MeGame {
   /** A Steam não devolveu as conquistas (detalhes de jogo privados, por exemplo). */
   hidden?: boolean;
 }
+export interface LibraryGame {
+  appid: number;
+  name: string;
+  playtime: number;
+  /** hash do ícone (monta a URL com libraryIcon) */
+  icon: string;
+  /** id do checklist, quando o site tem um pra esse jogo */
+  checklist?: string;
+}
 export interface Me {
   steamid: string;
   name: string;
@@ -113,7 +122,119 @@ export interface Me {
   /** false quando os "detalhes de jogo" do perfil estão privados. */
   gamesVisible: boolean;
   games: MeGame[];
+  /** Todos os jogos da biblioteca que têm conquistas, do mais jogado pro menos. */
+  library: LibraryGame[];
   fetchedAt: number;
+}
+
+interface OwnedGame {
+  appid: number;
+  name?: string;
+  playtime_forever: number;
+  img_icon_url?: string;
+  has_community_visible_stats?: boolean;
+}
+
+function toLibrary(owned: OwnedGame[], map: Map<number, string>): LibraryGame[] {
+  return owned
+    .filter(g => g.has_community_visible_stats || map.has(g.appid))
+    .map(g => ({
+      appid: g.appid,
+      name: g.name ?? `App ${g.appid}`,
+      playtime: g.playtime_forever,
+      icon: g.img_icon_url ?? "",
+      ...(map.has(g.appid) ? { checklist: map.get(g.appid) } : {}),
+    }))
+    .sort((a, b) => b.playtime - a.playtime || a.name.localeCompare(b.name));
+}
+
+/* ---------- Página automática de qualquer jogo ---------- */
+
+export interface GameAchievement {
+  api: string;
+  name: string;
+  desc: string;
+  hidden: boolean;
+  icon: string;
+  iconGray: string;
+  /** % de jogadores que têm (null se a Steam não informar) */
+  percent: number | null;
+  /** quando desbloqueou (segundos), ou null */
+  unlocked: number | null;
+}
+export interface GameDetail {
+  appid: number;
+  name: string;
+  /** false se a pessoa não tem o jogo ou as conquistas dela estão privadas */
+  progressVisible: boolean;
+  achievements: GameAchievement[];
+}
+
+type Schema = { name: string; list: { name: string; displayName: string; description?: string; hidden: number; icon: string; icongray: string }[] };
+const DAY = 86_400_000;
+const schemaCache = new Map<number, { at: number; data: Schema | null }>();
+const pctCache = new Map<number, { at: number; data: Map<string, number> }>();
+
+async function getSchema(appid: number): Promise<Schema | null> {
+  const hit = schemaCache.get(appid);
+  if (hit && Date.now() - hit.at < DAY) return hit.data;
+  const r = await steam<{ game?: { gameName?: string; availableGameStats?: { achievements?: Schema["list"] } } }>(
+    "ISteamUserStats/GetSchemaForGame/v2/", { appid: String(appid), l: "brazilian" });
+  const list = r.game?.availableGameStats?.achievements;
+  const data = list?.length ? { name: r.game?.gameName ?? "", list } : null;
+  schemaCache.set(appid, { at: Date.now(), data });
+  return data;
+}
+
+async function getPercentages(appid: number): Promise<Map<string, number>> {
+  const hit = pctCache.get(appid);
+  if (hit && Date.now() - hit.at < DAY / 4) return hit.data;
+  const r = await steam<{ achievementpercentages?: { achievements?: { name: string; percent: number | string }[] } }>(
+    "ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/", { gameid: String(appid) });
+  const data = new Map((r.achievementpercentages?.achievements ?? []).map(a => [a.name, Number(a.percent)]));
+  pctCache.set(appid, { at: Date.now(), data });
+  return data;
+}
+
+/** null quando o jogo não tem conquistas. */
+export async function loadGame(steamid: string, appid: number, fallbackName = ""): Promise<GameDetail | null> {
+  if (mockMode()) return mockGame(appid);
+  const [schema, pct, mine] = await Promise.all([
+    getSchema(appid),
+    getPercentages(appid).catch(() => new Map<string, number>()),
+    steam<{ playerstats: { success: boolean; achievements?: { apiname: string; achieved: number; unlocktime: number }[] } }>(
+      "ISteamUserStats/GetPlayerAchievements/v1/", { steamid, appid: String(appid) }).catch(() => null),
+  ]);
+  if (!schema) return null;
+  const got = new Map((mine?.playerstats.achievements ?? []).filter(a => a.achieved).map(a => [a.apiname, a.unlocktime]));
+  return {
+    appid,
+    name: schema.name && !/^ValveTestApp/i.test(schema.name) ? schema.name : fallbackName || `App ${appid}`,
+    progressVisible: !!mine?.playerstats.success,
+    achievements: schema.list.map(a => ({
+      api: a.name,
+      name: a.displayName,
+      desc: a.description ?? "",
+      hidden: a.hidden === 1,
+      icon: a.icon,
+      iconGray: a.icongray,
+      percent: pct.has(a.name) ? pct.get(a.name)! : null,
+      unlocked: got.get(a.name) ?? null,
+    })),
+  };
+}
+
+function mockGame(appid: number): GameDetail {
+  const names = ["Primeiros passos", "Explorador", "Colecionador", "Mestre das armas", "Sem morrer", "Final verdadeiro",
+    "Chefe secreto", "Velocista", "Pacifista", "Completo", "Lenda", "Segredo do sótão"];
+  return {
+    appid, name: `Jogo de teste ${appid}`, progressVisible: true,
+    achievements: names.map((n, i) => ({
+      api: `ACH${i}`, name: n, desc: i === 6 || i === 11 ? "" : `Descrição da conquista ${n.toLowerCase()}.`,
+      hidden: i === 6 || i === 11, icon: "", iconGray: "",
+      percent: Math.round((95 - i * 8) * 10) / 10, unlocked: i < 4 ? 1_700_000_000 + i * 86400 : null,
+    })),
+  };
 }
 
 const supported = () => new Map(games.filter(g => g.steamAppId).map(g => [g.steamAppId!, g.id]));
@@ -122,8 +243,8 @@ export async function loadMe(steamid: string): Promise<Me> {
   if (mockMode()) return mockMe();
   const [summary, owned] = await Promise.all([
     steam<{ response: { players: any[] } }>("ISteamUser/GetPlayerSummaries/v2/", { steamids: steamid }),
-    steam<{ response: { games?: { appid: number; playtime_forever: number }[] } }>(
-      "IPlayerService/GetOwnedGames/v1/", { steamid, include_played_free_games: "1" }),
+    steam<{ response: { games?: OwnedGame[] } }>(
+      "IPlayerService/GetOwnedGames/v1/", { steamid, include_played_free_games: "1", include_appinfo: "1" }),
   ]);
   const player = summary.response.players[0] ?? {};
   const map = supported();
@@ -153,6 +274,7 @@ export async function loadMe(steamid: string): Promise<Me> {
     profileUrl: player.profileurl ?? `https://steamcommunity.com/profiles/${steamid}`,
     gamesVisible: Array.isArray(owned.response.games),
     games: gamesOut,
+    library: toLibrary(owned.response.games ?? [], map),
     fetchedAt: Date.now(),
   };
 }
@@ -167,6 +289,14 @@ function mockMe(): Me {
     profileUrl: "https://steamcommunity.com/",
     gamesVisible: true,
     fetchedAt: Date.now(),
+    library: [
+      { appid: 1245620, name: "ELDEN RING", playtime: 9000, icon: "", checklist: "er" },
+      { appid: 374320, name: "DARK SOULS™ III", playtime: 5400, icon: "", checklist: "ds3" },
+      { appid: 367520, name: "Hollow Knight", playtime: 2400, icon: "" },
+      { appid: 1145360, name: "Hades", playtime: 1800, icon: "" },
+      { appid: 413150, name: "Stardew Valley", playtime: 900, icon: "" },
+      { appid: 504230, name: "Celeste", playtime: 30, icon: "" },
+    ],
     games: [
       { id: "ds3", appid: 374320, playtime: 5400, total: 43,
         unlocked: Object.fromEntries(["ACH01", "ACH13", "ACH27", "ACH28", "ACH29", "ACH30", "ACH04", "ACH17", "ACH41"].map(a => [a, t])) },

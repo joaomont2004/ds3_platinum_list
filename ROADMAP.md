@@ -171,3 +171,9 @@ RPM de site de games com público BR: ~US$ 1 a 4 a cada 1.000 visualizações.
 - [ ] Configurar `STEAM_API_KEY` na Vercel (você)
 - [ ] Testar o login com uma conta de verdade
 - [ ] Página de privacidade (exigida pelo AdSense; explicar o cookie de login)
+
+**Biblioteca automática — implementada em 13/12/2026**
+- [x] Home mostra a biblioteca inteira (jogos com conquistas), com busca
+- [x] `/jogo/?app=<appid>`: lista automática de conquistas de qualquer jogo (faltando/desbloqueadas, raridade, secretas escondidas, nomes em português quando o jogo tem)
+- [x] Botão "Pedir checklist desse jogo" (abre issue): é assim que a gente escolhe os próximos checklists
+- [ ] Ferramenta de rascunho de checklist (`npm run rascunho -- <appid>`)
