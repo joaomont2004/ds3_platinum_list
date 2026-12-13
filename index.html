@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DS3 Platina Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0e0d0b; --panel:#17150f; --panel2:#1e1b14; --line:#2e2a20;
+  --text:#d9d2c0; --muted:#8a8270; --ember:#e08a3c; --ember-dim:#7a4a22; --done:#6f8f5a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:18px}
+body{background:radial-gradient(ellipse at top,#1d150c 0%,var(--bg) 60%) fixed}
+a{color:var(--ember)}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+header h1{font-family:Cinzel,serif;font-weight:700;letter-spacing:.08em;margin:0;font-size:clamp(24px,5vw,38px);color:#efe6cf}
+header p{margin:6px 0 0;color:var(--muted)}
+.overall{margin:20px 0 8px;display:flex;align-items:center;gap:12px}
+.bar{flex:1;height:8px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--ember-dim),var(--ember));width:0;transition:width .3s}
+.overall b{font-family:Cinzel,serif;font-size:15px;min-width:110px;text-align:right}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:flex;border:1px solid var(--line)}
+.tabs button{font-family:Cinzel,serif;background:none;border:0;color:var(--muted);padding:8px 14px;cursor:pointer;font-size:14px;letter-spacing:.05em}
+.tabs button+button{border-left:1px solid var(--line)}
+.tabs button.on{background:var(--panel2);color:var(--ember)}
+input[type=search]{flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);color:var(--text);padding:8px 10px;font:inherit;font-size:16px}
+label.tog{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:16px;cursor:pointer}
+section{margin-top:28px;background:var(--panel);border:1px solid var(--line)}
+section>.head{display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;border-bottom:1px solid var(--line)}
+section.closed>.head{border-bottom:0}
+section.closed>.body{display:none}
+.head h2{font-family:Cinzel,serif;font-size:18px;margin:0;color:#efe6cf;letter-spacing:.04em}
+.head small{color:var(--muted);display:block;font-size:14px}
+.head .count{margin-left:auto;font-family:Cinzel,serif;font-size:14px;color:var(--muted);white-space:nowrap}
+.head.complete h2,.head.complete .count{color:var(--done)}
+.head .mini{width:80px;height:4px;background:var(--line)}
+.head .mini>i{display:block;height:100%;background:var(--ember)}
+.head.complete .mini>i{background:var(--done)}
+.group{padding:4px 16px 8px}
+.group h3{font-family:Cinzel,serif;font-size:13px;color:var(--ember);letter-spacing:.12em;margin:14px 0 6px;font-weight:500}
+ul{list-style:none;margin:0;padding:0;columns:2 280px;column-gap:24px}
+li{break-inside:avoid;display:flex;align-items:center;gap:8px;padding:3px 0}
+li label{display:flex;align-items:center;gap:10px;cursor:pointer;flex:1}
+li input{appearance:none;width:18px;height:18px;border:1px solid var(--ember-dim);background:var(--bg);flex:none;cursor:pointer;display:grid;place-items:center;margin:0}
+li input:checked{background:var(--ember-dim);border-color:var(--ember)}
+li input:checked::after{content:"✓";color:#fff3dc;font-size:13px}
+li input:checked+span{color:var(--muted);text-decoration:line-through}
+li .tag{font-family:Cinzel,serif;font-size:11px;color:var(--muted);border:1px solid var(--line);padding:0 4px}
+li a.wiki{font-size:13px;text-decoration:none;opacity:.5}
+li a.wiki:hover{opacity:1}
+li button.del{background:none;border:0;color:var(--muted);cursor:pointer;font-size:16px}
+.add{display:flex;gap:8px;padding:8px 16px 14px}
+.add input{flex:1;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:6px 8px;font:inherit;font-size:15px}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:6px 12px;font-family:Cinzel,serif;font-size:13px;cursor:pointer}
+.btn:hover{border-color:var(--ember);color:var(--ember)}
+.note{color:var(--muted);font-size:15px;padding:0 16px 10px;margin:0}
+footer{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);font-size:15px}
+.empty{color:var(--muted);padding:8px 16px 14px;font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Dark Souls III · Platina</h1>
+    <p>Marque os itens de cada conquista conforme for pegando no NG, NG+ e NG++.</p>
+  </header>
+
+  <div class="overall"><div class="bar"><i id="allbar"></i></div><b id="alltxt">0 / 0</b></div>
+
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button data-c="all" class="on">Todos</button>
+      <button data-c="0">NG</button>
+      <button data-c="1">NG+</button>
+      <button data-c="2">NG++</button>
+    </div>
+    <input type="search" id="q" placeholder="Buscar item…">
+    <label class="tog"><input type="checkbox" id="hide"> Esconder pegos</label>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <button class="btn" id="exp">Exportar progresso</button>
+    <button class="btn" id="imp">Importar</button>
+    <input type="file" id="file" accept="application/json" hidden>
+    <button class="btn" id="reset">Zerar tudo</button>
+    <span>Salvo automaticamente no seu navegador. Itens de DLC não contam para as conquistas.</span>
+  </footer>
+</div>
+
+<script>
+const CYCLES = ["NG","NG+","NG++"];
+
+const base = (names, c=0) => names.map(n => ({n, c}));
+
+const DATA = [
+  { id:"rings", title:"Master of Rings", desc:"Todos os anéis do jogo base (incluindo +1 e +2)",
+    note:"Anéis +1 só aparecem a partir do NG+, e +2 a partir do NG++. Se perder algum, dá pra pegar no ciclo seguinte.",
+    items: [
+      ...base(["Life Ring","Chloranthy Ring","Havel's Ring","Ring of Favor","Ring of Steel Protection",
+        "Flame Stoneplate Ring","Thunder Stoneplate Ring","Magic Stoneplate Ring","Dark Stoneplate Ring","Speckled Stoneplate Ring",
+        "Bloodbite Ring","Poisonbite Ring","Cursebite Ring","Fleshbite Ring","Wood Grain Ring","Scholar Ring","Priestess Ring",
+        "Red Tearstone Ring","Blue Tearstone Ring","Wolf Ring","Leo Ring","Ring of Sacrifice","Hornet Ring","Flynn's Ring",
+        "Hawk Ring","Knight's Ring","Hunter's Ring","Lingering Dragoncrest Ring","Great Swamp Ring","Witch's Ring","Morne's Ring",
+        "Sage Ring","Dusk Crown Ring","Saint's Ring","Deep Ring","Darkmoon Ring","Ring of the Sun's First Born",
+        "Lloyd's Sword Ring","Lloyd's Shield Ring","Estus Ring","Ashen Estus Ring","Carthus Milkring","Carthus Bloodring",
+        "Pontiff's Right Eye","Pontiff's Left Eye","Dragonscale Ring","Untrue Dark Ring","Untrue White Ring","Silvercat Ring",
+        "Skull Ring","Calamity Ring","Covetous Gold Serpent Ring","Covetous Silver Serpent Ring","Sun Princess Ring",
+        "Young Dragon Ring","Bellowing Dragoncrest Ring","Ring of the Evil Eye","Farron Ring","Aldrich's Sapphire","Aldrich's Ruby",
+        "Fire Clutch Ring","Lightning Clutch Ring","Magic Clutch Ring","Dark Clutch Ring","Obscuring Ring","Knight Slayer's Ring",
+        "Prisoner's Chain","Reversal Ring","Horsehoof Ring"], 0),
+      ...base(["Life Ring+1","Chloranthy Ring+1","Havel's Ring+1","Ring of Favor+1","Ring of Steel Protection+1",
+        "Flame Stoneplate Ring+1","Thunder Stoneplate Ring+1","Magic Stoneplate Ring+1","Dark Stoneplate Ring+1",
+        "Speckled Stoneplate Ring+1","Bloodbite Ring+1","Poisonbite Ring+1","Fleshbite Ring+1","Wood Grain Ring+1","Wolf Ring+1",
+        "Covetous Gold Serpent Ring+1","Covetous Silver Serpent Ring+1","Sage Ring+1","Lingering Dragoncrest Ring+1",
+        "Ring of the Evil Eye+1"], 1),
+      ...base(["Life Ring+2","Chloranthy Ring+2","Havel's Ring+2","Ring of Favor+2","Ring of Steel Protection+2",
+        "Flame Stoneplate Ring+2","Thunder Stoneplate Ring+2","Magic Stoneplate Ring+2","Dark Stoneplate Ring+2",
+        "Wood Grain Ring+2","Wolf Ring+2","Covetous Gold Serpent Ring+2","Covetous Silver Serpent Ring+2","Sage Ring+2",
+        "Lingering Dragoncrest Ring+2","Ring of the Evil Eye+2"], 2),
+    ]},
+  { id:"sorc", title:"Master of Sorceries", desc:"Todas as feitiçarias do jogo base",
+    items: base(["Soul Arrow","Great Soul Arrow","Heavy Soul Arrow","Great Heavy Soul Arrow","Homing Soulmass",
+      "Homing Crystal Soulmass","Soul Spear","Crystal Soul Spear","Deep Soul","Great Deep Soul","Magic Weapon",
+      "Great Magic Weapon","Crystal Magic Weapon","Magic Shield","Great Magic Shield","Hidden Weapon","Hidden Body",
+      "Cast Light","Repair","Spook","Aural Decoy","Chameleon","Farron Dart","Great Farron Dart","Farron Flashsword",
+      "Farron Hail","Pestilent Mist","Soul Stream","White Dragon Breath","Dark Edge","Twisted Wall of Light","Affinity",
+      "Soul Greatsword","Crystal Hail","Fall Control"]) },
+  { id:"pyro", title:"Master of Pyromancies", desc:"Todas as piromancias do jogo base",
+    items: base(["Fireball","Fire Orb","Firestorm","Fire Surge","Fire Whip","Combustion","Great Combustion",
+      "Great Chaos Fire Orb","Chaos Bed Vestiges","Black Fire Orb","Black Flame","Black Serpent","Bursting Fireball",
+      "Carthus Flame Arc","Carthus Beacon","Profaned Flame","Sacred Flame","Poison Mist","Toxic Mist","Acid Surge",
+      "Iron Flesh","Flash Sweat","Power Within","Rapport","Warmth","Profuse Sweat"]) },
+  { id:"mir", title:"Master of Miracles", desc:"Todos os milagres do jogo base",
+    items: base(["Heal Aid","Heal","Med Heal","Great Heal","Soothing Sunlight","Replenishment","Bountiful Light",
+      "Bountiful Sunlight","Caressing Tears","Tears of Denial","Homeward","Force","Wrath of the Gods","Emit Force",
+      "Lightning Spear","Great Lightning Spear","Sunlight Spear","Lightning Storm","Gnaw","Dorhys' Gnawing","Magic Barrier",
+      "Great Magic Barrier","Sacred Oath","Blessed Weapon","Darkmoon Blade","Lightning Blade","Dark Blade","Deep Protection",
+      "Vow of Silence","Lifehunt Scythe","Atonement","Dead Again","Seek Guidance"]) },
+  { id:"gems", title:"Master of Infusion", desc:"Todas as gemas de infusão",
+    items: base(["Heavy Gem","Sharp Gem","Refined Gem","Crystal Gem","Simple Gem","Fire Gem","Chaos Gem","Lightning Gem",
+      "Deep Gem","Dark Gem","Poison Gem","Blood Gem","Raw Gem","Blessed Gem","Hollow Gem"]) },
+  { id:"gest", title:"Master of Expressions", desc:"Todos os gestos do jogo base",
+    items: base(["Point Forward","Point Up","Point Down","Beckon","Wave","Bow","Proper Bow","Dignified Bow","Duel Bow",
+      "Legion Etiquette","Welcome","Call Over","Applause","Jump for Joy","Joy","Hurrah!","Rejoice","Praise the Sun",
+      "My Thanks!","Quiet Resolve","Rest","Sit","Collapse","Prostration","Prayer","Shrug","Stretch Out","Curl Up",
+      "Have Mercy!","Warmup","Darkmoon Loyalty","Path of the Dragon","Patches Squat","By My Sword","Silent Ally"]) },
+  { id:"end", title:"Finais", desc:"Uma sugestão de final por ciclo",
+    note:"A ordem é só sugestão — o importante é fazer os três (ou quatro, contando a variação do Usurpation).",
+    items: [{n:"To Link the Fire",c:0},{n:"The End of Fire",c:1},{n:"The Usurpation of Fire",c:2}] },
+];
+
+const KEY = "ds3-plat-v1";
+let state = { done:{}, custom:{}, closed:{} };
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) state = Object.assign(state, s); } catch(e){}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} };
+
+let cycle = "all", query = "", hideDone = false;
+const idOf = (sec, it) => sec.id + "|" + it.n + "|" + it.c;
+const wiki = n => "https://darksouls3.wiki.fextralife.com/" + encodeURIComponent(n).replace(/%20/g, "+");
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function itemsOf(sec){
+  return sec.items.concat((state.custom[sec.id] || []).map(it => ({...it, custom:true})));
+}
+
+function render(){
+  const list = document.getElementById("list");
+  let all = 0, allDone = 0, html = "";
+  for (const sec of DATA){
+    const items = itemsOf(sec);
+    const inCycle = items.filter(it => cycle === "all" || String(it.c) === cycle);
+    const total = inCycle.length, got = inCycle.filter(it => state.done[idOf(sec,it)]).length;
+    all += total; allDone += got;
+    if (!total) continue;
+    const pct = total ? got/total*100 : 0;
+    const closed = state.closed[sec.id];
+    html += `<section class="${closed?"closed":""}" data-s="${sec.id}">
+      <div class="head ${got===total?"complete":""}" data-toggle="${sec.id}">
+        <div><h2>${sec.title}</h2><small>${sec.desc}</small></div>
+        <span class="count">${got} / ${total}</span>
+        <div class="mini"><i style="width:${pct}%"></i></div>
+      </div><div class="body">`;
+    if (sec.note) html += `<p class="note" style="padding-top:10px">${sec.note}</p>`;
+    let shown = 0;
+    for (const c of [0,1,2]){
+      if (cycle !== "all" && String(c) !== cycle) continue;
+      const grp = items.filter(it => it.c === c
+        && (!query || it.n.toLowerCase().includes(query))
+        && (!hideDone || !state.done[idOf(sec,it)]));
+      if (!grp.length) continue;
+      shown += grp.length;
+      html += `<div class="group">${cycle==="all" && items.some(i=>i.c!==0) ? `<h3>${CYCLES[c]}</h3>` : ""}<ul>`;
+      for (const it of grp){
+        const id = idOf(sec,it);
+        html += `<li><label><input type="checkbox" data-id="${esc(id)}" ${state.done[id]?"checked":""}><span>${esc(it.n)}</span></label>
+          ${it.custom ? `<button class="del" title="Remover" data-del="${sec.id}" data-n="${esc(it.n)}" data-c="${it.c}">×</button>`
+                      : `<a class="wiki" href="${wiki(it.n.replace(/\+\d$/,""))}" target="_blank" rel="noopener" title="Ver no wiki">↗</a>`}</li>`;
+      }
+      html += `</ul></div>`;
+    }
+    if (!shown) html += `<div class="empty">Nada aqui com esse filtro.</div>`;
+    html += `<form class="add" data-add="${sec.id}"><input placeholder="Adicionar item que faltou…" required>
+      <button class="btn">Adicionar</button></form></div></section>`;
+  }
+  list.innerHTML = html;
+  document.getElementById("allbar").style.width = (all ? allDone/all*100 : 0) + "%";
+  document.getElementById("alltxt").textContent = `${allDone} / ${all}`;
+}
+
+document.getElementById("list").addEventListener("change", e => {
+  const id = e.target.dataset.id; if (!id) return;
+  if (e.target.checked) state.done[id] = 1; else delete state.done[id];
+  save(); render();
+});
+document.getElementById("list").addEventListener("click", e => {
+  const t = e.target.closest("[data-toggle]");
+  if (t){ const s = t.dataset.toggle; state.closed[s] = !state.closed[s]; save(); render(); return; }
+  const d = e.target.closest("[data-del]");
+  if (d){
+    const s = d.dataset.del, c = +d.dataset.c;
+    state.custom[s] = (state.custom[s]||[]).filter(it => !(it.n === d.dataset.n && it.c === c));
+    delete state.done[s+"|"+d.dataset.n+"|"+c];
+    save(); render();
+  }
+});
+document.getElementById("list").addEventListener("submit", e => {
+  e.preventDefault();
+  const s = e.target.dataset.add, n = e.target.querySelector("input").value.trim();
+  if (!n) return;
+  (state.custom[s] = state.custom[s] || []).push({n, c: cycle === "all" ? 0 : +cycle});
+  save(); render();
+});
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  cycle = b.dataset.c;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
+document.getElementById("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); render(); });
+document.getElementById("hide").addEventListener("change", e => { hideDone = e.target.checked; render(); });
+
+document.getElementById("exp").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(state,null,2)], {type:"application/json"}));
+  a.download = "ds3-platina.json"; a.click();
+};
+document.getElementById("imp").onclick = () => document.getElementById("file").click();
+document.getElementById("file").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try { state = Object.assign({done:{},custom:{},closed:{}}, JSON.parse(await f.text())); save(); render(); }
+  catch(err){ alert("Arquivo inválido."); }
+  e.target.value = "";
+};
+document.getElementById("reset").onclick = () => {
+  if (confirm("Apagar todo o progresso marcado?")) { state.done = {}; save(); render(); }
+};
+
+render();
+</script>
+</body>
+</html>
