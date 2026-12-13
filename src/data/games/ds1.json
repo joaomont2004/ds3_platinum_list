@@ -263,7 +263,8 @@
           "name": "Demon's Spear",
           "note": "Fontes divergem: pegue por garantia"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_03"
     },
     {
       "id": "sorceries",
@@ -368,7 +369,8 @@
           "id": "white-dragon-breath",
           "name": "White Dragon Breath"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_04"
     },
     {
       "id": "pyromancies",
@@ -453,7 +455,8 @@
           "id": "chaos-fire-whip",
           "name": "Chaos Fire Whip"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_05"
     },
     {
       "id": "miracles",
@@ -554,7 +557,8 @@
           "id": "gravelord-greatsword-dance",
           "name": "Gravelord Greatsword Dance"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_06"
     },
     {
       "id": "endings",
@@ -566,12 +570,14 @@
         {
           "id": "to-link-the-fire",
           "name": "To Link the Fire",
-          "cycle": 0
+          "cycle": 0,
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_01"
         },
         {
           "id": "dark-lord",
           "name": "Dark Lord",
-          "cycle": 1
+          "cycle": 1,
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_02"
         }
       ]
     },
@@ -583,39 +589,48 @@
       "items": [
         {
           "id": "way-of-white",
-          "name": "Way of White"
+          "name": "Way of White",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_07"
         },
         {
           "id": "princesss-guard",
-          "name": "Princess's Guard"
+          "name": "Princess's Guard",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_08"
         },
         {
           "id": "blade-of-the-darkmoon",
-          "name": "Blade of the Darkmoon"
+          "name": "Blade of the Darkmoon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_09"
         },
         {
           "id": "warrior-of-sunlight",
-          "name": "Warrior of Sunlight"
+          "name": "Warrior of Sunlight",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_10"
         },
         {
           "id": "forest-hunter",
-          "name": "Forest Hunter"
+          "name": "Forest Hunter",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_11"
         },
         {
           "id": "darkwraith",
-          "name": "Darkwraith"
+          "name": "Darkwraith",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_12"
         },
         {
           "id": "path-of-the-dragon",
-          "name": "Path of the Dragon"
+          "name": "Path of the Dragon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_13"
         },
         {
           "id": "gravelord-servant",
-          "name": "Gravelord Servant"
+          "name": "Gravelord Servant",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_14"
         },
         {
           "id": "chaos-servant",
-          "name": "Chaos Servant"
+          "name": "Chaos Servant",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_15"
         }
       ]
     },
@@ -628,43 +643,53 @@
       "items": [
         {
           "id": "strongest-weapon",
-          "name": "Strongest Weapon"
+          "name": "Strongest Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_16"
         },
         {
           "id": "crystal-weapon",
-          "name": "Crystal Weapon"
+          "name": "Crystal Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_17"
         },
         {
           "id": "lightning-weapon",
-          "name": "Lightning Weapon"
+          "name": "Lightning Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_18"
         },
         {
           "id": "raw-weapon",
-          "name": "Raw Weapon"
+          "name": "Raw Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_19"
         },
         {
           "id": "magic-weapon",
-          "name": "Magic Weapon"
+          "name": "Magic Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_20"
         },
         {
           "id": "enchanted-weapon",
-          "name": "Enchanted Weapon"
+          "name": "Enchanted Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_21"
         },
         {
           "id": "divine-weapon",
-          "name": "Divine Weapon"
+          "name": "Divine Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_22"
         },
         {
           "id": "occult-weapon",
-          "name": "Occult Weapon"
+          "name": "Occult Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_23"
         },
         {
           "id": "fire-weapon",
-          "name": "Fire Weapon"
+          "name": "Fire Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_24"
         },
         {
           "id": "chaos-weapon",
-          "name": "Chaos Weapon"
+          "name": "Chaos Weapon",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_25"
         }
       ]
     },
@@ -676,27 +701,33 @@
       "items": [
         {
           "id": "gravelord-nito",
-          "name": "Gravelord Nito"
+          "name": "Gravelord Nito",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_35"
         },
         {
           "id": "bed-of-chaos",
-          "name": "Bed of Chaos"
+          "name": "Bed of Chaos",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_36"
         },
         {
           "id": "four-kings",
-          "name": "Four Kings"
+          "name": "Four Kings",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_37"
         },
         {
           "id": "seath-the-scaleless",
-          "name": "Seath the Scaleless"
+          "name": "Seath the Scaleless",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_38"
         },
         {
           "id": "dark-sun-gwyndolin",
-          "name": "Dark Sun Gwyndolin"
+          "name": "Dark Sun Gwyndolin",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_39"
         },
         {
           "id": "crossbreed-priscilla",
-          "name": "Crossbreed Priscilla"
+          "name": "Crossbreed Priscilla",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_40"
         }
       ]
     },
@@ -709,41 +740,51 @@
       "items": [
         {
           "id": "enkindle",
-          "name": "Enkindle"
+          "name": "Enkindle",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_26"
         },
         {
           "id": "estus-flask",
-          "name": "Estus Flask"
+          "name": "Estus Flask",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_27"
         },
         {
           "id": "reach-lordran",
-          "name": "Reach Lordran"
+          "name": "Reach Lordran",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_28"
         },
         {
           "id": "ring-the-bell-undead-church",
-          "name": "Ring the Bell (Undead Church)"
+          "name": "Ring the Bell (Undead Church)",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_29"
         },
         {
           "id": "ring-the-bell-quelaags-domain",
-          "name": "Ring the Bell (Quelaag's Domain)"
+          "name": "Ring the Bell (Quelaag's Domain)",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_30"
         },
         {
           "id": "rite-of-kindling",
-          "name": "Rite of Kindling"
+          "name": "Rite of Kindling",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_31"
         },
         {
           "id": "art-of-abysswalking",
-          "name": "Art of Abysswalking"
+          "name": "Art of Abysswalking",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_32"
         },
         {
           "id": "reach-anor-londo",
-          "name": "Reach Anor Londo"
+          "name": "Reach Anor Londo",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_33"
         },
         {
           "id": "lordvessel",
-          "name": "Lordvessel"
+          "name": "Lordvessel",
+          "steam": "ACHIEVEMENT_FRPG_ACHIEVEMENTS_34"
         }
       ]
     }
-  ]
+  ],
+  "steamAppId": 570940
 }

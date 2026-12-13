@@ -141,7 +141,8 @@
           "id": "carcass-crystal-axe",
           "name": "Carcass Crystal Axe"
         }
-      ]
+      ],
+      "steam": "LOP_113"
     },
     {
       "id": "special",
@@ -200,7 +201,8 @@
           "name": "Azure Dragon Crescent Glaive",
           "note": "Adicionada em atualização: só uma fonte lista"
         }
-      ]
+      ],
+      "steam": "LOP_112"
     },
     {
       "id": "legion",
@@ -240,7 +242,8 @@
           "id": "falcon-eyes",
           "name": "Falcon Eyes"
         }
-      ]
+      ],
+      "steam": "LOP_111"
     },
     {
       "id": "records",
@@ -320,7 +323,8 @@
           "name": "Fascination (Golden)",
           "cycle": 1
         }
-      ]
+      ],
+      "steam": "LOP_114"
     },
     {
       "id": "gestures",
@@ -397,7 +401,8 @@
           "id": "entreat",
           "name": "Entreat"
         }
-      ]
+      ],
+      "steam": "LOP_115"
     },
     {
       "id": "vessels",
@@ -430,7 +435,8 @@
           "id": "alidoros-cryptic-vessel",
           "name": "Alidoro's Cryptic Vessel"
         }
-      ]
+      ],
+      "steam": "LOP_116"
     },
     {
       "id": "sanctums",
@@ -461,7 +467,8 @@
           "id": "arche-abbey-outer-wall",
           "name": "Arche Abbey Outer Wall"
         }
-      ]
+      ],
+      "steam": "LOP_117"
     },
     {
       "id": "endings",
@@ -474,17 +481,20 @@
         {
           "id": "free-from-the-puppet-string",
           "name": "Free from the Puppet String",
-          "cycle": 0
+          "cycle": 0,
+          "steam": "LOP_103"
         },
         {
           "id": "real-boy-they-all-lived-happily-ever-after",
           "name": "Real Boy: They All Lived Happily Ever After",
-          "cycle": 1
+          "cycle": 1,
+          "steam": "LOP_102"
         },
         {
           "id": "rise-of-p",
           "name": "Rise of P",
-          "cycle": 2
+          "cycle": 2,
+          "steam": "LOP_104"
         }
       ]
     },
@@ -498,34 +508,40 @@
         {
           "id": "the-story-of-the-prince",
           "name": "The Story of the Prince",
-          "note": "Venigni"
+          "note": "Venigni",
+          "steam": "LOP_138"
         },
         {
           "id": "the-story-of-the-refined-old-lady",
           "name": "The Story of the Refined Old Lady",
-          "note": "Antonia: escolha usar a cura"
+          "note": "Antonia: escolha usar a cura",
+          "steam": "LOP_139"
         },
         {
           "id": "the-story-of-the-one-who-dreamed",
           "name": "The Story of the One Who Dreamed",
-          "note": "Simon Manus"
+          "note": "Simon Manus",
+          "steam": "LOP_140"
         },
         {
           "id": "the-story-of-one-father",
           "name": "The Story of One Father",
           "note": "Geppetto: depois do final Real Boy",
-          "missable": true
+          "missable": true,
+          "steam": "LOP_141"
         },
         {
           "id": "the-story-of-a-stranger-girl",
           "name": "The Story of a Stranger Girl",
-          "note": "Eugenie: decifre o Alidoro's Cryptic Vessel antes"
+          "note": "Eugenie: decifre o Alidoro's Cryptic Vessel antes",
+          "steam": "LOP_142"
         },
         {
           "id": "the-story-of-the-blue-butterfly",
           "name": "The Story of the Blue Butterfly",
           "note": "Sophia: depois do final Rise of P",
-          "missable": true
+          "missable": true,
+          "steam": "LOP_143"
         }
       ]
     },
@@ -537,79 +553,93 @@
       "items": [
         {
           "id": "parade-master",
-          "name": "Parade Master"
+          "name": "Parade Master",
+          "steam": "LOP_124"
         },
         {
           "id": "scrapped-watchman",
-          "name": "Scrapped Watchman"
+          "name": "Scrapped Watchman",
+          "steam": "LOP_125"
         },
         {
           "id": "kings-flame",
           "name": "King's Flame",
           "note": "Fuoco",
-          "wiki": "King's Flame, Fuoco"
+          "wiki": "King's Flame, Fuoco",
+          "steam": "LOP_126"
         },
         {
           "id": "fallen-archbishop",
           "name": "Fallen Archbishop",
           "note": "Andreus",
-          "wiki": "Fallen Archbishop Andreus"
+          "wiki": "Fallen Archbishop Andreus",
+          "steam": "LOP_127"
         },
         {
           "id": "the-delayed-match",
           "name": "The Delayed Match",
           "note": "Eldest of the Black Rabbit Brotherhood",
-          "wiki": "Eldest of the Black Rabbit Brotherhood"
+          "wiki": "Eldest of the Black Rabbit Brotherhood",
+          "steam": "LOP_128"
         },
         {
           "id": "king-of-puppets",
           "name": "King of Puppets",
           "note": "Romeo",
-          "wiki": "Romeo, King of Puppets"
+          "wiki": "Romeo, King of Puppets",
+          "steam": "LOP_129"
         },
         {
           "id": "the-champion-of-evolution",
           "name": "The Champion of Evolution",
           "note": "Champion Victor",
-          "wiki": "Champion Victor"
+          "wiki": "Champion Victor",
+          "steam": "LOP_130"
         },
         {
           "id": "puppet-devouring-green-monster",
-          "name": "Puppet-Devouring Green Monster"
+          "name": "Puppet-Devouring Green Monster",
+          "steam": "LOP_131"
         },
         {
           "id": "corrupted-parade-master",
-          "name": "Corrupted Parade Master"
+          "name": "Corrupted Parade Master",
+          "steam": "LOP_132"
         },
         {
           "id": "revenge-of-black",
           "name": "Revenge of Black",
           "note": "Black Rabbit Brotherhood",
-          "wiki": "Black Rabbit Brotherhood"
+          "wiki": "Black Rabbit Brotherhood",
+          "steam": "LOP_133"
         },
         {
           "id": "the-complete-one",
           "name": "The Complete One",
           "note": "Laxasia",
-          "wiki": "Laxasia the Complete"
+          "wiki": "Laxasia the Complete",
+          "steam": "LOP_134"
         },
         {
           "id": "the-awakened-god",
           "name": "The Awakened God",
           "note": "Simon Manus",
-          "wiki": "Simon Manus, Awakened God"
+          "wiki": "Simon Manus, Awakened God",
+          "steam": "LOP_135"
         },
         {
           "id": "the-first-puppet",
           "name": "The First Puppet",
           "note": "Nameless Puppet",
-          "wiki": "Nameless Puppet"
+          "wiki": "Nameless Puppet",
+          "steam": "LOP_105"
         },
         {
           "id": "the-bastards-and-the-sweepers",
           "name": "The Bastards and the Sweepers",
           "note": "Matar um Stalker",
-          "wiki": "Stalker"
+          "wiki": "Stalker",
+          "steam": "LOP_123"
         }
       ]
     },
@@ -622,53 +652,66 @@
       "items": [
         {
           "id": "first-lie",
-          "name": "First Lie"
+          "name": "First Lie",
+          "steam": "LOP_118"
         },
         {
           "id": "stargazers-guide",
-          "name": "Stargazer's Guide"
+          "name": "Stargazer's Guide",
+          "steam": "LOP_119"
         },
         {
           "id": "exploring-possibilities",
-          "name": "Exploring Possibilities"
+          "name": "Exploring Possibilities",
+          "steam": "LOP_120"
         },
         {
           "id": "the-ultimate-defense-technique",
-          "name": "The Ultimate Defense Technique"
+          "name": "The Ultimate Defense Technique",
+          "steam": "LOP_121"
         },
         {
           "id": "fatal-blow",
-          "name": "Fatal Blow"
+          "name": "Fatal Blow",
+          "steam": "LOP_122"
         },
         {
           "id": "bear-gold-coin-fruit",
-          "name": "Bear Gold Coin Fruit"
+          "name": "Bear Gold Coin Fruit",
+          "steam": "LOP_136"
         },
         {
           "id": "from-across-the-rift",
-          "name": "From Across the Rift"
+          "name": "From Across the Rift",
+          "steam": "LOP_137"
         },
         {
           "id": "pianist-of-krat",
-          "name": "Pianist of Krat"
+          "name": "Pianist of Krat",
+          "steam": "LOP_110"
         },
         {
           "id": "strongest-normal-weapon",
-          "name": "Strongest Normal Weapon"
+          "name": "Strongest Normal Weapon",
+          "steam": "LOP_106"
         },
         {
           "id": "strongest-special-weapon",
-          "name": "Strongest Special Weapon"
+          "name": "Strongest Special Weapon",
+          "steam": "LOP_107"
         },
         {
           "id": "strongest-legion-arm",
-          "name": "Strongest Legion Arm"
+          "name": "Strongest Legion Arm",
+          "steam": "LOP_108"
         },
         {
           "id": "extreme-potential",
-          "name": "Extreme Potential"
+          "name": "Extreme Potential",
+          "steam": "LOP_109"
         }
       ]
     }
-  ]
+  ],
+  "steamAppId": 1627720
 }

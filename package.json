@@ -10,6 +10,7 @@
     "validate": "node scripts/validate.mjs"
   },
   "dependencies": {
+    "@astrojs/vercel": "^12.0.1",
     "astro": "^7.5.1"
   }
 }

@@ -6,6 +6,8 @@ export interface Item {
   note?: string;
   /** Nome da página no wiki, quando difere do nome do item (ex.: anéis +1). */
   wiki?: string;
+  /** apiname da conquista na Steam quando o item é uma conquista sozinho (chefe, final...). */
+  steam?: string;
 }
 
 export interface Achievement {
@@ -17,6 +19,8 @@ export interface Achievement {
   /** Aviso de conferência (ex.: "1 fonte", "fontes divergem"). */
   flag?: string;
   wikiLinks?: boolean;
+  /** apiname na Steam quando a conquista inteira é uma coleção (ex.: Master of Rings). */
+  steam?: string;
   items: Item[];
 }
 
@@ -29,6 +33,7 @@ export interface Game {
   verifiedAt?: string;
   cycles: string[];
   wikiBase?: string;
+  steamAppId?: number;
   sources: string[];
   notes?: string;
   achievements: Achievement[];

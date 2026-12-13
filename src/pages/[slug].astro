@@ -23,6 +23,11 @@ const reportUrl = (item: string) =>
   </p>
   {game.notes && <p class="lede">{game.notes}</p>}
 
+  <div id="steambox" class="steambox" data-appid={game.steamAppId}>
+    <span>Entre com a Steam pra marcar sozinho o que você já desbloqueou.</span>
+    <a class="btn primary steam login-cta" href="/api/auth/login">Entrar com a Steam</a>
+  </div>
+
   <div class="overall"><div class="bar"><i id="allbar"></i></div><b id="alltxt">0 / {totalItems(game)}</b></div>
 
   <div class="controls">
@@ -36,9 +41,10 @@ const reportUrl = (item: string) =>
 
   <div id="tracker" data-game={game.id}>
     {game.achievements.map(a => (
-      <section data-ach={a.id}>
+      <section data-ach={a.id} data-steam={a.steam}>
         <div class="head">
           <div><h2><button class="toggle" type="button" aria-expanded="true">{a.name}</button></h2><small>{a.desc}{a.flag && <span class="tag warn flag" title="Lista com conferência incompleta: se algo não bater, use o botão ! para reportar">{a.flag}</span>}</small></div>
+          {a.steam && <span class="steamtag" hidden title="Conquista desbloqueada na sua conta Steam">✓ Steam</span>}
           <span class="count">0 / {a.items.length}</span>
           <span class="mini"><i></i></span>
         </div>
@@ -51,7 +57,7 @@ const reportUrl = (item: string) =>
                 {multiCycle(a) && <h3>{cycleName}</h3>}
                 <ul>
                   {items.map(it => (
-                    <li data-key={`${a.id}/${it.id}`} data-name={it.name.toLowerCase()} data-cycle={c}>
+                    <li data-key={`${a.id}/${it.id}`} data-name={it.name.toLowerCase()} data-cycle={c} data-steam={it.steam}>
                       <label>
                         <input type="checkbox">
                         <span>{it.name}</span>
@@ -88,6 +94,7 @@ const reportUrl = (item: string) =>
 
 <script>
   import { loadState, saveState, migrateV1 } from "../scripts/storage";
+  import { getMe, gameOf, isLoggedIn, loginHref, hours } from "../scripts/account";
 
   const root = document.getElementById("tracker")!;
   const gameId = root.dataset.game!;
@@ -99,10 +106,14 @@ const reportUrl = (item: string) =>
 
   let state = loadState(gameId);
   let cycle = "all", query = "", hideDone = false;
+  /** Conquistas desbloqueadas na Steam (apinames). */
+  let unlocked = new Set<string>();
 
   function render() {
     let all = 0, allDone = 0;
     for (const sec of root.querySelectorAll<HTMLElement>("section")) {
+      const secSteam = !!sec.dataset.steam && unlocked.has(sec.dataset.steam);
+      sec.querySelector<HTMLElement>(".steamtag")?.toggleAttribute("hidden", !secSteam);
       const closed = !!state.closed[sec.dataset.ach!];
       sec.classList.toggle("closed", closed);
       sec.querySelector(".toggle")!.setAttribute("aria-expanded", String(!closed));
@@ -112,8 +123,13 @@ const reportUrl = (item: string) =>
         const inCycle = cycle === "all" || g.dataset.cycle === cycle;
         let groupShown = 0;
         for (const li of g.querySelectorAll<HTMLLIElement>("li")) {
-          const done = !!state.done[li.dataset.key!];
-          li.querySelector("input")!.checked = done;
+          const fromSteam = secSteam || (!!li.dataset.steam && unlocked.has(li.dataset.steam));
+          const done = fromSteam || !!state.done[li.dataset.key!];
+          const box = li.querySelector("input")!;
+          box.checked = done;
+          box.disabled = fromSteam;
+          li.classList.toggle("steam", fromSteam);
+          li.title = fromSteam ? "Desbloqueado na sua conta Steam" : "";
           if (inCycle) { total++; if (done) got++; }
           const visible = inCycle && (!query || li.dataset.name!.includes(query)) && (!hideDone || !done);
           li.hidden = !visible;
@@ -184,12 +200,54 @@ const reportUrl = (item: string) =>
     if (confirm("Apagar todo o progresso marcado neste jogo?")) { state.done = {}; saveState(gameId, state); render(); }
   });
 
+  // Conta Steam: marca o que já foi desbloqueado.
+  const box = document.getElementById("steambox")!;
+  box.querySelector<HTMLAnchorElement>(".login-cta")!.href = loginHref();
+  async function loadSteam(force = false) {
+    if (!isLoggedIn()) return;
+    box.textContent = "Carregando suas conquistas da Steam…";
+    try {
+      const me = await getMe(force);
+      if (!me) { location.reload(); return; }
+      const g = gameOf(me, gameId);
+      box.textContent = "";
+      const msg = document.createElement("span");
+      if (!me.gamesVisible) {
+        msg.innerHTML = "Seus <b>detalhes de jogo</b> estão privados na Steam. Deixe como <b>Público</b> nas configurações de privacidade do perfil pra importar.";
+      } else if (!g) {
+        msg.textContent = "Esse jogo não está na sua biblioteca Steam. Você ainda pode marcar tudo à mão.";
+      } else if (g.hidden) {
+        msg.textContent = "A Steam não liberou as conquistas desse jogo (perfil privado?). Marque à mão por enquanto.";
+      } else {
+        unlocked = new Set(Object.keys(g.unlocked));
+        const got = unlocked.size;
+        msg.innerHTML = `<b>Steam:</b> ${got} / ${g.total} conquistas · ${hours(g.playtime)} jogadas. Itens com <span class="steam-dot">✓</span> verde vieram da sua conta.`;
+        box.classList.add("on");
+      }
+      const again = document.createElement("button");
+      again.type = "button"; again.className = "linkish"; again.textContent = "Atualizar";
+      again.addEventListener("click", () => loadSteam(true));
+      box.append(msg, again);
+      render();
+    } catch {
+      box.textContent = "A Steam não respondeu agora. Seu progresso manual continua salvo.";
+    }
+  }
   render();
+  loadSteam();
 </script>
 
 <style>
 .badge{font-family:Cinzel,serif;font-size:11px;letter-spacing:.06em;border:1px solid var(--line);padding:1px 6px;margin-left:8px;color:var(--muted);vertical-align:2px;white-space:nowrap;display:inline-block}
 .badge.ok{border-color:#3f5233;color:var(--done)}
+.steambox{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 14px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-size:16px}
+.steambox span{flex:1;min-width:220px}
+.steambox.on{border-color:#3f5233}
+.steambox b{color:var(--text)}
+.steam-dot{color:var(--done)}
+.steamtag{font-family:Cinzel,serif;font-size:12px;color:var(--done);border:1px solid #3f5233;padding:1px 6px;white-space:nowrap}
+li.steam input:checked{background:#3f5233;border-color:var(--done);cursor:default}
+li.steam label{cursor:default}
 .overall{margin:20px 0 8px;display:flex;align-items:center;gap:12px}
 .overall b{font-family:Cinzel,serif;font-size:15px;min-width:90px;text-align:right}
 .controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}

@@ -8,6 +8,8 @@ Expectativa realista: dá **dinheiro de lanche, não renda**. O que move a recei
 
 ## 1. Os 20 jogos
 
+> **Mudança em 13/12/2026:** o site virou **só Steam**. A pessoa entra com a conta Steam, o site descobre os jogos dela pela Steam Web API e marca sozinho o que já foi desbloqueado. Por isso Bloodborne, Demon's Souls, Astro Bot e Ghost of Yōtei (exclusivos de PlayStation) saíram da lista. Todo jogo novo precisa existir na Steam.
+
 Escolhi jogos com **coleta pesada** (onde um checklist ajuda de verdade) e **bastante busca**. Eles saem em três ondas: primeiro os soulslike, que aproveitam o que já existe (ciclos NG/NG+, anéis, magias), e depois os jogos grandes, que trazem mais visitas.
 
 | Onda | Jogo | O que rastrear | Esforço de dados |
@@ -17,8 +19,6 @@ Escolhi jogos com **coleta pesada** (onde um checklist ajuda de verdade) e **bas
 | 1 | Dark Souls II: SotFS | Anéis, magias, armas de boss | Alto |
 | 1 | Elden Ring | Feitiços, encantamentos, cinzas, armaduras lendárias, finais | Alto |
 | 1 | Sekiro | Próteses, habilidades, contas de oração, finais | Baixo |
-| 1 | Bloodborne | Runas, armas, cálices | Médio |
-| 1 | Demon's Souls (PS5) | Magias, anéis, tendência de mundo | Médio |
 | 1 | Lies of P | Armas, P-Organ, gravações, finais | Médio |
 | 2 | Red Dead Redemption 2 | Desafios, colecionáveis, lendários | Muito alto |
 | 2 | Ghost of Tsushima | Santuários, haikus, faixas, mapas, etc. | Alto |
@@ -30,8 +30,10 @@ Escolhi jogos com **coleta pesada** (onde um checklist ajuda de verdade) e **bas
 | 2 | Black Myth: Wukong | Transformações, bebidas, itens de lore | Médio |
 | 3 | Hollow Knight | Amuletos, fragmentos de máscara, %, etc. | Médio |
 | 3 | Hollow Knight: Silksong | Ferramentas, fragmentos, itens | Alto |
-| 3 | Astro Bot | Bots, peças do quebra-cabeça | Médio |
-| 3 | Ghost of Yōtei | Colecionáveis | Alto |
+| 3 | Nioh 2 | Kodamas, armas, missões | Alto |
+| 3 | Baldur's Gate 3 | Finais, companheiros, conquistas de escolha | Alto |
+| 3 | Cuphead | Chefes, notas, armas | Baixo |
+| 3 | Lords of the Fallen (2023) | Armas, magias, finais | Médio |
 
 Dá pra trocar qualquer um conforme o que você jogar ou o que estiver em alta. **Jogo que você conhece bem sai mais rápido e com menos erro.**
 
@@ -41,7 +43,7 @@ Dá pra trocar qualquer um conforme o que você jogar ou o que estiver em alta. 
 
 Um tracker com item faltando é pior do que não ter tracker. Cada jogo passa por este processo antes de ser publicado:
 
-1. **Lista oficial de troféus/conquistas** (PSN, Steam ou Xbox): define *quais* conquistas têm checklist e o nome exato de cada uma.
+1. **Lista oficial de conquistas da Steam**: define *quais* conquistas têm checklist e o nome exato de cada uma.
 2. **Montar a lista de itens** com pelo menos **duas fontes independentes** (ex.: wiki do jogo + guia de troféus do PowerPyx ou PlayStationTrophies). Quando as fontes discordarem, anota e investiga.
 3. **Bater o total**: a quantidade de itens tem que fechar com o contador do jogo ou com o número citado nos guias (ex.: "Master of Rings = X anéis").
 4. **Marcar os perdíveis** (missables) e o ciclo/NG em que cada item aparece.
@@ -153,10 +155,19 @@ RPM de site de games com público BR: ~US$ 1 a 4 a cada 1.000 visualizações.
 **Fase 1 (soulslike) — concluída em 13/12/2026**
 - [x] Dark Souls Remastered: 152 itens. Knight's Honor marcada "fontes divergem" (3 armas disputadas, todas incluídas)
 - [x] Dark Souls II: Scholar of the First Sin: 158 itens
-- [x] Demon's Souls (PS5): 97 itens
-- [x] Bloodborne: 66 itens (sem DLC)
+- [x] ~~Demon's Souls (PS5) e Bloodborne~~ removidos depois (só PlayStation)
 - [x] Sekiro: 161 itens. Height of Technique marcada "1 fonte"
 - [x] Elden Ring: 67 itens (sem DLC)
 - [x] Lies of P: 128 itens (sem DLC Overture). Special Weapon Collector "fontes divergem" e End of Riddles "1 fonte"
 - [x] Campo `flag` para avisar listas com conferência incompleta
 - [ ] Páginas de guia por jogo (texto próprio sobre perdíveis e rota): pendente
+
+**Login com a Steam — implementado em 13/12/2026**
+- [x] Login via Steam OpenID (sem senha, sem banco de dados; sessão num cookie assinado)
+- [x] `/api/me`: perfil, jogos da biblioteca que o site cobre e conquistas desbloqueadas
+- [x] Home mostra "Seus jogos" com o progresso da Steam; página do jogo marca sozinha o que já saiu
+- [x] Cada conquista dos dados ligada ao `apiname` da Steam (campo `steam`), conferido pelo build
+- [x] Bloodborne e Demon's Souls removidos (só PlayStation)
+- [ ] Configurar `STEAM_API_KEY` na Vercel (você)
+- [ ] Testar o login com uma conta de verdade
+- [ ] Página de privacidade (exigida pelo AdSense; explicar o cookie de login)

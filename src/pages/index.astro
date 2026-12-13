@@ -2,41 +2,136 @@
 import Base from "../layouts/Base.astro";
 import { games, totalItems } from "../lib/games";
 import { SITE_NAME } from "../lib/site";
----
-<Base title={`${SITE_NAME} — checklists de troféus e conquistas`}
-      description="Checklists para platinar seus jogos: marque anéis, magias, gestos, colecionáveis e finais por ciclo (NG, NG+, NG++). Salva no navegador.">
-  <h1>{SITE_NAME}</h1>
-  <p class="lede">Checklists pra platinar sem perder nada. O progresso fica salvo no seu navegador.</p>
 
-  <ul class="games">
-    {games.map(g => (
-      <li>
-        <a href={`/${g.slug}/`} data-game={g.id} data-total={totalItems(g)}>
-          <span class="name">{g.name}</span>
-          <span class="meta">{g.achievements.length} conquistas · {totalItems(g)} itens{!g.verified && " · beta"}</span>
-          <span class="bar"><i></i></span>
-          <span class="pct">0%</span>
-        </a>
-      </li>
-    ))}
-  </ul>
+const card = (g: (typeof games)[number]) => ({
+  slug: g.slug, id: g.id, name: g.name, total: totalItems(g), ach: g.achievements.length, verified: g.verified,
+});
+---
+<Base title={`${SITE_NAME} — checklists de conquistas da Steam`}
+      description="Entre com a Steam e veja o que falta pra fazer 100% das conquistas dos seus jogos: listas de anéis, magias, armas, colecionáveis e finais, separadas por ciclo.">
+  <h1>{SITE_NAME}</h1>
+  <p class="lede">Entre com a Steam e veja exatamente o que falta pra fazer 100% das conquistas dos seus jogos.</p>
+
+  <div id="login-error" class="notice warn" hidden>Não deu pra confirmar o login com a Steam. Tenta de novo.</div>
+
+  <div id="cta" class="cta">
+    <div>
+      <b>Conecte sua conta Steam</b>
+      <p>O site descobre quais jogos você tem, marca sozinho as conquistas que você já desbloqueou e mostra só o que falta.</p>
+    </div>
+    <a class="btn primary steam login-cta" href="/api/auth/login">Entrar com a Steam</a>
+  </div>
+
+  <div id="private" class="notice" hidden>
+    Seus <b>detalhes de jogo</b> estão privados na Steam, então não dá pra ver sua biblioteca.
+    Na Steam, vá em <i>Perfil → Editar perfil → Configurações de privacidade</i> e deixe <i>Detalhes do jogo</i> como <b>Público</b>.
+    Depois <button type="button" class="linkish" id="retry">atualize aqui</button>.
+  </div>
+
+  <div id="steam-error" class="notice warn" hidden>A Steam não respondeu agora. Seus checklists continuam funcionando; tente atualizar daqui a pouco.</div>
+
+  <section id="mine" hidden>
+    <h2 class="sec">Seus jogos</h2>
+    <ul class="games" id="mine-list"></ul>
+  </section>
+
+  <section id="all">
+    <h2 class="sec" id="all-title">Jogos com checklist</h2>
+    <ul class="games" id="all-list">
+      {games.map(card).map(g => (
+        <li data-game={g.id}>
+          <a href={`/${g.slug}/`} data-total={g.total}>
+            <span class="name">{g.name}</span>
+            <span class="meta">{g.ach} conquistas · {g.total} itens{!g.verified && " · beta"}</span>
+            <span class="steam-meta" hidden></span>
+            <span class="bar"><i></i></span>
+            <span class="pct">0%</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
 </Base>
 
 <script>
   import { loadState } from "../scripts/storage";
-  document.querySelectorAll<HTMLAnchorElement>("a[data-game]").forEach(a => {
-    const done = Object.keys(loadState(a.dataset.game!).done).length;
-    const pct = Math.round(done / Number(a.dataset.total) * 100);
+  import { getMe, isLoggedIn, loginHref, hours, type Me } from "../scripts/account";
+
+  const cards = [...document.querySelectorAll<HTMLLIElement>("#all-list > li")];
+  const $ = (id: string) => document.getElementById(id)!;
+
+  document.querySelector<HTMLAnchorElement>(".login-cta")!.href = loginHref();
+  if (new URLSearchParams(location.search).get("login") === "erro") $("login-error").hidden = false;
+
+  // Progresso marcado à mão (salvo no navegador)
+  for (const li of cards) {
+    const a = li.querySelector("a")!;
+    const done = Object.keys(loadState(li.dataset.game!).done).length;
+    const pct = Math.min(100, Math.round(done / Number(a.dataset.total) * 100));
     a.querySelector<HTMLElement>(".bar > i")!.style.width = pct + "%";
     a.querySelector(".pct")!.textContent = pct + "%";
-  });
+  }
+
+  function show(me: Me) {
+    $("cta").hidden = true;
+    $("private").hidden = me.gamesVisible;
+    const owned = new Map(me.games.map(g => [g.id, g]));
+    for (const li of cards) {
+      const g = owned.get(li.dataset.game!);
+      if (!g) continue;
+      const a = li.querySelector("a")!;
+      const got = Object.keys(g.unlocked).length;
+      const meta = a.querySelector<HTMLElement>(".steam-meta")!;
+      meta.hidden = false;
+      meta.textContent = g.hidden
+        ? `${hours(g.playtime)} jogadas · conquistas privadas`
+        : `Steam: ${got} / ${g.total} conquistas · ${hours(g.playtime)} jogadas`;
+      if (!g.hidden && g.total) {
+        const pct = Math.round(got / g.total * 100);
+        a.querySelector<HTMLElement>(".bar > i")!.style.width = pct + "%";
+        a.querySelector(".pct")!.textContent = pct + "%";
+      }
+      $("mine-list").append(li);
+    }
+    const mine = $("mine-list").children.length;
+    $("mine").hidden = mine === 0;
+    $("all-title").textContent = mine ? "Outros jogos com checklist" : "Jogos com checklist";
+    $("all").hidden = $("all-list").children.length === 0;
+    if (me.gamesVisible && mine === 0) {
+      $("mine").hidden = false;
+      $("mine-list").outerHTML = `<p class="lede" id="mine-list">Nenhum dos jogos que a gente cobre está na sua biblioteca ainda.</p>`;
+    }
+  }
+
+  async function load(force = false) {
+    if (!isLoggedIn()) return;
+    $("cta").hidden = true;
+    $("steam-error").hidden = true;
+    try {
+      const me = await getMe(force);
+      if (me) show(me); else $("cta").hidden = false;
+    } catch {
+      $("steam-error").hidden = false;
+    }
+  }
+  $("retry").addEventListener("click", () => load(true));
+  load();
 </script>
 
 <style>
-.games{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-.games a{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--text)}
+.cta{margin-top:24px;display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;padding:18px 20px;background:var(--panel);border:1px solid var(--ember-dim)}
+.cta div{flex:1;min-width:240px}
+.cta b{font-family:Cinzel,serif;color:#efe6cf;font-size:18px}
+.cta p{margin:4px 0 0;color:var(--muted)}
+.cta .btn{font-size:15px;padding:10px 18px}
+.notice{margin-top:20px;padding:12px 16px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.notice.warn{border-color:#5a2e1c;color:var(--warn)}
+.sec{font-family:Cinzel,serif;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--ember);margin:32px 0 0;font-weight:500}
+.games{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.games a{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--text);height:100%}
 .games a:hover{border-color:var(--ember-dim)}
 .name{font-family:Cinzel,serif;font-size:19px;color:#efe6cf;grid-column:1/-1}
-.meta{color:var(--muted);font-size:15px;grid-column:1/-1}
+.meta,.steam-meta{color:var(--muted);font-size:15px;grid-column:1/-1}
+.steam-meta{color:var(--done)}
 .pct{font-family:Cinzel,serif;font-size:13px;color:var(--muted)}
 </style>

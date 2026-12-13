@@ -19,15 +19,24 @@ const { title, description } = Astro.props;
 </head>
 <body>
   <div class="wrap">
-    <nav class="top"><a href="/">{SITE_NAME}</a></nav>
+    <nav class="top">
+      <a class="home" href="/">{SITE_NAME}</a>
+      <div id="account"><a class="login btn steam" href="/api/auth/login">Entrar com a Steam</a></div>
+    </nav>
     <slot />
     <footer class="site">
       <p>Fan site não oficial, sem afiliação com os desenvolvedores ou publicadoras dos jogos. Nomes de jogos e itens pertencem aos seus donos.</p>
+      <p>O login usa o OpenID oficial da Steam: o site nunca vê sua senha e não guarda nada no servidor. As conquistas vêm da Steam Web API. Não temos afiliação com a Valve.</p>
       <p>Achou um erro? <a href={`${REPO_URL}/issues/new`} target="_blank" rel="noopener">Abra uma issue no GitHub</a>.</p>
     </footer>
   </div>
 </body>
 </html>
+
+<script>
+  import { renderAccount } from "../scripts/account";
+  renderAccount(document.getElementById("account")!);
+</script>
 
 <style is:global>
 :root{
@@ -35,12 +44,22 @@ const { title, description } = Astro.props;
   --text:#d9d2c0; --muted:#8a8270; --ember:#e08a3c; --ember-dim:#7a4a22; --done:#6f8f5a; --warn:#c9623a;
 }
 *{box-sizing:border-box}
+[hidden]{display:none !important}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:18px}
 body{background:radial-gradient(ellipse at top,#1d150c 0%,var(--bg) 60%) fixed}
 a{color:var(--ember)}
 .wrap{max-width:980px;margin:0 auto;padding:16px 16px 60px}
-nav.top a{font-family:Cinzel,serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
-nav.top a:hover{color:var(--ember)}
+nav.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px}
+nav.top .home{font-family:Cinzel,serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+nav.top .home:hover{color:var(--ember)}
+#account{display:flex;align-items:center;gap:12px;font-size:15px}
+#account .who{display:flex;align-items:center;gap:8px;color:var(--text);text-decoration:none}
+#account .who img{border:1px solid var(--line)}
+.linkish{background:none;border:0;color:var(--muted);font:inherit;cursor:pointer;padding:0;text-decoration:underline}
+.linkish:hover{color:var(--ember)}
+.btn.steam{text-decoration:none;display:inline-block}
+.btn.primary{background:var(--ember-dim);border-color:var(--ember);color:#fff3dc}
+.btn.primary:hover{color:#fff3dc;background:#8d5628}
 h1{font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;margin:18px 0 0;font-size:clamp(26px,5vw,40px);color:#efe6cf}
 .lede{margin:6px 0 0;color:var(--muted)}
 .btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:6px 12px;font-family:Cinzel,serif;font-size:13px;cursor:pointer}

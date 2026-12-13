@@ -605,7 +605,8 @@
           "cycle": 2,
           "wiki": "Life Ring"
         }
-      ]
+      ],
+      "steam": "ACH13"
     },
     {
       "id": "sorceries",
@@ -750,7 +751,8 @@
           "id": "dark-edge",
           "name": "Dark Edge"
         }
-      ]
+      ],
+      "steam": "ACH10"
     },
     {
       "id": "pyromancies",
@@ -868,7 +870,8 @@
           "id": "black-serpent",
           "name": "Black Serpent"
         }
-      ]
+      ],
+      "steam": "ACH11"
     },
     {
       "id": "miracles",
@@ -1020,7 +1023,8 @@
           "id": "lifehunt-scythe",
           "name": "Lifehunt Scythe"
         }
-      ]
+      ],
+      "steam": "ACH12"
     },
     {
       "id": "infusion",
@@ -1089,7 +1093,8 @@
           "id": "chaos-gem",
           "name": "Chaos Gem"
         }
-      ]
+      ],
+      "steam": "ACH09"
     },
     {
       "id": "gestures",
@@ -1241,7 +1246,8 @@
           "id": "path-of-the-dragon",
           "name": "Path of the Dragon"
         }
-      ]
+      ],
+      "steam": "ACH14"
     },
     {
       "id": "endings",
@@ -1253,17 +1259,20 @@
         {
           "id": "to-link-the-first-flame",
           "name": "To Link the First Flame",
-          "cycle": 0
+          "cycle": 0,
+          "steam": "ACH01"
         },
         {
           "id": "the-end-of-fire",
           "name": "The End of Fire",
-          "cycle": 1
+          "cycle": 1,
+          "steam": "ACH02"
         },
         {
           "id": "the-usurpation-of-fire",
           "name": "The Usurpation of Fire",
-          "cycle": 2
+          "cycle": 2,
+          "steam": "ACH03"
         }
       ],
       "wikiLinks": false
@@ -1276,75 +1285,93 @@
       "items": [
         {
           "id": "iudex-gundyr",
-          "name": "Iudex Gundyr"
+          "name": "Iudex Gundyr",
+          "steam": "ACH27"
         },
         {
           "id": "vordt-of-the-boreal-valley",
-          "name": "Vordt of the Boreal Valley"
+          "name": "Vordt of the Boreal Valley",
+          "steam": "ACH28"
         },
         {
           "id": "curse-rotted-greatwood",
-          "name": "Curse-rotted Greatwood"
+          "name": "Curse-rotted Greatwood",
+          "steam": "ACH29"
         },
         {
           "id": "crystal-sage",
-          "name": "Crystal Sage"
+          "name": "Crystal Sage",
+          "steam": "ACH30"
         },
         {
           "id": "abyss-watchers",
-          "name": "Abyss Watchers"
+          "name": "Abyss Watchers",
+          "steam": "ACH04"
         },
         {
           "id": "deacons-of-the-deep",
-          "name": "Deacons of the Deep"
+          "name": "Deacons of the Deep",
+          "steam": "ACH31"
         },
         {
           "id": "high-lord-wolnir",
-          "name": "High Lord Wolnir"
+          "name": "High Lord Wolnir",
+          "steam": "ACH32"
         },
         {
           "id": "old-demon-king",
-          "name": "Old Demon King"
+          "name": "Old Demon King",
+          "steam": "ACH36"
         },
         {
           "id": "pontiff-sulyvahn",
-          "name": "Pontiff Sulyvahn"
+          "name": "Pontiff Sulyvahn",
+          "steam": "ACH33"
         },
         {
           "id": "yhorm-the-giant",
-          "name": "Yhorm the Giant"
+          "name": "Yhorm the Giant",
+          "steam": "ACH05"
         },
         {
           "id": "aldrich-devourer-of-gods",
-          "name": "Aldrich, Devourer of Gods"
+          "name": "Aldrich, Devourer of Gods",
+          "steam": "ACH06"
         },
         {
           "id": "dancer-of-the-boreal-valley",
-          "name": "Dancer of the Boreal Valley"
+          "name": "Dancer of the Boreal Valley",
+          "steam": "ACH34"
         },
         {
           "id": "dragonslayer-armour",
-          "name": "Dragonslayer Armour"
+          "name": "Dragonslayer Armour",
+          "steam": "ACH35"
         },
         {
           "id": "oceiros-the-consumed-king",
-          "name": "Oceiros, the Consumed King"
+          "name": "Oceiros, the Consumed King",
+          "steam": "ACH37"
         },
         {
           "id": "champion-gundyr",
-          "name": "Champion Gundyr"
+          "name": "Champion Gundyr",
+          "steam": "ACH38"
         },
         {
           "id": "lothric-younger-prince",
-          "name": "Lothric, Younger Prince"
+          "name": "Lothric, Younger Prince",
+          "steam": "ACH07"
         },
         {
           "id": "ancient-wyvern",
-          "name": "Ancient Wyvern"
+          "name": "Ancient Wyvern",
+          "steam": "ACH39"
         },
         {
           "id": "nameless-king",
-          "name": "Nameless King"
+          "name": "Nameless King",
+          "steam": "ACH40"
         }
       ]
     },
@@ -1356,35 +1383,43 @@
       "items": [
         {
           "id": "warrior-of-sunlight",
-          "name": "Warrior of Sunlight"
+          "name": "Warrior of Sunlight",
+          "steam": "ACH17"
         },
         {
           "id": "way-of-blue",
-          "name": "Way of Blue"
+          "name": "Way of Blue",
+          "steam": "ACH18"
         },
         {
           "id": "blue-sentinels",
-          "name": "Blue Sentinels"
+          "name": "Blue Sentinels",
+          "steam": "ACH19"
         },
         {
           "id": "blade-of-the-darkmoon",
-          "name": "Blade of the Darkmoon"
+          "name": "Blade of the Darkmoon",
+          "steam": "ACH20"
         },
         {
           "id": "rosarias-fingers",
-          "name": "Rosaria's Fingers"
+          "name": "Rosaria's Fingers",
+          "steam": "ACH21"
         },
         {
           "id": "mound-makers",
-          "name": "Mound-makers"
+          "name": "Mound-makers",
+          "steam": "ACH22"
         },
         {
           "id": "watchdogs-of-farron",
-          "name": "Watchdogs of Farron"
+          "name": "Watchdogs of Farron",
+          "steam": "ACH23"
         },
         {
           "id": "aldrich-faithful",
-          "name": "Aldrich Faithful"
+          "name": "Aldrich Faithful",
+          "steam": "ACH24"
         }
       ]
     },
@@ -1396,34 +1431,42 @@
       "items": [
         {
           "id": "enkindle",
-          "name": "Enkindle"
+          "name": "Enkindle",
+          "steam": "ACH41"
         },
         {
           "id": "embrace-the-flame",
-          "name": "Embrace the Flame"
+          "name": "Embrace the Flame",
+          "steam": "ACH42"
         },
         {
           "id": "untended-graves",
-          "name": "Untended Graves"
+          "name": "Untended Graves",
+          "steam": "ACH25"
         },
         {
           "id": "archdragon-peak",
-          "name": "Archdragon Peak"
+          "name": "Archdragon Peak",
+          "steam": "ACH26"
         },
         {
           "id": "supreme-weapon-reinforcement",
-          "name": "Supreme Weapon Reinforcement"
+          "name": "Supreme Weapon Reinforcement",
+          "steam": "ACH08"
         },
         {
           "id": "ultimate-estus",
-          "name": "Ultimate Estus"
+          "name": "Ultimate Estus",
+          "steam": "ACH16"
         },
         {
           "id": "ultimate-bonfire",
-          "name": "Ultimate Bonfire"
+          "name": "Ultimate Bonfire",
+          "steam": "ACH15"
         }
       ],
       "wikiLinks": false
     }
-  ]
+  ],
+  "steamAppId": 374320
 }

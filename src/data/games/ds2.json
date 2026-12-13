@@ -151,7 +151,8 @@
           "id": "soul-flash",
           "name": "Soul Flash"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_14"
     },
     {
       "id": "miracles",
@@ -271,7 +272,8 @@
           "id": "splintering-lightning-spear",
           "name": "Splintering Lightning Spear"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_15"
     },
     {
       "id": "pyromancies",
@@ -375,7 +377,8 @@
           "id": "fire-snake",
           "name": "Fire Snake"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_16"
     },
     {
       "id": "hexes",
@@ -475,7 +478,8 @@
           "id": "dark-dance",
           "name": "Dark Dance"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_17"
     },
     {
       "id": "gestures",
@@ -584,7 +588,8 @@
           "name": "Hurrah!",
           "note": "Drummond"
         }
-      ]
+      ],
+      "steam": "ACHIEVEMENT_13"
     },
     {
       "id": "covenants",
@@ -596,47 +601,56 @@
         {
           "id": "brilliant-covenant",
           "name": "Brilliant Covenant",
-          "note": "Heirs of the Sun"
+          "note": "Heirs of the Sun",
+          "steam": "ACHIEVEMENT_18"
         },
         {
           "id": "protector-covenant",
           "name": "Protector Covenant",
-          "note": "Blue Sentinels"
+          "note": "Blue Sentinels",
+          "steam": "ACHIEVEMENT_19"
         },
         {
           "id": "sanguinary-covenant",
           "name": "Sanguinary Covenant",
-          "note": "Brotherhood of Blood"
+          "note": "Brotherhood of Blood",
+          "steam": "ACHIEVEMENT_20"
         },
         {
           "id": "covenant-of-the-meek",
           "name": "Covenant of the Meek",
-          "note": "Way of Blue"
+          "note": "Way of Blue",
+          "steam": "ACHIEVEMENT_21"
         },
         {
           "id": "gnawing-covenant",
           "name": "Gnawing Covenant",
-          "note": "Rat King"
+          "note": "Rat King",
+          "steam": "ACHIEVEMENT_22"
         },
         {
           "id": "clangorous-covenant",
           "name": "Clangorous Covenant",
-          "note": "Bell Keepers"
+          "note": "Bell Keepers",
+          "steam": "ACHIEVEMENT_23"
         },
         {
           "id": "covenant-of-ancients",
           "name": "Covenant of Ancients",
-          "note": "Dragon Remnants"
+          "note": "Dragon Remnants",
+          "steam": "ACHIEVEMENT_24"
         },
         {
           "id": "covenant-of-the-fittest",
           "name": "Covenant of the Fittest",
-          "note": "Company of Champions"
+          "note": "Company of Champions",
+          "steam": "ACHIEVEMENT_25"
         },
         {
           "id": "abysmal-covenant",
           "name": "Abysmal Covenant",
-          "note": "Pilgrims of Dark"
+          "note": "Pilgrims of Dark",
+          "steam": "ACHIEVEMENT_26"
         }
       ]
     },
@@ -650,32 +664,38 @@
         {
           "id": "moonlight-greatsword",
           "name": "Moonlight Greatsword",
-          "note": "Benhart of Jugo"
+          "note": "Benhart of Jugo",
+          "steam": "ACHIEVEMENT_31"
         },
         {
           "id": "holder-of-the-fort",
           "name": "Holder of the Fort",
-          "note": "Captain Drummond"
+          "note": "Captain Drummond",
+          "steam": "ACHIEVEMENT_32"
         },
         {
           "id": "lucatiel",
           "name": "Lucatiel",
-          "note": "Lucatiel of Mirrah"
+          "note": "Lucatiel of Mirrah",
+          "steam": "ACHIEVEMENT_33"
         },
         {
           "id": "smith-for-life",
           "name": "Smith for Life",
-          "note": "Steady Hand McDuff"
+          "note": "Steady Hand McDuff",
+          "steam": "ACHIEVEMENT_34"
         },
         {
           "id": "garrulous-miser",
           "name": "Garrulous Miser",
-          "note": "Laddersmith Gilligan"
+          "note": "Laddersmith Gilligan",
+          "steam": "ACHIEVEMENT_35"
         },
         {
           "id": "reflections-on-disembodiment",
           "name": "Reflections on Disembodiment",
-          "note": "Cabeça do Vengarl"
+          "note": "Cabeça do Vengarl",
+          "steam": "ACHIEVEMENT_36"
         }
       ]
     },
@@ -688,47 +708,58 @@
       "items": [
         {
           "id": "self-recollection",
-          "name": "Self Recollection"
+          "name": "Self Recollection",
+          "steam": "ACHIEVEMENT_01"
         },
         {
           "id": "last-giant",
-          "name": "Last Giant"
+          "name": "Last Giant",
+          "steam": "ACHIEVEMENT_05"
         },
         {
           "id": "sinners-bonfire",
-          "name": "Sinner's Bonfire"
+          "name": "Sinner's Bonfire",
+          "steam": "ACHIEVEMENT_06"
         },
         {
           "id": "iron-keep-bonfire",
-          "name": "Iron Keep Bonfire"
+          "name": "Iron Keep Bonfire",
+          "steam": "ACHIEVEMENT_07"
         },
         {
           "id": "gulch-bonfire",
-          "name": "Gulch Bonfire"
+          "name": "Gulch Bonfire",
+          "steam": "ACHIEVEMENT_08"
         },
         {
           "id": "brightstone-bonfire",
-          "name": "Brightstone Bonfire"
+          "name": "Brightstone Bonfire",
+          "steam": "ACHIEVEMENT_09"
         },
         {
           "id": "looking-glass-knight",
-          "name": "Looking Glass Knight"
+          "name": "Looking Glass Knight",
+          "steam": "ACHIEVEMENT_10"
         },
         {
           "id": "kings-ring",
-          "name": "King's Ring"
+          "name": "King's Ring",
+          "steam": "ACHIEVEMENT_02"
         },
         {
           "id": "vendrick",
-          "name": "Vendrick"
+          "name": "Vendrick",
+          "steam": "ACHIEVEMENT_11"
         },
         {
           "id": "ancient-dragon",
-          "name": "Ancient Dragon"
+          "name": "Ancient Dragon",
+          "steam": "ACHIEVEMENT_03"
         },
         {
           "id": "the-heir",
-          "name": "The Heir"
+          "name": "The Heir",
+          "steam": "ACHIEVEMENT_04"
         }
       ]
     },
@@ -741,29 +772,36 @@
       "items": [
         {
           "id": "this-is-dark-souls",
-          "name": "This is Dark Souls"
+          "name": "This is Dark Souls",
+          "steam": "ACHIEVEMENT_37"
         },
         {
           "id": "supreme-weapon",
-          "name": "Supreme Weapon"
+          "name": "Supreme Weapon",
+          "steam": "ACHIEVEMENT_12"
         },
         {
           "id": "selfless-giver",
-          "name": "Selfless Giver"
+          "name": "Selfless Giver",
+          "steam": "ACHIEVEMENT_27"
         },
         {
           "id": "curious-map",
-          "name": "Curious Map"
+          "name": "Curious Map",
+          "steam": "ACHIEVEMENT_28"
         },
         {
           "id": "change-of-clothes",
-          "name": "Change of Clothes"
+          "name": "Change of Clothes",
+          "steam": "ACHIEVEMENT_29"
         },
         {
           "id": "gathering-of-exiles",
-          "name": "Gathering of Exiles"
+          "name": "Gathering of Exiles",
+          "steam": "ACHIEVEMENT_30"
         }
       ]
     }
-  ]
+  ],
+  "steamAppId": 335300
 }

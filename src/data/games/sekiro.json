@@ -66,7 +66,8 @@
           "id": "finger-whistle",
           "name": "Finger Whistle"
         }
-      ]
+      ],
+      "steam": "ACH05"
     },
     {
       "id": "upgrades",
@@ -195,7 +196,8 @@
           "id": "malcontent",
           "name": "Malcontent"
         }
-      ]
+      ],
+      "steam": "ACH03"
     },
     {
       "id": "skills",
@@ -415,7 +417,8 @@
           "name": "Spiral Cloud Passage",
           "note": "Mushin Arts"
         }
-      ]
+      ],
+      "steam": "ACH04"
     },
     {
       "id": "ninjutsu",
@@ -435,7 +438,8 @@
           "id": "bestowal-ninjutsu",
           "name": "Bestowal Ninjutsu"
         }
-      ]
+      ],
+      "steam": "ACH06"
     },
     {
       "id": "beads",
@@ -605,7 +609,8 @@
           "id": "bead-40",
           "name": "Fountainhead Palace: Okami Leader Shizu"
         }
-      ]
+      ],
+      "steam": "ACH07"
     },
     {
       "id": "gourd",
@@ -651,7 +656,8 @@
           "id": "seed-9",
           "name": "Fountainhead Palace: baú na última sala do palácio"
         }
-      ]
+      ],
+      "steam": "ACH08"
     },
     {
       "id": "endings",
@@ -664,23 +670,27 @@
         {
           "id": "immortal-severance",
           "name": "Immortal Severance",
-          "cycle": 0
+          "cycle": 0,
+          "steam": "ACH09"
         },
         {
           "id": "purification",
           "name": "Purification",
-          "cycle": 1
+          "cycle": 1,
+          "steam": "ACH10"
         },
         {
           "id": "dragons-homecoming",
           "name": "Dragon's Homecoming",
           "cycle": 2,
-          "note": "Final Return"
+          "note": "Final Return",
+          "steam": "ACH11"
         },
         {
           "id": "shura",
           "name": "Shura",
-          "cycle": 3
+          "cycle": 3,
+          "steam": "ACH12"
         }
       ]
     },
@@ -694,66 +704,81 @@
       "items": [
         {
           "id": "gyoubu-masataka-oniwa",
-          "name": "Gyoubu Masataka Oniwa"
+          "name": "Gyoubu Masataka Oniwa",
+          "steam": "ACH20"
         },
         {
           "id": "the-phantom-lady-butterfly",
-          "name": "The Phantom Lady Butterfly"
+          "name": "The Phantom Lady Butterfly",
+          "steam": "ACH21"
         },
         {
           "id": "genichiro-ashina",
-          "name": "Genichiro Ashina"
+          "name": "Genichiro Ashina",
+          "steam": "ACH22"
         },
         {
           "id": "guardian-ape",
-          "name": "Guardian Ape"
+          "name": "Guardian Ape",
+          "steam": "ACH23"
         },
         {
           "id": "guardian-ape-immortality-severed",
           "name": "Guardian Ape Immortality Severed",
-          "note": "Headless Ape"
+          "note": "Headless Ape",
+          "steam": "ACH24"
         },
         {
           "id": "folding-screen-monkeys",
-          "name": "Folding Screen Monkeys"
+          "name": "Folding Screen Monkeys",
+          "steam": "ACH25"
         },
         {
           "id": "great-shinobi-owl",
-          "name": "Great Shinobi - Owl"
+          "name": "Great Shinobi - Owl",
+          "steam": "ACH26"
         },
         {
           "id": "father-surpassed",
           "name": "Father Surpassed",
-          "note": "Owl (Father), Hirata 2ª visita"
+          "note": "Owl (Father), Hirata 2ª visita",
+          "steam": "ACH27"
         },
         {
           "id": "corrupted-monk",
-          "name": "Corrupted Monk"
+          "name": "Corrupted Monk",
+          "steam": "ACH28"
         },
         {
           "id": "gracious-gift-of-tears",
-          "name": "Gracious Gift of Tears"
+          "name": "Gracious Gift of Tears",
+          "steam": "ACH29"
         },
         {
           "id": "isshin-ashina",
           "name": "Isshin Ashina",
-          "note": "Só no final Shura"
+          "note": "Só no final Shura",
+          "steam": "ACH30"
         },
         {
           "id": "demon-of-hatred",
-          "name": "Demon of Hatred"
+          "name": "Demon of Hatred",
+          "steam": "ACH31"
         },
         {
           "id": "great-serpent",
-          "name": "Great Serpent"
+          "name": "Great Serpent",
+          "steam": "ACH32"
         },
         {
           "id": "great-colored-carp",
-          "name": "Great Colored Carp"
+          "name": "Great Colored Carp",
+          "steam": "ACH33"
         },
         {
           "id": "sword-saint-isshin-ashina",
-          "name": "Sword Saint, Isshin Ashina"
+          "name": "Sword Saint, Isshin Ashina",
+          "steam": "ACH13"
         }
       ]
     },
@@ -766,37 +791,46 @@
       "items": [
         {
           "id": "revered-blade",
-          "name": "Revered Blade"
+          "name": "Revered Blade",
+          "steam": "ACH16"
         },
         {
           "id": "shinobi-prosthetic",
-          "name": "Shinobi Prosthetic"
+          "name": "Shinobi Prosthetic",
+          "steam": "ACH17"
         },
         {
           "id": "resurrection",
-          "name": "Resurrection"
+          "name": "Resurrection",
+          "steam": "ACH19"
         },
         {
           "id": "memorial-mob",
-          "name": "Memorial Mob"
+          "name": "Memorial Mob",
+          "steam": "ACH18"
         },
         {
           "id": "master-of-the-arts",
-          "name": "Master of the Arts"
+          "name": "Master of the Arts",
+          "steam": "ACH14"
         },
         {
           "id": "lazuline-upgrade",
-          "name": "Lazuline Upgrade"
+          "name": "Lazuline Upgrade",
+          "steam": "ACH15"
         },
         {
           "id": "ashina-traveler",
-          "name": "Ashina Traveler"
+          "name": "Ashina Traveler",
+          "steam": "ACH02"
         },
         {
           "id": "man-without-equal",
-          "name": "Man Without Equal"
+          "name": "Man Without Equal",
+          "steam": "ACH01"
         }
       ]
     }
-  ]
+  ],
+  "steamAppId": 814380
 }

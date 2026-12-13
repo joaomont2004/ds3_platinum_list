@@ -65,7 +65,8 @@
           "missable": true,
           "note": "Pegue antes de terminar Farum Azula"
         }
-      ]
+      ],
+      "steam": "ACH14"
     },
     {
       "id": "ashes",
@@ -98,7 +99,8 @@
           "id": "cleanrot-knight-finlay",
           "name": "Cleanrot Knight Finlay"
         }
-      ]
+      ],
+      "steam": "ACH15"
     },
     {
       "id": "spells",
@@ -136,7 +138,8 @@
           "id": "elden-stars",
           "name": "Elden Stars"
         }
-      ]
+      ],
+      "steam": "ACH16"
     },
     {
       "id": "talismans",
@@ -177,7 +180,8 @@
           "id": "erdtrees-favor-plus2",
           "name": "Erdtree's Favor +2"
         }
-      ]
+      ],
+      "steam": "ACH17"
     },
     {
       "id": "endings",
@@ -190,18 +194,21 @@
         {
           "id": "elden-lord",
           "name": "Elden Lord",
-          "cycle": 0
+          "cycle": 0,
+          "steam": "ACH01"
         },
         {
           "id": "age-of-the-stars",
           "name": "Age of the Stars",
           "cycle": 1,
-          "note": "Quest da Ranni"
+          "note": "Quest da Ranni",
+          "steam": "ACH02"
         },
         {
           "id": "lord-of-frenzied-flame",
           "name": "Lord of Frenzied Flame",
-          "cycle": 2
+          "cycle": 2,
+          "steam": "ACH03"
         }
       ]
     },
@@ -213,27 +220,33 @@
       "items": [
         {
           "id": "godrick-the-grafted",
-          "name": "Godrick the Grafted"
+          "name": "Godrick the Grafted",
+          "steam": "ACH04"
         },
         {
           "id": "starscourge-radahn",
-          "name": "Starscourge Radahn"
+          "name": "Starscourge Radahn",
+          "steam": "ACH05"
         },
         {
           "id": "morgott-the-omen-king",
-          "name": "Morgott, the Omen King"
+          "name": "Morgott, the Omen King",
+          "steam": "ACH06"
         },
         {
           "id": "rykard-lord-of-blasphemy",
-          "name": "Rykard, Lord of Blasphemy"
+          "name": "Rykard, Lord of Blasphemy",
+          "steam": "ACH07"
         },
         {
           "id": "mohg-lord-of-blood",
-          "name": "Mohg, Lord of Blood"
+          "name": "Mohg, Lord of Blood",
+          "steam": "ACH09"
         },
         {
           "id": "malenia-blade-of-miquella",
-          "name": "Malenia, Blade of Miquella"
+          "name": "Malenia, Blade of Miquella",
+          "steam": "ACH08"
         }
       ]
     },
@@ -245,99 +258,123 @@
       "items": [
         {
           "id": "margit-the-fell-omen",
-          "name": "Margit, the Fell Omen"
+          "name": "Margit, the Fell Omen",
+          "steam": "ACH25"
         },
         {
           "id": "leonine-misbegotten",
-          "name": "Leonine Misbegotten"
+          "name": "Leonine Misbegotten",
+          "steam": "ACH34"
         },
         {
           "id": "red-wolf-of-radagon",
-          "name": "Red Wolf of Radagon"
+          "name": "Red Wolf of Radagon",
+          "steam": "ACH26"
         },
         {
           "id": "rennala-queen-of-the-full-moon",
-          "name": "Rennala, Queen of the Full Moon"
+          "name": "Rennala, Queen of the Full Moon",
+          "steam": "ACH18"
         },
         {
           "id": "royal-knight-loretta",
-          "name": "Royal Knight Loretta"
+          "name": "Royal Knight Loretta",
+          "steam": "ACH35"
         },
         {
           "id": "magma-wyrm-makar",
-          "name": "Magma Wyrm Makar"
+          "name": "Magma Wyrm Makar",
+          "steam": "ACH28"
         },
         {
           "id": "ancestor-spirit",
-          "name": "Ancestor Spirit"
+          "name": "Ancestor Spirit",
+          "steam": "ACH37"
         },
         {
           "id": "mimic-tear",
-          "name": "Mimic Tear"
+          "name": "Mimic Tear",
+          "steam": "ACH31"
         },
         {
           "id": "godfrey-first-elden-lord",
-          "name": "Godfrey, First Elden Lord"
+          "name": "Godfrey, First Elden Lord",
+          "steam": "ACH29"
         },
         {
           "id": "dragonkin-soldier-of-nokstella",
-          "name": "Dragonkin Soldier of Nokstella"
+          "name": "Dragonkin Soldier of Nokstella",
+          "steam": "ACH22"
         },
         {
           "id": "astel-naturalborn-of-the-void",
-          "name": "Astel, Naturalborn of the Void"
+          "name": "Astel, Naturalborn of the Void",
+          "steam": "ACH33"
         },
         {
           "id": "regal-ancestor-spirit",
-          "name": "Regal Ancestor Spirit"
+          "name": "Regal Ancestor Spirit",
+          "steam": "ACH23"
         },
         {
           "id": "valiant-gargoyles",
-          "name": "Valiant Gargoyles"
+          "name": "Valiant Gargoyles",
+          "steam": "ACH24"
         },
         {
           "id": "elemer-of-the-briar",
-          "name": "Elemer of the Briar"
+          "name": "Elemer of the Briar",
+          "steam": "ACH36"
         },
         {
           "id": "godskin-noble",
-          "name": "Godskin Noble"
+          "name": "Godskin Noble",
+          "steam": "ACH27"
         },
         {
           "id": "commander-niall",
-          "name": "Commander Niall"
+          "name": "Commander Niall",
+          "steam": "ACH38"
         },
         {
           "id": "fire-giant",
-          "name": "Fire Giant"
+          "name": "Fire Giant",
+          "steam": "ACH21"
         },
         {
           "id": "godskin-duo",
-          "name": "Godskin Duo"
+          "name": "Godskin Duo",
+          "steam": "ACH20"
         },
         {
           "id": "loretta-knight-of-the-haligtree",
-          "name": "Loretta, Knight of the Haligtree"
+          "name": "Loretta, Knight of the Haligtree",
+          "steam": "ACH32"
         },
         {
           "id": "maliketh-the-black-blade",
-          "name": "Maliketh, the Black Blade"
+          "name": "Maliketh, the Black Blade",
+          "steam": "ACH10"
         },
         {
           "id": "hoarah-loux-the-warrior",
-          "name": "Hoarah Loux the Warrior"
+          "name": "Hoarah Loux the Warrior",
+          "steam": "ACH11"
         },
         {
           "id": "mohg-the-omen",
-          "name": "Mohg, the Omen"
+          "name": "Mohg, the Omen",
+          "steam": "ACH30"
         },
         {
           "id": "dragonlord-placidusax",
-          "name": "Dragonlord Placidusax"
+          "name": "Dragonlord Placidusax",
+          "steam": "ACH12"
         },
         {
           "id": "lichdragon-fortissax",
-          "name": "Lichdragon Fortissax"
+          "name": "Lichdragon Fortissax",
+          "steam": "ACH19"
         }
       ]
     },
@@ -350,21 +387,26 @@
       "items": [
         {
           "id": "roundtable-hold",
-          "name": "Roundtable Hold"
+          "name": "Roundtable Hold",
+          "steam": "ACH39"
         },
         {
           "id": "great-rune",
-          "name": "Great Rune"
+          "name": "Great Rune",
+          "steam": "ACH40"
         },
         {
           "id": "erdtree-aflame",
-          "name": "Erdtree Aflame"
+          "name": "Erdtree Aflame",
+          "steam": "ACH41"
         },
         {
           "id": "god-slaying-armament",
-          "name": "God-Slaying Armament"
+          "name": "God-Slaying Armament",
+          "steam": "ACH13"
         }
       ]
     }
-  ]
+  ],
+  "steamAppId": 1245620
 }
